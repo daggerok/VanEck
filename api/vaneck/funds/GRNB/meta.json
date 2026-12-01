@@ -9,23 +9,23 @@
  "ter": "0.20%",
  "terValue": 0.2,
  "nav": {
-  "display": "$23.37",
-  "value": 23.37,
-  "asOfDate": "Nov 27 2026"
+  "display": "$23.39",
+  "value": 23.39,
+  "asOfDate": "Nov 30 2026"
  },
- "navValue": 23.37,
+ "navValue": 23.39,
  "aum": {
-  "display": "$195.15M",
-  "value": 195152870.03,
-  "asOfDate": "Nov 27 2026",
+  "display": "$195.32M",
+  "value": 195316564.57,
+  "asOfDate": "Nov 30 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 195152870.03,
- "asOfDate": "Nov 27 2026",
+ "aumValue": 195316564.57,
+ "asOfDate": "Nov 30 2026",
  "inceptionDate": "Mar 03 2017",
  "exchange": "NYSE Arca",
- "closePrice": "$23.35",
- "closePriceValue": 23.35,
+ "closePrice": "$23.37",
+ "closePriceValue": 23.37,
  "premiumDiscount": {
   "display": "-0.02%",
   "value": -0.02
@@ -40,6 +40,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 01 2026",
+    "Payable Date": "Dec 04 2026",
+    "Dividend": "$0.0915"
+   },
    {
     "Ex-Date": "Nov 02 2026",
     "Payable Date": "Nov 05 2026",
@@ -626,9 +631,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 27 2026",
-   "ytd": -0.16,
-   "ytdText": "-0.16%",
+   "asOfDate": "Nov 30 2026",
+   "ytd": -0.07,
+   "ytdText": "-0.07%",
    "yr1": 0.33,
    "yr3": 5.81,
    "yr5": 0.81,
@@ -646,7 +651,7 @@
   }
  },
  "metrics": {
-  "ytd": -0.16,
+  "ytd": -0.07,
   "tr1y": 0.33,
   "tr3y": 18.46,
   "tr5y": 4.11,
@@ -661,10 +666,10 @@
   "distributionYieldText": "4.63%",
   "yield12M": 4.3,
   "yield12MText": "4.30%",
-  "secYield": 5.57,
-  "secYieldText": "5.57%",
+  "secYield": 5.58,
+  "secYieldText": "5.58%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-11-27",
+  "ytdAsOf": "2026-11-30",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-10-31"
  },
@@ -672,11 +677,11 @@
  "providerCategory": "International Bond",
  "terGross": "0.20%",
  "terGrossValue": 0.2,
- "netAssetsAsOf": "Nov 27 2026",
+ "netAssetsAsOf": "Nov 30 2026",
  "holdings": {
-  "totalRows": 472,
+  "totalRows": 475,
   "pageSize": 250,
-  "asOfDate": "Nov 26 2026",
+  "asOfDate": "Nov 27 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/green-bond-etf-grnb/downloads/holdings/)",
   "pageCount": 2,
   "pages": [
@@ -685,9 +690,9 @@
   ]
  },
  "history": {
-  "totalRows": 2820,
+  "totalRows": 2823,
   "pageSize": 1000,
-  "asOfDate": "Nov 27 2026",
+  "asOfDate": "Nov 30 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/green-bond-etf-grnb/downloads/fundhistoprices/)",
   "pageCount": 3,
   "pages": [
@@ -696,10 +701,10 @@
    "history/003.json"
   ]
  },
- "totalNetAssets": 195150000,
- "secYield": 5.57,
- "secYieldValue": 5.57,
- "secYieldText": "5.57%",
+ "totalNetAssets": 195320000,
+ "secYield": 5.58,
+ "secYieldValue": 5.58,
+ "secYieldText": "5.58%",
  "indexTicker": "SPGRUSST",
  "indexName": "S&P Green Bond U.S. Dollar Select Index",
  "categoryPath": "Income > International Bond",
@@ -738,23 +743,23 @@
   "grossValue": 0.2
  },
  "marketPrice": {
-  "display": "$23.35",
-  "value": 23.35,
-  "asOfDate": "Nov 27 2026"
+  "display": "$23.37",
+  "value": 23.37,
+  "asOfDate": "Nov 30 2026"
  },
  "yields": {
   "dividendYield": 4.63,
   "dividendYieldText": "4.63%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 4.91,
-  "indicatedYieldText": "4.91%",
+  "indicatedYield": 4.69,
+  "indicatedYieldText": "4.69%",
   "distributionYield": 4.63,
   "distributionYieldText": "4.63%",
   "yield12M": 4.3,
   "yield12MText": "4.30%",
   "distributionRate": null,
-  "secYield": 5.57,
-  "secYieldText": "5.57%",
+  "secYield": 5.58,
+  "secYieldText": "5.58%",
   "secYieldKind": "official VanEck fund page, server-rendered for this fund"
  }
 }

@@ -2,7 +2,7 @@
  "ticker": "OIH",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 4127,
+ "totalRows": 4130,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Nov 30 2026",
+   "NAV": "358.9916",
+   "Close": "359.17",
+   "Volume": "267,986",
+   "Premium/Discount": "0.18",
+   "Total Net Assets": "1,579,758,027.79",
+   "Index Level": "1,139.43"
+  },
+  {
+   "Date": "Nov 29 2026",
+   "NAV": "356.8101",
+   "Close": "356.25",
+   "Volume": "",
+   "Premium/Discount": "-0.56",
+   "Total Net Assets": "1,605,839,047.36",
+   "Index Level": "1,132.49"
+  },
+  {
+   "Date": "Nov 28 2026",
+   "NAV": "356.8101",
+   "Close": "356.25",
+   "Volume": "",
+   "Premium/Discount": "-0.56",
+   "Total Net Assets": "1,605,839,047.36",
+   "Index Level": "1,132.49"
+  },
   {
    "Date": "Nov 27 2026",
    "NAV": "356.8101",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "-0.20",
    "Total Net Assets": "2,037,792,212.11",
    "Index Level": "927.41"
-  },
-  {
-   "Date": "Mar 05 2024",
-   "NAV": "302.5641",
-   "Close": "302.90",
-   "Volume": "233,681",
-   "Premium/Discount": "0.34",
-   "Total Net Assets": "2,027,343,582.81",
-   "Index Level": "922.64"
-  },
-  {
-   "Date": "Mar 04 2024",
-   "NAV": "301.2877",
-   "Close": "301.32",
-   "Volume": "247,389",
-   "Premium/Discount": "0.03",
-   "Total Net Assets": "2,003,726,892.00",
-   "Index Level": "918.91"
-  },
-  {
-   "Date": "Mar 03 2024",
-   "NAV": "305.0358",
-   "Close": "305.01",
-   "Volume": "",
-   "Premium/Discount": "-0.03",
-   "Total Net Assets": "2,028,653,815.98",
-   "Index Level": "930.31"
   }
  ]
 }

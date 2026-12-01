@@ -2,7 +2,7 @@
  "ticker": "DURA",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 2401,
+ "totalRows": 2404,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Nov 30 2026",
+   "NAV": "40.1301",
+   "Close": "40.17",
+   "Volume": "2,795",
+   "Premium/Discount": "0.04",
+   "Total Net Assets": "38,123,625.77",
+   "Index Level": "n.a."
+  },
+  {
+   "Date": "Nov 29 2026",
+   "NAV": "40.3733",
+   "Close": "40.31",
+   "Volume": "",
+   "Premium/Discount": "-0.06",
+   "Total Net Assets": "38,354,583.26",
+   "Index Level": "6,119.29"
+  },
+  {
+   "Date": "Nov 28 2026",
+   "NAV": "40.3733",
+   "Close": "40.31",
+   "Volume": "",
+   "Premium/Discount": "-0.06",
+   "Total Net Assets": "38,354,583.26",
+   "Index Level": "6,119.29"
+  },
   {
    "Date": "Nov 27 2026",
    "NAV": "40.3733",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "-0.02",
    "Total Net Assets": "62,359,405.51",
    "Index Level": "4,275.43"
-  },
-  {
-   "Date": "Mar 05 2024",
-   "NAV": "30.9230",
-   "Close": "30.90",
-   "Volume": "4,070",
-   "Premium/Discount": "-0.02",
-   "Total Net Assets": "61,846,032.94",
-   "Index Level": "4,240.13"
-  },
-  {
-   "Date": "Mar 04 2024",
-   "NAV": "30.9480",
-   "Close": "30.93",
-   "Volume": "6,694",
-   "Premium/Discount": "-0.02",
-   "Total Net Assets": "61,896,089.55",
-   "Index Level": "4,243.52"
-  },
-  {
-   "Date": "Mar 03 2024",
-   "NAV": "30.8939",
-   "Close": "30.88",
-   "Volume": "",
-   "Premium/Discount": "-0.01",
-   "Total Net Assets": "61,787,708.84",
-   "Index Level": "4,235.96"
   }
  ]
 }

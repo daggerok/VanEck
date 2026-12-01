@@ -9,28 +9,28 @@
  "ter": "0.55%",
  "terValue": 0.55,
  "nav": {
-  "display": "$36.85",
-  "value": 36.85,
-  "asOfDate": "Nov 27 2026"
+  "display": "$36.83",
+  "value": 36.83,
+  "asOfDate": "Nov 30 2026"
  },
- "navValue": 36.85,
+ "navValue": 36.83,
  "aum": {
   "display": "$1.38B",
-  "value": 1378338381.64,
-  "asOfDate": "Nov 27 2026",
+  "value": 1377325972.86,
+  "asOfDate": "Nov 30 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 1378338381.64,
- "asOfDate": "Nov 27 2026",
+ "aumValue": 1377325972.86,
+ "asOfDate": "Nov 30 2026",
  "inceptionDate": "Apr 09 2018",
  "exchange": "NYSE Arca",
- "closePrice": "$36.95",
- "closePriceValue": 36.95,
+ "closePrice": "$36.78",
+ "closePriceValue": 36.78,
  "premiumDiscount": {
-  "display": "0.10%",
-  "value": 0.1
+  "display": "-0.05%",
+  "value": -0.05
  },
- "premiumDiscountValue": 0.1,
+ "premiumDiscountValue": -0.05,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -86,9 +86,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 27 2026",
-   "ytd": 5.64,
-   "ytdText": "5.64%",
+   "asOfDate": "Nov 30 2026",
+   "ytd": 5.57,
+   "ytdText": "5.57%",
    "yr1": 17.4,
    "yr3": 19.41,
    "yr5": 11.55,
@@ -106,7 +106,7 @@
   }
  },
  "metrics": {
-  "ytd": 5.64,
+  "ytd": 5.57,
   "tr1y": 17.4,
   "tr3y": 70.27,
   "tr5y": 72.69,
@@ -124,7 +124,7 @@
   "secYield": 1.98,
   "secYieldText": "1.98%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-11-27",
+  "ytdAsOf": "2026-11-30",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-10-31"
  },
@@ -132,11 +132,11 @@
  "providerCategory": "Natural Resources",
  "terGross": "0.71%",
  "terGrossValue": 0.71,
- "netAssetsAsOf": "Nov 27 2026",
+ "netAssetsAsOf": "Nov 30 2026",
  "holdings": {
-  "totalRows": 192,
+  "totalRows": 202,
   "pageSize": 250,
-  "asOfDate": "Nov 26 2026",
+  "asOfDate": "Nov 27 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/real-assets-etf-raax/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -144,9 +144,9 @@
   ]
  },
  "history": {
-  "totalRows": 2544,
+  "totalRows": 2547,
   "pageSize": 1000,
-  "asOfDate": "Nov 27 2026",
+  "asOfDate": "Nov 30 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/real-assets-etf-raax/downloads/fundhistoprices/)",
   "pageCount": 3,
   "pages": [
@@ -192,9 +192,9 @@
   "grossValue": 0.71
  },
  "marketPrice": {
-  "display": "$36.95",
-  "value": 36.95,
-  "asOfDate": "Nov 27 2026"
+  "display": "$36.78",
+  "value": 36.78,
+  "asOfDate": "Nov 30 2026"
  },
  "yields": {
   "dividendYield": 1.98,

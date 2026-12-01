@@ -2,7 +2,7 @@
  "ticker": "BBH",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 4127,
+ "totalRows": 4130,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 05 2024",
+   "NAV": "163.7816",
+   "Close": "163.74",
+   "Volume": "10,227",
+   "Premium/Discount": "-0.04",
+   "Total Net Assets": "453,921,128.88",
+   "Index Level": "4,040.15"
+  },
+  {
+   "Date": "Mar 04 2024",
+   "NAV": "165.1734",
+   "Close": "165.00",
+   "Volume": "3,965",
+   "Premium/Discount": "-0.17",
+   "Total Net Assets": "457,778,610.66",
+   "Index Level": "4,074.49"
+  },
+  {
+   "Date": "Mar 03 2024",
+   "NAV": "165.9758",
+   "Close": "165.80",
+   "Volume": "",
+   "Premium/Discount": "-0.18",
+   "Total Net Assets": "460,002,371.92",
+   "Index Level": "4,094.19"
+  },
   {
    "Date": "Mar 02 2024",
    "NAV": "165.9758",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.09",
    "Total Net Assets": "461,076,164.33",
    "Index Level": "3,851.32"
-  },
-  {
-   "Date": "Jun 09 2020",
-   "NAV": "157.7975",
-   "Close": "157.63",
-   "Volume": "25,924",
-   "Premium/Discount": "-0.17",
-   "Total Net Assets": "457,060,966.55",
-   "Index Level": "3,817.76"
-  },
-  {
-   "Date": "Jun 08 2020",
-   "NAV": "158.9053",
-   "Close": "158.75",
-   "Volume": "33,519",
-   "Premium/Discount": "-0.16",
-   "Total Net Assets": "460,269,554.66",
-   "Index Level": "3,844.51"
-  },
-  {
-   "Date": "Jun 05 2020",
-   "NAV": "157.0454",
-   "Close": "156.94",
-   "Volume": "41,941",
-   "Premium/Discount": "-0.11",
-   "Total Net Assets": "454,882,532.86",
-   "Index Level": "3,799.44"
   }
  ]
 }

@@ -11,26 +11,26 @@
  "nav": {
   "display": "$50.19",
   "value": 50.19,
-  "asOfDate": "Nov 27 2026"
+  "asOfDate": "Nov 30 2026"
  },
  "navValue": 50.19,
  "aum": {
-  "display": "$200.75M",
-  "value": 200747668.95,
-  "asOfDate": "Nov 27 2026",
+  "display": "$200.77M",
+  "value": 200768757.24,
+  "asOfDate": "Nov 30 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 200747668.95,
- "asOfDate": "Nov 27 2026",
+ "aumValue": 200768757.24,
+ "asOfDate": "Nov 30 2026",
  "inceptionDate": "Sep 24 2024",
  "exchange": "NYSE Arca",
- "closePrice": "$50.09",
- "closePriceValue": 50.09,
+ "closePrice": "$50.16",
+ "closePriceValue": 50.16,
  "premiumDiscount": {
-  "display": "-0.10%",
-  "value": -0.1
+  "display": "-0.03%",
+  "value": -0.03
  },
- "premiumDiscountValue": -0.1,
+ "premiumDiscountValue": -0.03,
  "distributions": {
   "frequency": "Monthly",
   "paymentsPerYear": 12,
@@ -40,6 +40,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 01 2026",
+    "Payable Date": "Dec 04 2026",
+    "Dividend": "$0.2481"
+   },
    {
     "Ex-Date": "Nov 02 2026",
     "Payable Date": "Nov 05 2026",
@@ -171,9 +176,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 27 2026",
-   "ytd": 3.97,
-   "ytdText": "3.97%",
+   "asOfDate": "Nov 30 2026",
+   "ytd": 3.98,
+   "ytdText": "3.98%",
    "yr1": 4.71,
    "yr3": null,
    "yr5": null,
@@ -191,7 +196,7 @@
   }
  },
  "metrics": {
-  "ytd": 3.97,
+  "ytd": 3.98,
   "tr1y": 4.71,
   "tr3y": null,
   "tr5y": null,
@@ -206,10 +211,10 @@
   "distributionYieldText": "5.94%",
   "yield12M": 6.25,
   "yield12MText": "6.25%",
-  "secYield": 5.96,
-  "secYieldText": "5.96%",
+  "secYield": 5.98,
+  "secYieldText": "5.98%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-11-27",
+  "ytdAsOf": "2026-11-30",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-10-31"
  },
@@ -217,11 +222,11 @@
  "providerCategory": "Floating Rate",
  "terGross": "0.45%",
  "terGrossValue": 0.45,
- "netAssetsAsOf": "Nov 27 2026",
+ "netAssetsAsOf": "Nov 30 2026",
  "holdings": {
-  "totalRows": 74,
+  "totalRows": 75,
   "pageSize": 250,
-  "asOfDate": "Nov 26 2026",
+  "asOfDate": "Nov 27 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/aa-bb-clo-etf-clob/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -229,19 +234,19 @@
   ]
  },
  "history": {
-  "totalRows": 795,
+  "totalRows": 798,
   "pageSize": 1000,
-  "asOfDate": "Nov 27 2026",
+  "asOfDate": "Nov 30 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/aa-bb-clo-etf-clob/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 200750000,
- "secYield": 5.96,
- "secYieldValue": 5.96,
- "secYieldText": "5.96%",
+ "totalNetAssets": 200770000,
+ "secYield": 5.98,
+ "secYieldValue": 5.98,
+ "secYieldText": "5.98%",
  "categoryPath": "Income > Floating Rate",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
@@ -278,23 +283,23 @@
   "grossValue": 0.45
  },
  "marketPrice": {
-  "display": "$50.09",
-  "value": 50.09,
-  "asOfDate": "Nov 27 2026"
+  "display": "$50.16",
+  "value": 50.16,
+  "asOfDate": "Nov 30 2026"
  },
  "yields": {
   "dividendYield": 5.94,
   "dividendYieldText": "5.94%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 5.86,
-  "indicatedYieldText": "5.86%",
+  "indicatedYield": 5.93,
+  "indicatedYieldText": "5.93%",
   "distributionYield": 5.94,
   "distributionYieldText": "5.94%",
   "yield12M": 6.25,
   "yield12MText": "6.25%",
   "distributionRate": null,
-  "secYield": 5.96,
-  "secYieldText": "5.96%",
+  "secYield": 5.98,
+  "secYieldText": "5.98%",
   "secYieldKind": "official VanEck fund page, server-rendered for this fund"
  }
 }

@@ -2,7 +2,7 @@
  "ticker": "JULV",
  "page": 1,
  "pageSize": 250,
- "totalRows": 5,
+ "totalRows": 6,
  "headers": [
   "Name",
   "Ticker",
@@ -18,41 +18,51 @@
    "Name": "Spy 06/30/2027 7.63 C",
    "Ticker": "SPY270630C763",
    "Identifier": "",
-   "Shares Held": "104,400",
+   "Shares Held": "107,600",
    "Asset Category": "Equity Option",
-   "Market Value": "$73,666,917.59",
+   "Market Value": "$77,145,537.51",
    "Notional Value": "",
-   "Weight": "93.88%"
+   "Weight": "94.67%"
   },
   {
    "Name": "Spy 06/30/2027 763.47 P",
    "Ticker": "SPY270630P76347",
    "Identifier": "",
-   "Shares Held": "104,400",
+   "Shares Held": "107,600",
    "Asset Category": "Equity Option",
-   "Market Value": "$6,042,589.00",
+   "Market Value": "$5,401,034.29",
    "Notional Value": "",
-   "Weight": "7.70%"
+   "Weight": "6.63%"
   },
   {
    "Name": "Spy 06/30/2027 847.45 C",
    "Ticker": "SPY270630C84745",
    "Identifier": "",
-   "Shares Held": "-104,400",
+   "Shares Held": "-107,600",
    "Asset Category": "Equity Option",
-   "Market Value": "$-377,171.10",
+   "Market Value": "$-473,997.26",
    "Notional Value": "",
-   "Weight": "-0.48%"
+   "Weight": "-0.58%"
   },
   {
    "Name": "Spy 06/30/2027 610.78 P",
    "Ticker": "SPY270630P61078",
    "Identifier": "",
-   "Shares Held": "-104,400",
+   "Shares Held": "-107,600",
    "Asset Category": "Equity Option",
-   "Market Value": "$-1,567,577.17",
+   "Market Value": "$-1,307,230.36",
    "Notional Value": "",
-   "Weight": "-2.00%"
+   "Weight": "-1.60%"
+  },
+  {
+   "Name": "",
+   "Ticker": "-USD CASH-",
+   "Identifier": "",
+   "Shares Held": "752,840",
+   "Asset Category": "Cash Bal",
+   "Market Value": "$752,840.12",
+   "Notional Value": "",
+   "Weight": "0.92%"
   },
   {
    "Name": "Other/Cash",
@@ -60,9 +70,9 @@
    "Identifier": "",
    "Shares Held": "",
    "Asset Category": "Cash",
-   "Market Value": "$702,211.96",
+   "Market Value": "$-31,251.70",
    "Notional Value": "",
-   "Weight": "0.89%"
+   "Weight": "-0.04%"
   }
  ]
 }

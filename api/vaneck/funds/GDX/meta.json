@@ -9,28 +9,28 @@
  "ter": "0.51%",
  "terValue": 0.51,
  "nav": {
-  "display": "$78.89",
-  "value": 78.89,
-  "asOfDate": "Nov 27 2026"
+  "display": "$78.10",
+  "value": 78.1,
+  "asOfDate": "Nov 30 2026"
  },
- "navValue": 78.89,
+ "navValue": 78.1,
  "aum": {
-  "display": "$24.77B",
-  "value": 24770169210.7,
-  "asOfDate": "Nov 27 2026",
+  "display": "$24.55B",
+  "value": 24550414168.64,
+  "asOfDate": "Nov 30 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 24770169210.7,
- "asOfDate": "Nov 27 2026",
+ "aumValue": 24550414168.64,
+ "asOfDate": "Nov 30 2026",
  "inceptionDate": "May 16 2006",
  "exchange": "NYSE Arca",
- "closePrice": "$79.18",
- "closePriceValue": 79.18,
+ "closePrice": "$77.99",
+ "closePriceValue": 77.99,
  "premiumDiscount": {
-  "display": "0.29%",
-  "value": 0.29
+  "display": "-0.11%",
+  "value": -0.11
  },
- "premiumDiscountValue": 0.29,
+ "premiumDiscountValue": -0.11,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -141,9 +141,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 27 2026",
-   "ytd": -8.29,
-   "ytdText": "-8.29%",
+   "asOfDate": "Nov 30 2026",
+   "ytd": -9.21,
+   "ytdText": "-9.21%",
    "yr1": 8.24,
    "yr3": 41.74,
    "yr5": 21.11,
@@ -161,7 +161,7 @@
   }
  },
  "metrics": {
-  "ytd": -8.29,
+  "ytd": -9.21,
   "tr1y": 8.24,
   "tr3y": 184.76,
   "tr5y": 160.53,
@@ -179,7 +179,7 @@
   "secYield": 0.41,
   "secYieldText": "0.41%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-11-27",
+  "ytdAsOf": "2026-11-30",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-10-31"
  },
@@ -187,11 +187,11 @@
  "providerCategory": "Natural Resources",
  "terGross": "0.51%",
  "terGrossValue": 0.51,
- "netAssetsAsOf": "Nov 27 2026",
+ "netAssetsAsOf": "Nov 30 2026",
  "holdings": {
-  "totalRows": 59,
+  "totalRows": 65,
   "pageSize": 250,
-  "asOfDate": "Nov 26 2026",
+  "asOfDate": "Nov 27 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/gold-miners-etf-gdx/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -199,9 +199,9 @@
   ]
  },
  "history": {
-  "totalRows": 7501,
+  "totalRows": 7504,
   "pageSize": 1000,
-  "asOfDate": "Nov 27 2026",
+  "asOfDate": "Nov 30 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/gold-miners-etf-gdx/downloads/fundhistoprices/)",
   "pageCount": 8,
   "pages": [
@@ -215,7 +215,7 @@
    "history/008.json"
   ]
  },
- "totalNetAssets": 24770000000,
+ "totalNetAssets": 24550000000,
  "indexTicker": "MVGDXTR",
  "indexName": "MarketVector Global Gold Miners Index",
  "categoryPath": "Equity > Natural Resources",
@@ -254,16 +254,16 @@
   "grossValue": 0.51
  },
  "marketPrice": {
-  "display": "$79.18",
-  "value": 79.18,
-  "asOfDate": "Nov 27 2026"
+  "display": "$77.99",
+  "value": 77.99,
+  "asOfDate": "Nov 30 2026"
  },
  "yields": {
   "dividendYield": 0.66,
   "dividendYieldText": "0.66%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 0.8,
-  "indicatedYieldText": "0.80%",
+  "indicatedYield": 0.81,
+  "indicatedYieldText": "0.81%",
   "distributionYield": 0.66,
   "distributionYieldText": "0.66%",
   "yield12M": 0.97,

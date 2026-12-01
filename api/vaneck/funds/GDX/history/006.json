@@ -2,7 +2,7 @@
  "ticker": "GDX",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 7501,
+ "totalRows": 7504,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 23 2013",
+   "NAV": "38.1773",
+   "Close": "38.16",
+   "Volume": "",
+   "Premium/Discount": "-0.02",
+   "Total Net Assets": "7,622,199,517.90",
+   "Index Level": "1,146.79"
+  },
+  {
+   "Date": "Mar 22 2013",
+   "NAV": "38.1773",
+   "Close": "38.16",
+   "Volume": "10,310,451",
+   "Premium/Discount": "-0.02",
+   "Total Net Assets": "7,622,199,517.90",
+   "Index Level": "1,146.79"
+  },
+  {
+   "Date": "Mar 21 2013",
+   "NAV": "38.4173",
+   "Close": "38.43",
+   "Volume": "17,379,835",
+   "Premium/Discount": "0.01",
+   "Total Net Assets": "7,639,382,908.85",
+   "Index Level": "1,153.99"
+  },
   {
    "Date": "Mar 20 2013",
    "NAV": "37.4599",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.05",
    "Total Net Assets": "7,540,544,092.00",
    "Index Level": "1,544.92"
-  },
-  {
-   "Date": "Jun 27 2010",
-   "NAV": "53.9033",
-   "Close": "53.88",
-   "Volume": "",
-   "Premium/Discount": "-0.02",
-   "Total Net Assets": "7,619,366,458.67",
-   "Index Level": "1,561.00"
-  },
-  {
-   "Date": "Jun 26 2010",
-   "NAV": "53.9033",
-   "Close": "53.88",
-   "Volume": "",
-   "Premium/Discount": "-0.02",
-   "Total Net Assets": "7,619,366,458.67",
-   "Index Level": "1,561.00"
-  },
-  {
-   "Date": "Jun 25 2010",
-   "NAV": "53.9033",
-   "Close": "53.88",
-   "Volume": "8,480,170",
-   "Premium/Discount": "-0.02",
-   "Total Net Assets": "7,619,366,458.67",
-   "Index Level": "1,561.00"
   }
  ]
 }

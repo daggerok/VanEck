@@ -2,7 +2,7 @@
  "ticker": "RSXJ",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4301,
+ "totalRows": 4304,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 17 2016",
+   "NAV": "26.1827",
+   "Close": "26.30",
+   "Volume": "19,945",
+   "Premium/Discount": "0.12",
+   "Total Net Assets": "53,237,752.90",
+   "Index Level": "368.86"
+  },
+  {
+   "Date": "Jun 16 2016",
+   "NAV": "25.9371",
+   "Close": "26.14",
+   "Volume": "25,569",
+   "Premium/Discount": "0.20",
+   "Total Net Assets": "52,738,397.19",
+   "Index Level": "365.46"
+  },
+  {
+   "Date": "Jun 15 2016",
+   "NAV": "25.9494",
+   "Close": "25.94",
+   "Volume": "11,470",
+   "Premium/Discount": "-0.01",
+   "Total Net Assets": "52,763,361.00",
+   "Index Level": "366.56"
+  },
   {
    "Date": "Jun 14 2016",
    "NAV": "25.4603",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.25",
    "Total Net Assets": "8,994,407.90",
    "Index Level": "533.52"
-  },
-  {
-   "Date": "Jun 26 2012",
-   "NAV": "41.4368",
-   "Close": "41.40",
-   "Volume": "217",
-   "Premium/Discount": "-0.04",
-   "Total Net Assets": "8,977,979.83",
-   "Index Level": "531.70"
-  },
-  {
-   "Date": "Jun 25 2012",
-   "NAV": "41.1193",
-   "Close": "41.64",
-   "Volume": "700",
-   "Premium/Discount": "0.52",
-   "Total Net Assets": "8,909,173.91",
-   "Index Level": "529.02"
-  },
-  {
-   "Date": "Jun 22 2012",
-   "NAV": "41.6892",
-   "Close": "41.64",
-   "Volume": "700",
-   "Premium/Discount": "-0.05",
-   "Total Net Assets": "9,032,668.76",
-   "Index Level": "535.19"
   }
  ]
 }

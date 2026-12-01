@@ -9,23 +9,23 @@
  "ter": "0.32%",
  "terValue": 0.32,
  "nav": {
-  "display": "$49.18",
-  "value": 49.18,
-  "asOfDate": "Nov 27 2026"
+  "display": "$49.11",
+  "value": 49.11,
+  "asOfDate": "Nov 30 2026"
  },
- "navValue": 49.18,
+ "navValue": 49.11,
  "aum": {
-  "display": "$4.80B",
-  "value": 4799771407,
-  "asOfDate": "Nov 27 2026",
+  "display": "$4.79B",
+  "value": 4793248362.67,
+  "asOfDate": "Nov 30 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 4799771407,
- "asOfDate": "Nov 27 2026",
+ "aumValue": 4793248362.67,
+ "asOfDate": "Nov 30 2026",
  "inceptionDate": "Feb 04 2009",
  "exchange": "Cboe BZX",
- "closePrice": "$49.26",
- "closePriceValue": 49.26,
+ "closePrice": "$49.19",
+ "closePriceValue": 49.19,
  "premiumDiscount": {
   "display": "0.08%",
   "value": 0.08
@@ -40,6 +40,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 01 2026",
+    "Payable Date": "Dec 04 2026",
+    "Dividend": "$0.1731"
+   },
    {
     "Ex-Date": "Nov 02 2026",
     "Payable Date": "Nov 05 2026",
@@ -1111,9 +1116,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 27 2026",
-   "ytd": 0.67,
-   "ytdText": "0.67%",
+   "asOfDate": "Nov 30 2026",
+   "ytd": 0.53,
+   "ytdText": "0.53%",
    "yr1": 0.85,
    "yr3": 5.6,
    "yr5": -0.48,
@@ -1131,7 +1136,7 @@
   }
  },
  "metrics": {
-  "ytd": 0.67,
+  "ytd": 0.53,
   "tr1y": 0.85,
   "tr3y": 17.76,
   "tr5y": -2.35,
@@ -1149,7 +1154,7 @@
   "secYield": 4.63,
   "secYieldText": "4.63%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-11-27",
+  "ytdAsOf": "2026-11-30",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-10-31"
  },
@@ -1157,11 +1162,11 @@
  "providerCategory": "Municipal Bond",
  "terGross": "0.32%",
  "terGrossValue": 0.32,
- "netAssetsAsOf": "Nov 27 2026",
+ "netAssetsAsOf": "Nov 30 2026",
  "holdings": {
-  "totalRows": 2219,
+  "totalRows": 2222,
   "pageSize": 250,
-  "asOfDate": "Nov 26 2026",
+  "asOfDate": "Nov 27 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/high-yield-muni-etf-hyd/downloads/holdings/)",
   "pageCount": 9,
   "pages": [
@@ -1177,9 +1182,9 @@
   ]
  },
  "history": {
-  "totalRows": 4853,
+  "totalRows": 4856,
   "pageSize": 1000,
-  "asOfDate": "Nov 27 2026",
+  "asOfDate": "Nov 30 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/high-yield-muni-etf-hyd/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -1190,7 +1195,7 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 4800000000,
+ "totalNetAssets": 4790000000,
  "secYield": 4.63,
  "secYieldValue": 4.63,
  "secYieldText": "4.63%",
@@ -1232,16 +1237,16 @@
   "grossValue": 0.32
  },
  "marketPrice": {
-  "display": "$49.26",
-  "value": 49.26,
-  "asOfDate": "Nov 27 2026"
+  "display": "$49.19",
+  "value": 49.19,
+  "asOfDate": "Nov 30 2026"
  },
  "yields": {
   "dividendYield": 4.52,
   "dividendYieldText": "4.52%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 4.32,
-  "indicatedYieldText": "4.32%",
+  "indicatedYield": 4.23,
+  "indicatedYieldText": "4.23%",
   "distributionYield": 4.52,
   "distributionYieldText": "4.52%",
   "yield12M": 4.3,

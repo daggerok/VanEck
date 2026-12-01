@@ -9,28 +9,28 @@
  "ter": "0.50%",
  "terValue": 0.5,
  "nav": {
-  "display": "$30.29",
-  "value": 30.29,
-  "asOfDate": "Nov 27 2026"
+  "display": "$30.38",
+  "value": 30.38,
+  "asOfDate": "Nov 30 2026"
  },
- "navValue": 30.29,
+ "navValue": 30.38,
  "aum": {
-  "display": "$80.88M",
-  "value": 80881087.23,
-  "asOfDate": "Nov 27 2026",
+  "display": "$81.71M",
+  "value": 81714117.76,
+  "asOfDate": "Nov 30 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 80881087.23,
- "asOfDate": "Nov 27 2026",
+ "aumValue": 81714117.76,
+ "asOfDate": "Nov 30 2026",
  "inceptionDate": "Aug 24 2026",
  "exchange": "NYSE Arca",
- "closePrice": "$30.17",
- "closePriceValue": 30.17,
+ "closePrice": "$30.31",
+ "closePriceValue": 30.31,
  "premiumDiscount": {
-  "display": "-0.12%",
-  "value": -0.12
+  "display": "-0.07%",
+  "value": -0.07
  },
- "premiumDiscountValue": -0.12,
+ "premiumDiscountValue": -0.07,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -89,11 +89,11 @@
  "providerCategory": "U.S. Equity",
  "terGross": "0.50%",
  "terGrossValue": 0.5,
- "netAssetsAsOf": "Nov 27 2026",
+ "netAssetsAsOf": "Nov 30 2026",
  "holdings": {
-  "totalRows": 5,
+  "totalRows": 6,
   "pageSize": 250,
-  "asOfDate": "Nov 26 2026",
+  "asOfDate": "Nov 27 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/us-equity-buffer-july-etf-julv/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -101,16 +101,16 @@
   ]
  },
  "history": {
-  "totalRows": 96,
+  "totalRows": 99,
   "pageSize": 1000,
-  "asOfDate": "Nov 27 2026",
+  "asOfDate": "Nov 30 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/us-equity-buffer-july-etf-julv/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 80880000,
+ "totalNetAssets": 81710000,
  "categoryPath": "Equity > U.S. Equity",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
@@ -147,9 +147,9 @@
   "grossValue": 0.5
  },
  "marketPrice": {
-  "display": "$30.17",
-  "value": 30.17,
-  "asOfDate": "Nov 27 2026"
+  "display": "$30.31",
+  "value": 30.31,
+  "asOfDate": "Nov 30 2026"
  },
  "yields": {
   "dividendYield": null,

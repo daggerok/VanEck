@@ -2,7 +2,7 @@
  "ticker": "EVX",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 7354,
+ "totalRows": 7357,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 05 2024",
+   "NAV": "32.0333",
+   "Close": "32.05",
+   "Volume": "5,320",
+   "Premium/Discount": "0.01",
+   "Total Net Assets": "73,676,516.14",
+   "Index Level": "1,405.73"
+  },
+  {
+   "Date": "Mar 04 2024",
+   "NAV": "32.3858",
+   "Close": "32.40",
+   "Volume": "9,015",
+   "Premium/Discount": "0.02",
+   "Total Net Assets": "74,487,344.71",
+   "Index Level": "1,421.20"
+  },
+  {
+   "Date": "Mar 03 2024",
+   "NAV": "32.4068",
+   "Close": "32.41",
+   "Volume": "",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "74,535,612.02",
+   "Index Level": "1,422.13"
+  },
   {
    "Date": "Mar 02 2024",
    "NAV": "32.4068",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.11",
    "Total Net Assets": "63,180,803.69",
    "Index Level": "1,235.65"
-  },
-  {
-   "Date": "Jun 09 2021",
-   "NAV": "28.6927",
-   "Close": "28.72",
-   "Volume": "2,435",
-   "Premium/Discount": "0.03",
-   "Total Net Assets": "63,123,936.24",
-   "Index Level": "1,234.53"
-  },
-  {
-   "Date": "Jun 08 2021",
-   "NAV": "28.5540",
-   "Close": "28.61",
-   "Volume": "6,160",
-   "Premium/Discount": "0.06",
-   "Total Net Assets": "62,818,864.26",
-   "Index Level": "1,228.55"
-  },
-  {
-   "Date": "Jun 07 2021",
-   "NAV": "28.3626",
-   "Close": "28.42",
-   "Volume": "6,150",
-   "Premium/Discount": "0.06",
-   "Total Net Assets": "62,397,744.21",
-   "Index Level": "1,220.29"
   }
  ]
 }

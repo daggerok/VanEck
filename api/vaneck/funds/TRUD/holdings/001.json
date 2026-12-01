@@ -2,7 +2,7 @@
  "ticker": "TRUD",
  "page": 1,
  "pageSize": 250,
- "totalRows": 5,
+ "totalRows": 6,
  "headers": [
   "Name",
   "Ticker",
@@ -18,41 +18,51 @@
    "Name": "Consumer Discretionary Select Sector Sp",
    "Ticker": "XLY",
    "Identifier": "BBG000BJ1MF9",
-   "Shares Held": "547,615",
+   "Shares Held": "544,517",
    "Asset Category": "Stock",
-   "Market Value": "$64,339,286.35",
+   "Market Value": "$65,325,704.49",
    "Notional Value": "",
-   "Weight": "68.77%"
+   "Weight": "68.37%"
   },
   {
    "Name": "Amazon.Com Inc",
    "Ticker": "AMZN",
    "Identifier": "BBG000BVPV84",
-   "Shares Held": "93,259",
+   "Shares Held": "92,773",
    "Asset Category": "Stock",
-   "Market Value": "$22,795,297.37",
+   "Market Value": "$23,575,474.76",
    "Notional Value": "",
-   "Weight": "24.37%"
+   "Weight": "24.68%"
   },
   {
    "Name": "Tesla Inc",
    "Ticker": "TSLA",
    "Identifier": "BBG000N9MNX3",
-   "Shares Held": "12,613",
+   "Shares Held": "12,543",
    "Asset Category": "Stock",
-   "Market Value": "$4,794,705.82",
+   "Market Value": "$5,017,200.00",
    "Notional Value": "",
-   "Weight": "5.12%"
+   "Weight": "5.25%"
   },
   {
    "Name": "Home Depot Inc/The",
    "Ticker": "HD",
    "Identifier": "BBG000BKZB36",
-   "Shares Held": "4,573",
+   "Shares Held": "4,547",
    "Asset Category": "Stock",
-   "Market Value": "$1,652,041.98",
+   "Market Value": "$1,646,696.05",
    "Notional Value": "",
-   "Weight": "1.77%"
+   "Weight": "1.72%"
+  },
+  {
+   "Name": "",
+   "Ticker": "-USD CASH-",
+   "Identifier": "",
+   "Shares Held": "-16,663",
+   "Asset Category": "Cash Bal",
+   "Market Value": "$-16,662.97",
+   "Notional Value": "",
+   "Weight": "-0.02%"
   },
   {
    "Name": "Other/Cash",
@@ -60,9 +70,9 @@
    "Identifier": "",
    "Shares Held": "",
    "Asset Category": "Cash",
-   "Market Value": "$-23,595.59",
+   "Market Value": "$-6,988.43",
    "Notional Value": "",
-   "Weight": "-0.03%"
+   "Weight": "-0.01%"
   }
  ]
 }

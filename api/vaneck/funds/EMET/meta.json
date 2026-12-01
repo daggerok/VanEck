@@ -9,28 +9,28 @@
  "ter": "0.62%",
  "terValue": 0.62,
  "nav": {
-  "display": "$31.57",
-  "value": 31.57,
-  "asOfDate": "Nov 27 2026"
+  "display": "$31.63",
+  "value": 31.63,
+  "asOfDate": "Nov 30 2026"
  },
- "navValue": 31.57,
+ "navValue": 31.63,
  "aum": {
-  "display": "$26.83M",
-  "value": 26833827.13,
-  "asOfDate": "Nov 27 2026",
+  "display": "$26.89M",
+  "value": 26887728.18,
+  "asOfDate": "Nov 30 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 26833827.13,
- "asOfDate": "Nov 27 2026",
+ "aumValue": 26887728.18,
+ "asOfDate": "Nov 30 2026",
  "inceptionDate": "Nov 09 2021",
  "exchange": "NYSE Arca",
- "closePrice": "$31.30",
- "closePriceValue": 31.3,
+ "closePrice": "$31.72",
+ "closePriceValue": 31.72,
  "premiumDiscount": {
-  "display": "-0.27%",
-  "value": -0.27
+  "display": "0.09%",
+  "value": 0.09
  },
- "premiumDiscountValue": -0.27,
+ "premiumDiscountValue": 0.09,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -66,9 +66,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 27 2026",
-   "ytd": -14.79,
-   "ytdText": "-14.79%",
+   "asOfDate": "Nov 30 2026",
+   "ytd": -14.62,
+   "ytdText": "-14.62%",
    "yr1": 11.6,
    "yr3": 19.41,
    "yr5": null,
@@ -86,7 +86,7 @@
   }
  },
  "metrics": {
-  "ytd": -14.79,
+  "ytd": -14.62,
   "tr1y": 11.6,
   "tr3y": 70.25,
   "tr5y": null,
@@ -104,7 +104,7 @@
   "secYield": 0.66,
   "secYieldText": "0.66%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-11-27",
+  "ytdAsOf": "2026-11-30",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-10-31"
  },
@@ -112,11 +112,11 @@
  "providerCategory": "Natural Resources",
  "terGross": "0.62%",
  "terGrossValue": 0.62,
- "netAssetsAsOf": "Nov 27 2026",
+ "netAssetsAsOf": "Nov 30 2026",
  "holdings": {
-  "totalRows": 61,
+  "totalRows": 65,
   "pageSize": 250,
-  "asOfDate": "Nov 26 2026",
+  "asOfDate": "Nov 27 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/copper-and-electrification-etf-emet/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -124,9 +124,9 @@
   ]
  },
  "history": {
-  "totalRows": 1845,
+  "totalRows": 1848,
   "pageSize": 1000,
-  "asOfDate": "Nov 27 2026",
+  "asOfDate": "Nov 30 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/copper-and-electrification-etf-emet/downloads/fundhistoprices/)",
   "pageCount": 2,
   "pages": [
@@ -134,7 +134,7 @@
    "history/002.json"
   ]
  },
- "totalNetAssets": 26830000,
+ "totalNetAssets": 26890000,
  "indexTicker": "MVGMETTR",
  "indexName": "MarketVector Global Electrification Metals Index",
  "categoryPath": "Equity > Natural Resources",
@@ -173,9 +173,9 @@
   "grossValue": 0.62
  },
  "marketPrice": {
-  "display": "$31.30",
-  "value": 31.3,
-  "asOfDate": "Nov 27 2026"
+  "display": "$31.72",
+  "value": 31.72,
+  "asOfDate": "Nov 30 2026"
  },
  "yields": {
   "dividendYield": 1.62,

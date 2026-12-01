@@ -2,7 +2,7 @@
  "ticker": "EMLC",
  "page": 2,
  "pageSize": 250,
- "totalRows": 504,
+ "totalRows": 523,
  "headers": [
   "Name",
   "Maturity",
@@ -17,13 +17,25 @@
  ],
  "rows": [
   {
+   "Name": "Malaysia Government Investment Issue",
+   "Maturity": "Sep 30 2041",
+   "Identifier": "BBG00ZTNHJR1",
+   "Coupon": "4.417",
+   "Asset Category": "Bond",
+   "Par Value": "31,177,000",
+   "Market Value": "$7,905,843.16",
+   "Weight": "0.17%",
+   "Country": "Malaysia",
+   "Currency": "MYR"
+  },
+  {
    "Name": "Turkiye Government Bond",
    "Maturity": "Sep 05 2035",
    "Identifier": "BBG01X9Y7C53",
    "Coupon": "30.060",
    "Asset Category": "Bond",
    "Par Value": "423,210,000",
-   "Market Value": "$7,918,791.66",
+   "Market Value": "$7,834,953.63",
    "Weight": "0.17%",
    "Country": "Turkey",
    "Currency": "TRY"
@@ -35,34 +47,10 @@
    "Coupon": "6.750",
    "Asset Category": "Bond",
    "Par Value": "711,450,000",
-   "Market Value": "$7,894,364.60",
+   "Market Value": "$7,813,226.77",
    "Weight": "0.17%",
    "Country": "India",
    "Currency": "INR"
-  },
-  {
-   "Name": "Malaysia Government Investment Issue",
-   "Maturity": "Sep 30 2041",
-   "Identifier": "BBG00ZTNHJR1",
-   "Coupon": "4.417",
-   "Asset Category": "Bond",
-   "Par Value": "31,177,000",
-   "Market Value": "$7,866,295.62",
-   "Weight": "0.17%",
-   "Country": "Malaysia",
-   "Currency": "MYR"
-  },
-  {
-   "Name": "Republic Of South Africa Government Bon",
-   "Maturity": "Mar 31 2038",
-   "Identifier": "BBG01PL0CHC5",
-   "Coupon": "10.875",
-   "Asset Category": "Bond",
-   "Par Value": "120,255,000",
-   "Market Value": "$7,780,177.99",
-   "Weight": "0.17%",
-   "Country": "South Africa",
-   "Currency": "ZAR"
   },
   {
    "Name": "Romania Government Bond",
@@ -71,22 +59,10 @@
    "Coupon": "6.850",
    "Asset Category": "Bond",
    "Par Value": "36,985,000",
-   "Market Value": "$7,777,458.25",
+   "Market Value": "$7,780,609.57",
    "Weight": "0.17%",
    "Country": "Romania",
    "Currency": "RON"
-  },
-  {
-   "Name": "Inter-American Development Bank",
-   "Maturity": "Oct 06 2030",
-   "Identifier": "BBG01JGWCHR9",
-   "Coupon": "7.350",
-   "Asset Category": "Bond",
-   "Par Value": "725,000,000",
-   "Market Value": "$7,736,465.43",
-   "Weight": "0.17%",
-   "Country": "United States",
-   "Currency": "INR"
   },
   {
    "Name": "Malaysia Government Investment Issue",
@@ -95,22 +71,10 @@
    "Coupon": "4.245",
    "Asset Category": "Bond",
    "Par Value": "30,790,000",
-   "Market Value": "$7,714,696.79",
+   "Market Value": "$7,724,104.55",
    "Weight": "0.17%",
    "Country": "Malaysia",
    "Currency": "MYR"
-  },
-  {
-   "Name": "Turkiye Government Bond",
-   "Maturity": "Jul 19 2028",
-   "Identifier": "BBG01HLHQ9M8",
-   "Coupon": "17.300",
-   "Asset Category": "Bond",
-   "Par Value": "465,331,000",
-   "Market Value": "$7,690,277.76",
-   "Weight": "0.17%",
-   "Country": "Turkey",
-   "Currency": "TRY"
   },
   {
    "Name": "China Government Bond",
@@ -119,10 +83,46 @@
    "Coupon": "1.670",
    "Asset Category": "Bond",
    "Par Value": "50,240,000",
-   "Market Value": "$7,632,027.78",
-   "Weight": "0.17%",
+   "Market Value": "$7,652,361.11",
+   "Weight": "0.16%",
    "Country": "China",
    "Currency": "CNY"
+  },
+  {
+   "Name": "Inter-American Development Bank",
+   "Maturity": "Oct 06 2030",
+   "Identifier": "BBG01JGWCHR9",
+   "Coupon": "7.350",
+   "Asset Category": "Bond",
+   "Par Value": "725,000,000",
+   "Market Value": "$7,649,481.44",
+   "Weight": "0.16%",
+   "Country": "United States",
+   "Currency": "INR"
+  },
+  {
+   "Name": "Hungary Government Bond",
+   "Maturity": "Nov 28 2029",
+   "Identifier": "BBG01W8Y0WQ6",
+   "Coupon": "6.000",
+   "Asset Category": "Bond",
+   "Par Value": "2,550,800,000",
+   "Market Value": "$7,632,850.24",
+   "Weight": "0.16%",
+   "Country": "Hungary",
+   "Currency": "HUF"
+  },
+  {
+   "Name": "Turkiye Government Bond",
+   "Maturity": "Jul 19 2028",
+   "Identifier": "BBG01HLHQ9M8",
+   "Coupon": "17.300",
+   "Asset Category": "Bond",
+   "Par Value": "465,331,000",
+   "Market Value": "$7,625,874.42",
+   "Weight": "0.16%",
+   "Country": "Turkey",
+   "Currency": "TRY"
   },
   {
    "Name": "Romania Government Bond",
@@ -131,7 +131,7 @@
    "Coupon": "5.000",
    "Asset Category": "Bond",
    "Par Value": "36,525,000",
-   "Market Value": "$7,542,601.25",
+   "Market Value": "$7,536,893.76",
    "Weight": "0.16%",
    "Country": "Romania",
    "Currency": "RON"
@@ -143,7 +143,7 @@
    "Coupon": "11.250",
    "Asset Category": "Bond",
    "Par Value": "405,400,000",
-   "Market Value": "$7,484,560.48",
+   "Market Value": "$7,514,562.11",
    "Weight": "0.16%",
    "Country": "Dominican Republic",
    "Currency": "DOP"
@@ -155,22 +155,10 @@
    "Coupon": "5.875",
    "Asset Category": "Bond",
    "Par Value": "135,223,000,000",
-   "Market Value": "$7,470,772.04",
+   "Market Value": "$7,462,598.44",
    "Weight": "0.16%",
    "Country": "Indonesia",
    "Currency": "IDR"
-  },
-  {
-   "Name": "International Bank For Reconstruction &",
-   "Maturity": "Apr 17 2030",
-   "Identifier": "BBG01G54JB31",
-   "Coupon": "6.500",
-   "Asset Category": "Bond",
-   "Par Value": "691,900,000",
-   "Market Value": "$7,465,599.61",
-   "Weight": "0.16%",
-   "Country": "United States",
-   "Currency": "INR"
   },
   {
    "Name": "Bonos De La Tesoreria De La Republica E",
@@ -179,22 +167,22 @@
    "Coupon": "5.000",
    "Asset Category": "Bond",
    "Par Value": "7,645,000,000",
-   "Market Value": "$7,391,915.03",
+   "Market Value": "$7,434,925.08",
    "Weight": "0.16%",
    "Country": "Chile",
    "Currency": "CLP"
   },
   {
-   "Name": "Malaysia Government Investment Issue",
-   "Maturity": "Jul 16 2040",
-   "Identifier": "BBG01RQ1WQV1",
-   "Coupon": "3.974",
+   "Name": "International Bank For Reconstruction &",
+   "Maturity": "Apr 17 2030",
+   "Identifier": "BBG01G54JB31",
+   "Coupon": "6.500",
    "Asset Category": "Bond",
-   "Par Value": "30,110,000",
-   "Market Value": "$7,356,439.61",
+   "Par Value": "691,900,000",
+   "Market Value": "$7,400,609.23",
    "Weight": "0.16%",
-   "Country": "Malaysia",
-   "Currency": "MYR"
+   "Country": "United States",
+   "Currency": "INR"
   },
   {
    "Name": "Peru Government Bond",
@@ -203,10 +191,22 @@
    "Coupon": "5.940",
    "Asset Category": "Bond",
    "Par Value": "24,513,000",
-   "Market Value": "$7,308,228.77",
+   "Market Value": "$7,398,791.87",
    "Weight": "0.16%",
    "Country": "Peru",
    "Currency": "PEN"
+  },
+  {
+   "Name": "Malaysia Government Investment Issue",
+   "Maturity": "Jul 16 2040",
+   "Identifier": "BBG01RQ1WQV1",
+   "Coupon": "3.974",
+   "Asset Category": "Bond",
+   "Par Value": "30,110,000",
+   "Market Value": "$7,369,142.37",
+   "Weight": "0.16%",
+   "Country": "Malaysia",
+   "Currency": "MYR"
   },
   {
    "Name": "International Finance Corp",
@@ -215,7 +215,7 @@
    "Coupon": "7.500",
    "Asset Category": "Bond",
    "Par Value": "133,390,000",
-   "Market Value": "$7,298,998.56",
+   "Market Value": "$7,329,699.03",
    "Weight": "0.16%",
    "Country": "Supra-National",
    "Currency": "MXN"
@@ -227,7 +227,7 @@
    "Coupon": "8.250",
    "Asset Category": "Bond",
    "Par Value": "128,282,000,000",
-   "Market Value": "$7,264,257.41",
+   "Market Value": "$7,284,254.57",
    "Weight": "0.16%",
    "Country": "Indonesia",
    "Currency": "IDR"
@@ -239,22 +239,10 @@
    "Coupon": "3.612",
    "Asset Category": "Bond",
    "Par Value": "30,192,000",
-   "Market Value": "$7,230,830.73",
+   "Market Value": "$7,234,647.34",
    "Weight": "0.16%",
    "Country": "Malaysia",
    "Currency": "MYR"
-  },
-  {
-   "Name": "Inter-American Development Bank",
-   "Maturity": "Apr 17 2033",
-   "Identifier": "BBG01G2Q8610",
-   "Coupon": "7.000",
-   "Asset Category": "Bond",
-   "Par Value": "672,000,000",
-   "Market Value": "$7,190,493.93",
-   "Weight": "0.16%",
-   "Country": "United States",
-   "Currency": "INR"
   },
   {
    "Name": "China Government Bond",
@@ -263,10 +251,22 @@
    "Coupon": "2.050",
    "Asset Category": "Bond",
    "Par Value": "46,220,000",
-   "Market Value": "$7,148,591.10",
+   "Market Value": "$7,171,130.12",
    "Weight": "0.15%",
    "Country": "China",
    "Currency": "CNY"
+  },
+  {
+   "Name": "Mexican Bonos",
+   "Maturity": "Nov 20 2036",
+   "Identifier": "BBG0000F35R1",
+   "Coupon": "10.000",
+   "Asset Category": "Bond",
+   "Par Value": "127,191,100",
+   "Market Value": "$7,169,946.15",
+   "Weight": "0.15%",
+   "Country": "Mexico",
+   "Currency": "MXN"
   },
   {
    "Name": "China Government Bond",
@@ -275,7 +275,7 @@
    "Coupon": "2.120",
    "Asset Category": "Bond",
    "Par Value": "45,620,000",
-   "Market Value": "$7,144,463.43",
+   "Market Value": "$7,163,941.06",
    "Weight": "0.15%",
    "Country": "China",
    "Currency": "CNY"
@@ -287,46 +287,22 @@
    "Coupon": "7.650",
    "Asset Category": "Bond",
    "Par Value": "32,990,000",
-   "Market Value": "$7,141,511.30",
+   "Market Value": "$7,142,776.48",
    "Weight": "0.15%",
    "Country": "Romania",
    "Currency": "RON"
   },
   {
-   "Name": "Mexican Bonos",
-   "Maturity": "Nov 20 2036",
-   "Identifier": "BBG0000F35R1",
-   "Coupon": "10.000",
+   "Name": "Inter-American Development Bank",
+   "Maturity": "Apr 17 2033",
+   "Identifier": "BBG01G2Q8610",
+   "Coupon": "7.000",
    "Asset Category": "Bond",
-   "Par Value": "127,191,100",
-   "Market Value": "$7,123,796.09",
+   "Par Value": "672,000,000",
+   "Market Value": "$7,105,400.30",
    "Weight": "0.15%",
-   "Country": "Mexico",
-   "Currency": "MXN"
-  },
-  {
-   "Name": "India Government Bond",
-   "Maturity": "Jul 24 2037",
-   "Identifier": "BBG01HH2H0P2",
-   "Coupon": "7.180",
-   "Asset Category": "Bond",
-   "Par Value": "641,960,000",
-   "Market Value": "$7,106,010.29",
-   "Weight": "0.15%",
-   "Country": "India",
+   "Country": "United States",
    "Currency": "INR"
-  },
-  {
-   "Name": "Romania Government Bond",
-   "Maturity": "Jul 26 2027",
-   "Identifier": "BBG002PHHG51",
-   "Coupon": "5.800",
-   "Asset Category": "Bond",
-   "Par Value": "33,830,000",
-   "Market Value": "$7,051,190.73",
-   "Weight": "0.15%",
-   "Country": "Romania",
-   "Currency": "RON"
   },
   {
    "Name": "Bonos De La Tesoreria De La Republica E",
@@ -335,34 +311,34 @@
    "Coupon": "6.200",
    "Asset Category": "Bond",
    "Par Value": "7,140,000,000",
-   "Market Value": "$7,050,249.00",
+   "Market Value": "$7,103,049.12",
    "Weight": "0.15%",
    "Country": "Chile",
    "Currency": "CLP"
   },
   {
-   "Name": "African Development Bank",
-   "Maturity": "May 23 2035",
-   "Identifier": "BBG01V2ZXN03",
-   "Coupon": "6.550",
+   "Name": "Romania Government Bond",
+   "Maturity": "Jul 26 2027",
+   "Identifier": "BBG002PHHG51",
+   "Coupon": "5.800",
    "Asset Category": "Bond",
-   "Par Value": "696,500,000",
-   "Market Value": "$6,968,043.22",
+   "Par Value": "33,830,000",
+   "Market Value": "$7,046,548.33",
    "Weight": "0.15%",
-   "Country": "Côte D'Ivoire",
-   "Currency": "INR"
+   "Country": "Romania",
+   "Currency": "RON"
   },
   {
-   "Name": "China Government Bond",
-   "Maturity": "Mar 25 2033",
-   "Identifier": "BBG0210JHGW4",
-   "Coupon": "1.660",
+   "Name": "India Government Bond",
+   "Maturity": "Jul 24 2037",
+   "Identifier": "BBG01HH2H0P2",
+   "Coupon": "7.180",
    "Asset Category": "Bond",
-   "Par Value": "45,110,000",
-   "Market Value": "$6,935,438.17",
+   "Par Value": "641,960,000",
+   "Market Value": "$7,004,892.06",
    "Weight": "0.15%",
-   "Country": "China",
-   "Currency": "CNY"
+   "Country": "India",
+   "Currency": "INR"
   },
   {
    "Name": "European Bank For Reconstruction & Deve",
@@ -371,22 +347,34 @@
    "Coupon": "2.750",
    "Asset Category": "Bond",
    "Par Value": "43,310,000",
-   "Market Value": "$6,935,311.86",
+   "Market Value": "$6,957,691.56",
    "Weight": "0.15%",
    "Country": "United Kingdom",
    "Currency": "CNY"
   },
   {
-   "Name": "Malaysia Government Bond",
-   "Maturity": "Jul 15 2055",
-   "Identifier": "BBG01W047PJ6",
-   "Coupon": "3.917",
+   "Name": "China Government Bond",
+   "Maturity": "Mar 25 2033",
+   "Identifier": "BBG0210JHGW4",
+   "Coupon": "1.660",
    "Asset Category": "Bond",
-   "Par Value": "29,325,000",
-   "Market Value": "$6,743,926.35",
+   "Par Value": "45,110,000",
+   "Market Value": "$6,955,034.65",
    "Weight": "0.15%",
-   "Country": "Malaysia",
-   "Currency": "MYR"
+   "Country": "China",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "African Development Bank",
+   "Maturity": "May 23 2035",
+   "Identifier": "BBG01V2ZXN03",
+   "Coupon": "6.550",
+   "Asset Category": "Bond",
+   "Par Value": "696,500,000",
+   "Market Value": "$6,874,448.14",
+   "Weight": "0.15%",
+   "Country": "Côte D'Ivoire",
+   "Currency": "INR"
   },
   {
    "Name": "Kreditanstalt Fuer Wiederaufbau",
@@ -395,10 +383,22 @@
    "Coupon": "3.500",
    "Asset Category": "Bond",
    "Par Value": "27,000,000",
-   "Market Value": "$6,725,459.96",
-   "Weight": "0.15%",
+   "Market Value": "$6,743,169.16",
+   "Weight": "0.14%",
    "Country": "Germany",
    "Currency": "PLN"
+  },
+  {
+   "Name": "Malaysia Government Bond",
+   "Maturity": "Jul 15 2055",
+   "Identifier": "BBG01W047PJ6",
+   "Coupon": "3.917",
+   "Asset Category": "Bond",
+   "Par Value": "29,325,000",
+   "Market Value": "$6,740,966.62",
+   "Weight": "0.14%",
+   "Country": "Malaysia",
+   "Currency": "MYR"
   },
   {
    "Name": "International Bank For Reconstruction &",
@@ -407,22 +407,10 @@
    "Coupon": "5.300",
    "Asset Category": "Bond",
    "Par Value": "141,000,000",
-   "Market Value": "$6,688,987.50",
+   "Market Value": "$6,716,258.49",
    "Weight": "0.14%",
    "Country": "United States",
    "Currency": "MXN"
-  },
-  {
-   "Name": "Malaysia Government Bond",
-   "Maturity": "Jul 06 2048",
-   "Identifier": "BBG00LBZ0M77",
-   "Coupon": "4.921",
-   "Asset Category": "Bond",
-   "Par Value": "24,540,000",
-   "Market Value": "$6,633,718.16",
-   "Weight": "0.14%",
-   "Country": "Malaysia",
-   "Currency": "MYR"
   },
   {
    "Name": "China Government Bond",
@@ -431,10 +419,22 @@
    "Coupon": "1.610",
    "Asset Category": "Bond",
    "Par Value": "43,630,000",
-   "Market Value": "$6,629,339.46",
+   "Market Value": "$6,641,805.72",
    "Weight": "0.14%",
    "Country": "China",
    "Currency": "CNY"
+  },
+  {
+   "Name": "Malaysia Government Bond",
+   "Maturity": "Jul 06 2048",
+   "Identifier": "BBG00LBZ0M77",
+   "Coupon": "4.921",
+   "Asset Category": "Bond",
+   "Par Value": "24,540,000",
+   "Market Value": "$6,638,529.68",
+   "Weight": "0.14%",
+   "Country": "Malaysia",
+   "Currency": "MYR"
   },
   {
    "Name": "China Government Bond",
@@ -443,7 +443,7 @@
    "Coupon": "1.550",
    "Asset Category": "Bond",
    "Par Value": "43,250,000",
-   "Market Value": "$6,585,102.28",
+   "Market Value": "$6,606,067.07",
    "Weight": "0.14%",
    "Country": "China",
    "Currency": "CNY"
@@ -455,22 +455,10 @@
    "Coupon": "5.300",
    "Asset Category": "Bond",
    "Par Value": "7,165,000,000",
-   "Market Value": "$6,527,668.80",
+   "Market Value": "$6,583,494.09",
    "Weight": "0.14%",
    "Country": "Chile",
    "Currency": "CLP"
-  },
-  {
-   "Name": "India Government Bond",
-   "Maturity": "Feb 16 2031",
-   "Identifier": "BBG020453052",
-   "Coupon": "6.360",
-   "Asset Category": "Bond",
-   "Par Value": "606,200,000",
-   "Market Value": "$6,526,378.03",
-   "Weight": "0.14%",
-   "Country": "India",
-   "Currency": "INR"
   },
   {
    "Name": "Czech Republic Government Bond",
@@ -479,7 +467,7 @@
    "Coupon": "6.200",
    "Asset Category": "Bond",
    "Par Value": "132,940,000",
-   "Market Value": "$6,495,056.30",
+   "Market Value": "$6,497,840.67",
    "Weight": "0.14%",
    "Country": "Czech Republic",
    "Currency": "CZK"
@@ -491,7 +479,7 @@
    "Coupon": "4.850",
    "Asset Category": "Bond",
    "Par Value": "32,515,000",
-   "Market Value": "$6,478,944.90",
+   "Market Value": "$6,486,872.91",
    "Weight": "0.14%",
    "Country": "Romania",
    "Currency": "RON"
@@ -503,10 +491,34 @@
    "Coupon": "6.250",
    "Asset Category": "Bond",
    "Par Value": "113,800,000,000",
-   "Market Value": "$6,465,845.47",
+   "Market Value": "$6,475,755.40",
    "Weight": "0.14%",
    "Country": "United States",
    "Currency": "IDR"
+  },
+  {
+   "Name": "India Government Bond",
+   "Maturity": "Feb 16 2031",
+   "Identifier": "BBG020453052",
+   "Coupon": "6.360",
+   "Asset Category": "Bond",
+   "Par Value": "606,200,000",
+   "Market Value": "$6,461,429.64",
+   "Weight": "0.14%",
+   "Country": "India",
+   "Currency": "INR"
+  },
+  {
+   "Name": "Republic Of Poland Government Bond",
+   "Maturity": "Oct 25 2031",
+   "Identifier": "BBG024NT0009",
+   "Coupon": "4.750",
+   "Asset Category": "Bond",
+   "Par Value": "26,950,000",
+   "Market Value": "$6,426,174.68",
+   "Weight": "0.14%",
+   "Country": "Poland",
+   "Currency": "PLN"
   },
   {
    "Name": "China Government Bond",
@@ -515,21 +527,9 @@
    "Coupon": "2.350",
    "Asset Category": "Bond",
    "Par Value": "39,930,000",
-   "Market Value": "$6,398,455.39",
+   "Market Value": "$6,412,678.93",
    "Weight": "0.14%",
    "Country": "China",
-   "Currency": "CNY"
-  },
-  {
-   "Name": "International Bank For Reconstruction &",
-   "Maturity": "Aug 02 2033",
-   "Identifier": "BBG01P0K1LR1",
-   "Coupon": "2.500",
-   "Asset Category": "Bond",
-   "Par Value": "40,000,000",
-   "Market Value": "$6,315,212.99",
-   "Weight": "0.14%",
-   "Country": "United States",
    "Currency": "CNY"
   },
   {
@@ -539,10 +539,22 @@
    "Coupon": "2.250",
    "Asset Category": "Bond",
    "Par Value": "2,644,890,000",
-   "Market Value": "$6,287,424.55",
+   "Market Value": "$6,373,326.17",
    "Weight": "0.14%",
    "Country": "Hungary",
    "Currency": "HUF"
+  },
+  {
+   "Name": "International Bank For Reconstruction &",
+   "Maturity": "Aug 02 2033",
+   "Identifier": "BBG01P0K1LR1",
+   "Coupon": "2.500",
+   "Asset Category": "Bond",
+   "Par Value": "40,000,000",
+   "Market Value": "$6,336,698.10",
+   "Weight": "0.14%",
+   "Country": "United States",
+   "Currency": "CNY"
   },
   {
    "Name": "China Government Bond",
@@ -551,7 +563,7 @@
    "Coupon": "1.660",
    "Asset Category": "Bond",
    "Par Value": "40,660,000",
-   "Market Value": "$6,278,036.73",
+   "Market Value": "$6,291,714.18",
    "Weight": "0.14%",
    "Country": "China",
    "Currency": "CNY"
@@ -563,22 +575,10 @@
    "Coupon": "4.150",
    "Asset Category": "Bond",
    "Par Value": "30,045,000",
-   "Market Value": "$6,230,094.06",
-   "Weight": "0.14%",
+   "Market Value": "$6,226,810.19",
+   "Weight": "0.13%",
    "Country": "Romania",
    "Currency": "RON"
-  },
-  {
-   "Name": "Inter-American Development Bank",
-   "Maturity": "Jan 25 2029",
-   "Identifier": "BBG01KYM6GD2",
-   "Coupon": "7.000",
-   "Asset Category": "Bond",
-   "Par Value": "555,000,000",
-   "Market Value": "$6,183,473.34",
-   "Weight": "0.13%",
-   "Country": "United States",
-   "Currency": "INR"
   },
   {
    "Name": "International Bank For Reconstruction &",
@@ -587,21 +587,21 @@
    "Coupon": "2.500",
    "Asset Category": "Bond",
    "Par Value": "39,000,000",
-   "Market Value": "$6,172,463.76",
+   "Market Value": "$6,190,819.90",
    "Weight": "0.13%",
    "Country": "United States",
    "Currency": "CNY"
   },
   {
-   "Name": "India Government Bond",
-   "Maturity": "Jun 18 2031",
-   "Identifier": "BBG01N8D6X48",
-   "Coupon": "7.020",
+   "Name": "Inter-American Development Bank",
+   "Maturity": "Jan 25 2029",
+   "Identifier": "BBG01KYM6GD2",
+   "Coupon": "7.000",
    "Asset Category": "Bond",
-   "Par Value": "550,530,000",
-   "Market Value": "$6,149,427.40",
+   "Par Value": "555,000,000",
+   "Market Value": "$6,142,431.99",
    "Weight": "0.13%",
-   "Country": "India",
+   "Country": "United States",
    "Currency": "INR"
   },
   {
@@ -611,7 +611,7 @@
    "Coupon": "0.050",
    "Asset Category": "Bond",
    "Par Value": "155,130,000",
-   "Market Value": "$6,099,459.37",
+   "Market Value": "$6,094,171.38",
    "Weight": "0.13%",
    "Country": "Czech Republic",
    "Currency": "CZK"
@@ -623,22 +623,22 @@
    "Coupon": "3.476",
    "Asset Category": "Bond",
    "Par Value": "25,272,000",
-   "Market Value": "$6,078,775.20",
+   "Market Value": "$6,092,035.18",
    "Weight": "0.13%",
    "Country": "Malaysia",
    "Currency": "MYR"
   },
   {
-   "Name": "Serbia Treasury Bonds",
-   "Maturity": "Jul 30 2030",
-   "Identifier": "BBG01W9RRXP0",
-   "Coupon": "4.500",
+   "Name": "India Government Bond",
+   "Maturity": "Jun 18 2031",
+   "Identifier": "BBG01N8D6X48",
+   "Coupon": "7.020",
    "Asset Category": "Bond",
-   "Par Value": "656,380,000",
-   "Market Value": "$6,050,085.75",
+   "Par Value": "550,530,000",
+   "Market Value": "$6,076,543.86",
    "Weight": "0.13%",
-   "Country": "Serbia",
-   "Currency": "RSD"
+   "Country": "India",
+   "Currency": "INR"
   },
   {
    "Name": "China Government Bond",
@@ -647,7 +647,7 @@
    "Coupon": "2.680",
    "Asset Category": "Bond",
    "Par Value": "38,400,000",
-   "Market Value": "$6,035,801.14",
+   "Market Value": "$6,053,224.88",
    "Weight": "0.13%",
    "Country": "China",
    "Currency": "CNY"
@@ -659,34 +659,22 @@
    "Coupon": "2.550",
    "Asset Category": "Bond",
    "Par Value": "39,030,000",
-   "Market Value": "$6,017,824.82",
+   "Market Value": "$6,036,471.26",
    "Weight": "0.13%",
    "Country": "China",
    "Currency": "CNY"
   },
   {
-   "Name": "Republic Of Poland Government Bond",
-   "Maturity": "Oct 25 2031",
-   "Identifier": "BBG024NT0009",
-   "Coupon": "4.750",
+   "Name": "Serbia Treasury Bonds",
+   "Maturity": "Jul 30 2030",
+   "Identifier": "BBG01W9RRXP0",
+   "Coupon": "4.500",
    "Asset Category": "Bond",
-   "Par Value": "25,180,000",
-   "Market Value": "$5,968,191.30",
+   "Par Value": "656,380,000",
+   "Market Value": "$6,027,828.20",
    "Weight": "0.13%",
-   "Country": "Poland",
-   "Currency": "PLN"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "May 25 2029",
-   "Identifier": "BBG022HBTDW5",
-   "Coupon": "1.260",
-   "Asset Category": "Bond",
-   "Par Value": "39,440,000",
-   "Market Value": "$5,961,086.75",
-   "Weight": "0.13%",
-   "Country": "China",
-   "Currency": "CNY"
+   "Country": "Serbia",
+   "Currency": "RSD"
   },
   {
    "Name": "Bonos De La Tesoreria De La Republica E",
@@ -695,22 +683,22 @@
    "Coupon": "5.800",
    "Asset Category": "Bond",
    "Par Value": "6,185,000,000",
-   "Market Value": "$5,952,354.03",
+   "Market Value": "$5,989,962.68",
    "Weight": "0.13%",
    "Country": "Chile",
    "Currency": "CLP"
   },
   {
-   "Name": "Malaysia Government Bond",
-   "Maturity": "May 31 2035",
-   "Identifier": "BBG008QQJ434",
-   "Coupon": "4.254",
+   "Name": "China Government Bond",
+   "Maturity": "May 25 2029",
+   "Identifier": "BBG022HBTDW5",
+   "Coupon": "1.260",
    "Asset Category": "Bond",
-   "Par Value": "23,201,000",
-   "Market Value": "$5,942,120.50",
+   "Par Value": "39,440,000",
+   "Market Value": "$5,979,659.83",
    "Weight": "0.13%",
-   "Country": "Malaysia",
-   "Currency": "MYR"
+   "Country": "China",
+   "Currency": "CNY"
   },
   {
    "Name": "Czech Republic Government Bond",
@@ -719,7 +707,7 @@
    "Coupon": "4.200",
    "Asset Category": "Bond",
    "Par Value": "137,020,000",
-   "Market Value": "$5,933,531.16",
+   "Market Value": "$5,942,719.68",
    "Weight": "0.13%",
    "Country": "Czech Republic",
    "Currency": "CZK"
@@ -731,55 +719,7 @@
    "Coupon": "1.750",
    "Asset Category": "Bond",
    "Par Value": "38,660,000",
-   "Market Value": "$5,905,527.81",
-   "Weight": "0.13%",
-   "Country": "China",
-   "Currency": "CNY"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Aug 15 2028",
-   "Identifier": "BBG01WKXJ191",
-   "Coupon": "1.420",
-   "Asset Category": "Bond",
-   "Par Value": "38,510,000",
-   "Market Value": "$5,812,089.42",
-   "Weight": "0.13%",
-   "Country": "China",
-   "Currency": "CNY"
-  },
-  {
-   "Name": "Indonesia Treasury Bond",
-   "Maturity": "May 15 2038",
-   "Identifier": "BBG00HDDV9B3",
-   "Coupon": "7.500",
-   "Asset Category": "Bond",
-   "Par Value": "107,262,000,000",
-   "Market Value": "$5,773,168.44",
-   "Weight": "0.13%",
-   "Country": "Indonesia",
-   "Currency": "IDR"
-  },
-  {
-   "Name": "India Government Bond",
-   "Maturity": "Apr 18 2029",
-   "Identifier": "BBG016PTLZQ5",
-   "Coupon": "7.100",
-   "Asset Category": "Bond",
-   "Par Value": "524,860,000",
-   "Market Value": "$5,769,763.67",
-   "Weight": "0.13%",
-   "Country": "India",
-   "Currency": "INR"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "May 23 2029",
-   "Identifier": "BBG00P4YS442",
-   "Coupon": "3.290",
-   "Asset Category": "Bond",
-   "Par Value": "36,430,000",
-   "Market Value": "$5,768,680.04",
+   "Market Value": "$5,920,112.37",
    "Weight": "0.13%",
    "Country": "China",
    "Currency": "CNY"
@@ -791,10 +731,58 @@
    "Coupon": "6.500",
    "Asset Category": "Bond",
    "Par Value": "127,325,779",
-   "Market Value": "$5,747,946.09",
-   "Weight": "0.12%",
+   "Market Value": "$5,919,896.23",
+   "Weight": "0.13%",
    "Country": "South Africa",
    "Currency": "ZAR"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Aug 15 2028",
+   "Identifier": "BBG01WKXJ191",
+   "Coupon": "1.420",
+   "Asset Category": "Bond",
+   "Par Value": "38,510,000",
+   "Market Value": "$5,829,829.39",
+   "Weight": "0.13%",
+   "Country": "China",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "Malaysia Government Bond",
+   "Maturity": "May 31 2035",
+   "Identifier": "BBG008QQJ434",
+   "Coupon": "4.254",
+   "Asset Category": "Bond",
+   "Par Value": "23,201,000",
+   "Market Value": "$5,829,295.11",
+   "Weight": "0.13%",
+   "Country": "Malaysia",
+   "Currency": "MYR"
+  },
+  {
+   "Name": "Indonesia Treasury Bond",
+   "Maturity": "May 15 2038",
+   "Identifier": "BBG00HDDV9B3",
+   "Coupon": "7.500",
+   "Asset Category": "Bond",
+   "Par Value": "107,262,000,000",
+   "Market Value": "$5,794,619.65",
+   "Weight": "0.12%",
+   "Country": "Indonesia",
+   "Currency": "IDR"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "May 23 2029",
+   "Identifier": "BBG00P4YS442",
+   "Coupon": "3.290",
+   "Asset Category": "Bond",
+   "Par Value": "36,430,000",
+   "Market Value": "$5,786,956.90",
+   "Weight": "0.12%",
+   "Country": "China",
+   "Currency": "CNY"
   },
   {
    "Name": "Thailand Government Bond",
@@ -803,10 +791,22 @@
    "Coupon": "2.000",
    "Asset Category": "Bond",
    "Par Value": "205,473,000",
-   "Market Value": "$5,701,640.88",
+   "Market Value": "$5,784,943.93",
    "Weight": "0.12%",
    "Country": "Thailand",
    "Currency": "THB"
+  },
+  {
+   "Name": "India Government Bond",
+   "Maturity": "Apr 18 2029",
+   "Identifier": "BBG016PTLZQ5",
+   "Coupon": "7.100",
+   "Asset Category": "Bond",
+   "Par Value": "524,860,000",
+   "Market Value": "$5,720,802.51",
+   "Weight": "0.12%",
+   "Country": "India",
+   "Currency": "INR"
   },
   {
    "Name": "Indonesia Treasury Bond",
@@ -815,22 +815,10 @@
    "Coupon": "8.750",
    "Asset Category": "Bond",
    "Par Value": "99,533,000,000",
-   "Market Value": "$5,697,486.73",
+   "Market Value": "$5,704,426.87",
    "Weight": "0.12%",
    "Country": "Indonesia",
    "Currency": "IDR"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Apr 25 2056",
-   "Identifier": "BBG021RRWPV1",
-   "Coupon": "2.200",
-   "Asset Category": "Bond",
-   "Par Value": "36,800,000",
-   "Market Value": "$5,679,390.84",
-   "Weight": "0.12%",
-   "Country": "China",
-   "Currency": "CNY"
   },
   {
    "Name": "China Government Bond",
@@ -839,7 +827,19 @@
    "Coupon": "2.670",
    "Asset Category": "Bond",
    "Par Value": "34,840,000",
-   "Market Value": "$5,665,740.51",
+   "Market Value": "$5,675,140.33",
+   "Weight": "0.12%",
+   "Country": "China",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Apr 25 2056",
+   "Identifier": "BBG021RRWPV1",
+   "Coupon": "2.200",
+   "Asset Category": "Bond",
+   "Par Value": "36,800,000",
+   "Market Value": "$5,658,785.65",
    "Weight": "0.12%",
    "Country": "China",
    "Currency": "CNY"
@@ -851,7 +851,7 @@
    "Coupon": "1.620",
    "Asset Category": "Bond",
    "Par Value": "37,300,000",
-   "Market Value": "$5,634,631.74",
+   "Market Value": "$5,652,027.19",
    "Weight": "0.12%",
    "Country": "China",
    "Currency": "CNY"
@@ -863,7 +863,7 @@
    "Coupon": "2.110",
    "Asset Category": "Bond",
    "Par Value": "35,640,000",
-   "Market Value": "$5,624,692.87",
+   "Market Value": "$5,636,411.38",
    "Weight": "0.12%",
    "Country": "China",
    "Currency": "CNY"
@@ -875,7 +875,7 @@
    "Coupon": "4.750",
    "Asset Category": "Bond",
    "Par Value": "31,570,000",
-   "Market Value": "$5,616,660.29",
+   "Market Value": "$5,612,234.73",
    "Weight": "0.12%",
    "Country": "Romania",
    "Currency": "RON"
@@ -887,22 +887,10 @@
    "Coupon": "2.540",
    "Asset Category": "Bond",
    "Par Value": "34,720,000",
-   "Market Value": "$5,582,668.56",
+   "Market Value": "$5,600,364.01",
    "Weight": "0.12%",
    "Country": "China",
    "Currency": "CNY"
-  },
-  {
-   "Name": "India Government Bond",
-   "Maturity": "Nov 13 2030",
-   "Identifier": "BBG01K22CM50",
-   "Coupon": "7.320",
-   "Asset Category": "Bond",
-   "Par Value": "506,070,000",
-   "Market Value": "$5,560,965.21",
-   "Weight": "0.12%",
-   "Country": "India",
-   "Currency": "INR"
   },
   {
    "Name": "Romania Government Bond",
@@ -911,31 +899,19 @@
    "Coupon": "7.500",
    "Asset Category": "Bond",
    "Par Value": "25,785,000",
-   "Market Value": "$5,540,666.77",
+   "Market Value": "$5,542,421.53",
    "Weight": "0.12%",
    "Country": "Romania",
    "Currency": "RON"
   },
   {
-   "Name": "International Bank For Reconstruction &",
-   "Maturity": "Jul 22 2029",
-   "Identifier": "BBG01KYL9Q67",
-   "Coupon": "7.050",
-   "Asset Category": "Bond",
-   "Par Value": "514,000,000",
-   "Market Value": "$5,534,880.34",
-   "Weight": "0.12%",
-   "Country": "United States",
-   "Currency": "INR"
-  },
-  {
    "Name": "India Government Bond",
-   "Maturity": "Jul 21 2030",
-   "Identifier": "BBG01W3DD458",
-   "Coupon": "6.010",
+   "Maturity": "Nov 13 2030",
+   "Identifier": "BBG01K22CM50",
+   "Coupon": "7.320",
    "Asset Category": "Bond",
-   "Par Value": "514,550,000",
-   "Market Value": "$5,533,621.54",
+   "Par Value": "506,070,000",
+   "Market Value": "$5,505,206.06",
    "Weight": "0.12%",
    "Country": "India",
    "Currency": "INR"
@@ -947,7 +923,43 @@
    "Coupon": "1.630",
    "Asset Category": "Bond",
    "Par Value": "36,030,000",
-   "Market Value": "$5,473,221.95",
+   "Market Value": "$5,488,612.96",
+   "Weight": "0.12%",
+   "Country": "China",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "International Bank For Reconstruction &",
+   "Maturity": "Jul 22 2029",
+   "Identifier": "BBG01KYL9Q67",
+   "Coupon": "7.050",
+   "Asset Category": "Bond",
+   "Par Value": "514,000,000",
+   "Market Value": "$5,483,682.81",
+   "Weight": "0.12%",
+   "Country": "United States",
+   "Currency": "INR"
+  },
+  {
+   "Name": "India Government Bond",
+   "Maturity": "Jul 21 2030",
+   "Identifier": "BBG01W3DD458",
+   "Coupon": "6.010",
+   "Asset Category": "Bond",
+   "Par Value": "514,550,000",
+   "Market Value": "$5,479,871.47",
+   "Weight": "0.12%",
+   "Country": "India",
+   "Currency": "INR"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Sep 15 2032",
+   "Identifier": "BBG01X2RXCQ3",
+   "Coupon": "1.780",
+   "Asset Category": "Bond",
+   "Par Value": "35,490,000",
+   "Market Value": "$5,473,274.12",
    "Weight": "0.12%",
    "Country": "China",
    "Currency": "CNY"
@@ -959,19 +971,7 @@
    "Coupon": "3.810",
    "Asset Category": "Bond",
    "Par Value": "27,160,000",
-   "Market Value": "$5,470,293.40",
-   "Weight": "0.12%",
-   "Country": "China",
-   "Currency": "CNY"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Sep 15 2032",
-   "Identifier": "BBG01X2RXCQ3",
-   "Coupon": "1.780",
-   "Asset Category": "Bond",
-   "Par Value": "35,490,000",
-   "Market Value": "$5,458,375.99",
+   "Market Value": "$5,461,178.06",
    "Weight": "0.12%",
    "Country": "China",
    "Currency": "CNY"
@@ -983,7 +983,7 @@
    "Coupon": "3.635",
    "Asset Category": "Bond",
    "Par Value": "21,981,000",
-   "Market Value": "$5,409,859.91",
+   "Market Value": "$5,411,372.37",
    "Weight": "0.12%",
    "Country": "Malaysia",
    "Currency": "MYR"
@@ -995,22 +995,10 @@
    "Coupon": "10.750",
    "Asset Category": "Bond",
    "Par Value": "291,600,000",
-   "Market Value": "$5,391,247.20",
+   "Market Value": "$5,398,392.88",
    "Weight": "0.12%",
    "Country": "Dominican Republic",
    "Currency": "DOP"
-  },
-  {
-   "Name": "Romania Government Bond",
-   "Maturity": "Oct 24 2030",
-   "Identifier": "BBG00VZNKHD8",
-   "Coupon": "4.150",
-   "Asset Category": "Bond",
-   "Par Value": "28,655,000",
-   "Market Value": "$5,387,997.68",
-   "Weight": "0.12%",
-   "Country": "Romania",
-   "Currency": "RON"
   },
   {
    "Name": "China Government Bond",
@@ -1019,10 +1007,22 @@
    "Coupon": "2.280",
    "Asset Category": "Bond",
    "Par Value": "33,950,000",
-   "Market Value": "$5,376,914.60",
+   "Market Value": "$5,391,679.37",
    "Weight": "0.12%",
    "Country": "China",
    "Currency": "CNY"
+  },
+  {
+   "Name": "Romania Government Bond",
+   "Maturity": "Oct 24 2030",
+   "Identifier": "BBG00VZNKHD8",
+   "Coupon": "4.150",
+   "Asset Category": "Bond",
+   "Par Value": "28,655,000",
+   "Market Value": "$5,384,410.52",
+   "Weight": "0.12%",
+   "Country": "Romania",
+   "Currency": "RON"
   },
   {
    "Name": "European Bank For Reconstruction & Deve",
@@ -1031,8 +1031,8 @@
    "Coupon": "8.750",
    "Asset Category": "Bond",
    "Par Value": "100,000,000",
-   "Market Value": "$5,320,055.08",
-   "Weight": "0.12%",
+   "Market Value": "$5,336,372.34",
+   "Weight": "0.11%",
    "Country": "United Kingdom",
    "Currency": "MXN"
   },
@@ -1043,10 +1043,22 @@
    "Coupon": "1.950",
    "Asset Category": "Bond",
    "Par Value": "160,580,000",
-   "Market Value": "$5,302,190.46",
+   "Market Value": "$5,306,563.40",
    "Weight": "0.11%",
    "Country": "Czech Republic",
    "Currency": "CZK"
+  },
+  {
+   "Name": "Colombian Tes",
+   "Maturity": "Oct 26 2050",
+   "Identifier": "BBG00X8RDPM5",
+   "Coupon": "7.250",
+   "Asset Category": "Bond",
+   "Par Value": "32,223,900,000",
+   "Market Value": "$5,276,484.68",
+   "Weight": "0.11%",
+   "Country": "Colombia",
+   "Currency": "COP"
   },
   {
    "Name": "China Government Bond",
@@ -1055,7 +1067,7 @@
    "Coupon": "3.270",
    "Asset Category": "Bond",
    "Par Value": "32,170,000",
-   "Market Value": "$5,234,268.49",
+   "Market Value": "$5,249,065.28",
    "Weight": "0.11%",
    "Country": "China",
    "Currency": "CNY"
@@ -1067,22 +1079,22 @@
    "Coupon": "2.600",
    "Asset Category": "Bond",
    "Par Value": "33,090,000",
-   "Market Value": "$5,231,759.70",
+   "Market Value": "$5,246,589.73",
    "Weight": "0.11%",
    "Country": "China",
    "Currency": "CNY"
   },
   {
-   "Name": "India Government Bond",
-   "Maturity": "Jun 20 2027",
-   "Identifier": "BBG0184P1LP6",
-   "Coupon": "7.380",
+   "Name": "Hungary Government Bond",
+   "Maturity": "Apr 25 2041",
+   "Identifier": "BBG00RCZ81Q0",
+   "Coupon": "3.000",
    "Asset Category": "Bond",
-   "Par Value": "465,050,000",
-   "Market Value": "$5,220,194.91",
+   "Par Value": "2,271,450,000",
+   "Market Value": "$5,209,937.87",
    "Weight": "0.11%",
-   "Country": "India",
-   "Currency": "INR"
+   "Country": "Hungary",
+   "Currency": "HUF"
   },
   {
    "Name": "European Bank For Reconstruction & Deve",
@@ -1091,10 +1103,22 @@
    "Coupon": "4.250",
    "Asset Category": "Bond",
    "Par Value": "94,030,000,000",
-   "Market Value": "$5,196,378.39",
+   "Market Value": "$5,196,564.88",
    "Weight": "0.11%",
    "Country": "United Kingdom",
    "Currency": "IDR"
+  },
+  {
+   "Name": "India Government Bond",
+   "Maturity": "Jun 20 2027",
+   "Identifier": "BBG0184P1LP6",
+   "Coupon": "7.380",
+   "Asset Category": "Bond",
+   "Par Value": "465,050,000",
+   "Market Value": "$5,183,075.57",
+   "Weight": "0.11%",
+   "Country": "India",
+   "Currency": "INR"
   },
   {
    "Name": "Romania Government Bond",
@@ -1103,7 +1127,7 @@
    "Coupon": "3.650",
    "Asset Category": "Bond",
    "Par Value": "28,615,000",
-   "Market Value": "$5,150,144.88",
+   "Market Value": "$5,148,539.03",
    "Weight": "0.11%",
    "Country": "Romania",
    "Currency": "RON"
@@ -1115,22 +1139,10 @@
    "Coupon": "2.500",
    "Asset Category": "Bond",
    "Par Value": "25,905,000",
-   "Market Value": "$5,146,288.90",
+   "Market Value": "$5,143,488.80",
    "Weight": "0.11%",
    "Country": "Romania",
    "Currency": "RON"
-  },
-  {
-   "Name": "Hungary Government Bond",
-   "Maturity": "Apr 25 2041",
-   "Identifier": "BBG00RCZ81Q0",
-   "Coupon": "3.000",
-   "Asset Category": "Bond",
-   "Par Value": "2,271,450,000",
-   "Market Value": "$5,132,553.26",
-   "Weight": "0.11%",
-   "Country": "Hungary",
-   "Currency": "HUF"
   },
   {
    "Name": "China Government Bond",
@@ -1139,7 +1151,7 @@
    "Coupon": "2.520",
    "Asset Category": "Bond",
    "Par Value": "31,680,000",
-   "Market Value": "$5,122,120.67",
+   "Market Value": "$5,133,096.40",
    "Weight": "0.11%",
    "Country": "China",
    "Currency": "CNY"
@@ -1151,34 +1163,22 @@
    "Coupon": "8.375",
    "Asset Category": "Bond",
    "Par Value": "88,463,000,000",
-   "Market Value": "$5,112,585.04",
+   "Market Value": "$5,126,811.12",
    "Weight": "0.11%",
    "Country": "Indonesia",
    "Currency": "IDR"
   },
   {
    "Name": "Colombian Tes",
-   "Maturity": "Oct 26 2050",
-   "Identifier": "BBG00X8RDPM5",
+   "Maturity": "Oct 18 2034",
+   "Identifier": "BBG00N13MCM6",
    "Coupon": "7.250",
    "Asset Category": "Bond",
-   "Par Value": "32,223,900,000",
-   "Market Value": "$5,106,214.49",
+   "Par Value": "24,559,700,000",
+   "Market Value": "$5,089,323.88",
    "Weight": "0.11%",
    "Country": "Colombia",
    "Currency": "COP"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "May 27 2031",
-   "Identifier": "BBG0113P4TQ1",
-   "Coupon": "3.020",
-   "Asset Category": "Bond",
-   "Par Value": "30,990,000",
-   "Market Value": "$5,083,994.35",
-   "Weight": "0.11%",
-   "Country": "China",
-   "Currency": "CNY"
   },
   {
    "Name": "Thailand Government Bond",
@@ -1187,10 +1187,22 @@
    "Coupon": "1.300",
    "Asset Category": "Bond",
    "Par Value": "171,430,000",
-   "Market Value": "$5,039,331.42",
+   "Market Value": "$5,071,217.17",
    "Weight": "0.11%",
    "Country": "Thailand",
    "Currency": "THB"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "May 27 2031",
+   "Identifier": "BBG0113P4TQ1",
+   "Coupon": "3.020",
+   "Asset Category": "Bond",
+   "Par Value": "30,990,000",
+   "Market Value": "$5,028,360.80",
+   "Weight": "0.11%",
+   "Country": "China",
+   "Currency": "CNY"
   },
   {
    "Name": "China Government Bond",
@@ -1199,7 +1211,19 @@
    "Coupon": "1.900",
    "Asset Category": "Bond",
    "Par Value": "34,650,000",
-   "Market Value": "$5,032,186.66",
+   "Market Value": "$5,025,111.47",
+   "Weight": "0.11%",
+   "Country": "China",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Sep 15 2031",
+   "Identifier": "BBG01PM3RR76",
+   "Coupon": "1.870",
+   "Asset Category": "Bond",
+   "Par Value": "32,470,000",
+   "Market Value": "$5,023,113.42",
    "Weight": "0.11%",
    "Country": "China",
    "Currency": "CNY"
@@ -1211,22 +1235,10 @@
    "Coupon": "5.350",
    "Asset Category": "Bond",
    "Par Value": "90,560,000,000",
-   "Market Value": "$5,014,321.53",
+   "Market Value": "$5,012,421.67",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "IDR"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Sep 15 2031",
-   "Identifier": "BBG01PM3RR76",
-   "Coupon": "1.870",
-   "Asset Category": "Bond",
-   "Par Value": "32,470,000",
-   "Market Value": "$5,009,567.34",
-   "Weight": "0.11%",
-   "Country": "China",
-   "Currency": "CNY"
   },
   {
    "Name": "China Government Bond",
@@ -1235,22 +1247,10 @@
    "Coupon": "2.620",
    "Asset Category": "Bond",
    "Par Value": "31,340,000",
-   "Market Value": "$4,975,396.55",
+   "Market Value": "$4,989,538.21",
    "Weight": "0.11%",
    "Country": "China",
    "Currency": "CNY"
-  },
-  {
-   "Name": "Colombian Tes",
-   "Maturity": "Oct 18 2034",
-   "Identifier": "BBG00N13MCM6",
-   "Coupon": "7.250",
-   "Asset Category": "Bond",
-   "Par Value": "24,559,700,000",
-   "Market Value": "$4,952,296.69",
-   "Weight": "0.11%",
-   "Country": "Colombia",
-   "Currency": "COP"
   },
   {
    "Name": "Czech Republic Government Bond",
@@ -1259,7 +1259,7 @@
    "Coupon": "4.950",
    "Asset Category": "Bond",
    "Par Value": "109,410,000",
-   "Market Value": "$4,951,846.68",
+   "Market Value": "$4,956,862.65",
    "Weight": "0.11%",
    "Country": "Czech Republic",
    "Currency": "CZK"
@@ -1271,22 +1271,10 @@
    "Coupon": "4.500",
    "Asset Category": "Bond",
    "Par Value": "96,500,000",
-   "Market Value": "$4,935,078.94",
+   "Market Value": "$4,954,880.23",
    "Weight": "0.11%",
    "Country": "Luxembourg",
    "Currency": "MXN"
-  },
-  {
-   "Name": "European Bank For Reconstruction & Deve",
-   "Maturity": "Apr 11 2028",
-   "Identifier": "BBG01G41JF39",
-   "Coupon": "6.250",
-   "Asset Category": "Bond",
-   "Par Value": "450,800,000",
-   "Market Value": "$4,925,649.02",
-   "Weight": "0.11%",
-   "Country": "United Kingdom",
-   "Currency": "INR"
   },
   {
    "Name": "Indonesia Treasury Bond",
@@ -1295,10 +1283,22 @@
    "Coupon": "6.375",
    "Asset Category": "Bond",
    "Par Value": "89,083,000,000",
-   "Market Value": "$4,911,137.18",
+   "Market Value": "$4,924,867.46",
    "Weight": "0.11%",
    "Country": "Indonesia",
    "Currency": "IDR"
+  },
+  {
+   "Name": "European Bank For Reconstruction & Deve",
+   "Maturity": "Apr 11 2028",
+   "Identifier": "BBG01G41JF39",
+   "Coupon": "6.250",
+   "Asset Category": "Bond",
+   "Par Value": "450,800,000",
+   "Market Value": "$4,885,294.09",
+   "Weight": "0.11%",
+   "Country": "United Kingdom",
+   "Currency": "INR"
   },
   {
    "Name": "India Government Bond",
@@ -1307,7 +1307,7 @@
    "Coupon": "7.060",
    "Asset Category": "Bond",
    "Par Value": "430,500,000",
-   "Market Value": "$4,727,958.46",
+   "Market Value": "$4,695,693.30",
    "Weight": "0.10%",
    "Country": "India",
    "Currency": "INR"
@@ -1319,22 +1319,10 @@
    "Coupon": "12.400",
    "Asset Category": "Bond",
    "Par Value": "298,300,000",
-   "Market Value": "$4,693,781.72",
+   "Market Value": "$4,661,494.87",
    "Weight": "0.10%",
    "Country": "Turkey",
    "Currency": "TRY"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Sep 25 2054",
-   "Identifier": "BBG01PRC0M44",
-   "Coupon": "2.190",
-   "Asset Category": "Bond",
-   "Par Value": "30,230,000",
-   "Market Value": "$4,654,030.31",
-   "Weight": "0.10%",
-   "Country": "China",
-   "Currency": "CNY"
   },
   {
    "Name": "Republic Of Poland Government Bond",
@@ -1343,67 +1331,19 @@
    "Coupon": "",
    "Asset Category": "Bond",
    "Par Value": "20,940,000",
-   "Market Value": "$4,644,713.46",
+   "Market Value": "$4,659,568.56",
    "Weight": "0.10%",
    "Country": "Poland",
    "Currency": "PLN"
   },
   {
-   "Name": "Czech Republic Government Bond",
-   "Maturity": "Apr 24 2040",
-   "Identifier": "BBG00SRH42W7",
-   "Coupon": "1.500",
-   "Asset Category": "Bond",
-   "Par Value": "161,390,000",
-   "Market Value": "$4,610,389.45",
-   "Weight": "0.10%",
-   "Country": "Czech Republic",
-   "Currency": "CZK"
-  },
-  {
    "Name": "China Government Bond",
-   "Maturity": "Jul 15 2028",
-   "Identifier": "BBG01HCSYR36",
-   "Coupon": "2.400",
+   "Maturity": "Sep 25 2054",
+   "Identifier": "BBG01PRC0M44",
+   "Coupon": "2.190",
    "Asset Category": "Bond",
-   "Par Value": "29,790,000",
-   "Market Value": "$4,592,435.56",
-   "Weight": "0.10%",
-   "Country": "China",
-   "Currency": "CNY"
-  },
-  {
-   "Name": "Romania Government Bond",
-   "Maturity": "Oct 29 2029",
-   "Identifier": "BBG01ZBLNVJ8",
-   "Coupon": "6.750",
-   "Asset Category": "Bond",
-   "Par Value": "22,040,000",
-   "Market Value": "$4,542,272.72",
-   "Weight": "0.10%",
-   "Country": "Romania",
-   "Currency": "RON"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Dec 15 2029",
-   "Identifier": "BBG01BX0VQC2",
-   "Coupon": "2.790",
-   "Asset Category": "Bond",
-   "Par Value": "28,190,000",
-   "Market Value": "$4,537,969.89",
-   "Weight": "0.10%",
-   "Country": "China",
-   "Currency": "CNY"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Jul 15 2029",
-   "Identifier": "BBG01NP47BY3",
-   "Coupon": "1.910",
-   "Asset Category": "Bond",
-   "Par Value": "29,540,000",
-   "Market Value": "$4,536,327.99",
+   "Par Value": "30,230,000",
+   "Market Value": "$4,656,570.81",
    "Weight": "0.10%",
    "Country": "China",
    "Currency": "CNY"
@@ -1415,10 +1355,70 @@
    "Coupon": "6.250",
    "Asset Category": "Bond",
    "Par Value": "24,516,000,000",
-   "Market Value": "$4,494,496.95",
+   "Market Value": "$4,613,469.97",
    "Weight": "0.10%",
    "Country": "Colombia",
    "Currency": "COP"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Jul 15 2028",
+   "Identifier": "BBG01HCSYR36",
+   "Coupon": "2.400",
+   "Asset Category": "Bond",
+   "Par Value": "29,790,000",
+   "Market Value": "$4,606,416.63",
+   "Weight": "0.10%",
+   "Country": "China",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "Czech Republic Government Bond",
+   "Maturity": "Apr 24 2040",
+   "Identifier": "BBG00SRH42W7",
+   "Coupon": "1.500",
+   "Asset Category": "Bond",
+   "Par Value": "161,390,000",
+   "Market Value": "$4,605,280.30",
+   "Weight": "0.10%",
+   "Country": "Czech Republic",
+   "Currency": "CZK"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Dec 15 2029",
+   "Identifier": "BBG01BX0VQC2",
+   "Coupon": "2.790",
+   "Asset Category": "Bond",
+   "Par Value": "28,190,000",
+   "Market Value": "$4,552,576.93",
+   "Weight": "0.10%",
+   "Country": "China",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Jul 15 2029",
+   "Identifier": "BBG01NP47BY3",
+   "Coupon": "1.910",
+   "Asset Category": "Bond",
+   "Par Value": "29,540,000",
+   "Market Value": "$4,550,355.91",
+   "Weight": "0.10%",
+   "Country": "China",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "Romania Government Bond",
+   "Maturity": "Oct 29 2029",
+   "Identifier": "BBG01ZBLNVJ8",
+   "Coupon": "6.750",
+   "Asset Category": "Bond",
+   "Par Value": "22,040,000",
+   "Market Value": "$4,541,809.00",
+   "Weight": "0.10%",
+   "Country": "Romania",
+   "Currency": "RON"
   },
   {
    "Name": "Thailand Government Bond",
@@ -1427,7 +1427,7 @@
    "Coupon": "1.600",
    "Asset Category": "Bond",
    "Par Value": "154,862,000",
-   "Market Value": "$4,473,558.93",
+   "Market Value": "$4,477,527.62",
    "Weight": "0.10%",
    "Country": "Thailand",
    "Currency": "THB"
@@ -1439,7 +1439,7 @@
    "Coupon": "2.670",
    "Asset Category": "Bond",
    "Par Value": "27,490,000",
-   "Market Value": "$4,450,105.38",
+   "Market Value": "$4,457,375.44",
    "Weight": "0.10%",
    "Country": "China",
    "Currency": "CNY"
@@ -1451,20 +1451,8 @@
    "Coupon": "7.500",
    "Asset Category": "Bond",
    "Par Value": "79,678,000,000",
-   "Market Value": "$4,421,408.94",
+   "Market Value": "$4,428,276.48",
    "Weight": "0.10%",
-   "Country": "Indonesia",
-   "Currency": "IDR"
-  },
-  {
-   "Name": "Indonesia Treasury Bond",
-   "Maturity": "Mar 15 2029",
-   "Identifier": "BBG0057Y2XN6",
-   "Coupon": "9.000",
-   "Asset Category": "Bond",
-   "Par Value": "75,196,000,000",
-   "Market Value": "$4,363,488.96",
-   "Weight": "0.09%",
    "Country": "Indonesia",
    "Currency": "IDR"
   },
@@ -1475,46 +1463,22 @@
    "Coupon": "1.740",
    "Asset Category": "Bond",
    "Par Value": "28,610,000",
-   "Market Value": "$4,359,208.22",
+   "Market Value": "$4,372,335.74",
    "Weight": "0.09%",
    "Country": "China",
    "Currency": "CNY"
   },
   {
-   "Name": "Inter-American Development Bank",
-   "Maturity": "Apr 08 2029",
-   "Identifier": "BBG01M4WQ6K1",
-   "Coupon": "7.050",
+   "Name": "Indonesia Treasury Bond",
+   "Maturity": "Mar 15 2029",
+   "Identifier": "BBG0057Y2XN6",
+   "Coupon": "9.000",
    "Asset Category": "Bond",
-   "Par Value": "392,000,000",
-   "Market Value": "$4,303,633.99",
+   "Par Value": "75,196,000,000",
+   "Market Value": "$4,364,321.32",
    "Weight": "0.09%",
-   "Country": "United States",
-   "Currency": "INR"
-  },
-  {
-   "Name": "Hungary Government Bond",
-   "Maturity": "Oct 27 2038",
-   "Identifier": "BBG00JXGPT05",
-   "Coupon": "3.000",
-   "Asset Category": "Bond",
-   "Par Value": "1,846,700,000",
-   "Market Value": "$4,264,237.63",
-   "Weight": "0.09%",
-   "Country": "Hungary",
-   "Currency": "HUF"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Feb 25 2033",
-   "Identifier": "BBG01FDQ0ZY8",
-   "Coupon": "2.880",
-   "Asset Category": "Bond",
-   "Par Value": "25,600,000",
-   "Market Value": "$4,221,128.83",
-   "Weight": "0.09%",
-   "Country": "China",
-   "Currency": "CNY"
+   "Country": "Indonesia",
+   "Currency": "IDR"
   },
   {
    "Name": "Colombian Tes",
@@ -1523,10 +1487,46 @@
    "Coupon": "5.750",
    "Asset Category": "Bond",
    "Par Value": "15,931,500,000",
-   "Market Value": "$4,216,552.69",
+   "Market Value": "$4,360,410.90",
    "Weight": "0.09%",
    "Country": "Colombia",
    "Currency": "COP"
+  },
+  {
+   "Name": "Hungary Government Bond",
+   "Maturity": "Oct 27 2038",
+   "Identifier": "BBG00JXGPT05",
+   "Coupon": "3.000",
+   "Asset Category": "Bond",
+   "Par Value": "1,846,700,000",
+   "Market Value": "$4,331,003.34",
+   "Weight": "0.09%",
+   "Country": "Hungary",
+   "Currency": "HUF"
+  },
+  {
+   "Name": "Inter-American Development Bank",
+   "Maturity": "Apr 08 2029",
+   "Identifier": "BBG01M4WQ6K1",
+   "Coupon": "7.050",
+   "Asset Category": "Bond",
+   "Par Value": "392,000,000",
+   "Market Value": "$4,264,727.74",
+   "Weight": "0.09%",
+   "Country": "United States",
+   "Currency": "INR"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Feb 25 2033",
+   "Identifier": "BBG01FDQ0ZY8",
+   "Coupon": "2.880",
+   "Asset Category": "Bond",
+   "Par Value": "25,600,000",
+   "Market Value": "$4,230,512.95",
+   "Weight": "0.09%",
+   "Country": "China",
+   "Currency": "CNY"
   },
   {
    "Name": "China Government Bond",
@@ -1535,7 +1535,7 @@
    "Coupon": "2.750",
    "Asset Category": "Bond",
    "Par Value": "26,010,000",
-   "Market Value": "$4,211,270.39",
+   "Market Value": "$4,222,330.04",
    "Weight": "0.09%",
    "Country": "China",
    "Currency": "CNY"
@@ -1547,22 +1547,10 @@
    "Coupon": "6.125",
    "Asset Category": "Bond",
    "Par Value": "76,975,000,000",
-   "Market Value": "$4,192,838.92",
+   "Market Value": "$4,182,980.37",
    "Weight": "0.09%",
    "Country": "Indonesia",
    "Currency": "IDR"
-  },
-  {
-   "Name": "Turkiye Government Bond",
-   "Maturity": "Aug 11 2027",
-   "Identifier": "BBG00HG8TKP4",
-   "Coupon": "10.500",
-   "Asset Category": "Bond",
-   "Par Value": "238,101,000",
-   "Market Value": "$4,170,518.51",
-   "Weight": "0.09%",
-   "Country": "Turkey",
-   "Currency": "TRY"
   },
   {
    "Name": "China Government Bond",
@@ -1571,10 +1559,22 @@
    "Coupon": "2.170",
    "Asset Category": "Bond",
    "Par Value": "26,220,000",
-   "Market Value": "$4,147,834.96",
+   "Market Value": "$4,156,605.89",
    "Weight": "0.09%",
    "Country": "China",
    "Currency": "CNY"
+  },
+  {
+   "Name": "Turkiye Government Bond",
+   "Maturity": "Aug 11 2027",
+   "Identifier": "BBG00HG8TKP4",
+   "Coupon": "10.500",
+   "Asset Category": "Bond",
+   "Par Value": "238,101,000",
+   "Market Value": "$4,151,619.27",
+   "Weight": "0.09%",
+   "Country": "Turkey",
+   "Currency": "TRY"
   },
   {
    "Name": "China Government Bond",
@@ -1583,7 +1583,7 @@
    "Coupon": "2.690",
    "Asset Category": "Bond",
    "Par Value": "25,560,000",
-   "Market Value": "$4,133,591.95",
+   "Market Value": "$4,144,884.16",
    "Weight": "0.09%",
    "Country": "China",
    "Currency": "CNY"
@@ -1595,34 +1595,10 @@
    "Coupon": "4.250",
    "Asset Category": "Bond",
    "Par Value": "24,230,000",
-   "Market Value": "$4,129,961.57",
+   "Market Value": "$4,126,166.43",
    "Weight": "0.09%",
    "Country": "Romania",
    "Currency": "RON"
-  },
-  {
-   "Name": "India Government Bond",
-   "Maturity": "Jun 03 2029",
-   "Identifier": "BBG01N2N8LQ2",
-   "Coupon": "7.040",
-   "Asset Category": "Bond",
-   "Par Value": "363,080,000",
-   "Market Value": "$4,091,945.03",
-   "Weight": "0.09%",
-   "Country": "India",
-   "Currency": "INR"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Jul 25 2054",
-   "Identifier": "BBG01NT9H1R7",
-   "Coupon": "2.470",
-   "Asset Category": "Bond",
-   "Par Value": "25,010,000",
-   "Market Value": "$4,091,119.33",
-   "Weight": "0.09%",
-   "Country": "China",
-   "Currency": "CNY"
   },
   {
    "Name": "China Government Bond",
@@ -1631,7 +1607,7 @@
    "Coupon": "1.420",
    "Asset Category": "Bond",
    "Par Value": "27,150,000",
-   "Market Value": "$4,079,703.63",
+   "Market Value": "$4,092,479.36",
    "Weight": "0.09%",
    "Country": "China",
    "Currency": "CNY"
@@ -1643,22 +1619,22 @@
    "Coupon": "8.875",
    "Asset Category": "Bond",
    "Par Value": "69,630,000,000",
-   "Market Value": "$4,066,821.33",
+   "Market Value": "$4,086,547.74",
    "Weight": "0.09%",
    "Country": "Indonesia",
    "Currency": "IDR"
   },
   {
-   "Name": "Inter-American Development Bank",
-   "Maturity": "Aug 08 2033",
-   "Identifier": "BBG01HMGFVS6",
-   "Coupon": "7.000",
+   "Name": "China Government Bond",
+   "Maturity": "Jul 25 2054",
+   "Identifier": "BBG01NT9H1R7",
+   "Coupon": "2.470",
    "Asset Category": "Bond",
-   "Par Value": "387,000,000",
-   "Market Value": "$4,054,729.06",
+   "Par Value": "25,010,000",
+   "Market Value": "$4,082,719.51",
    "Weight": "0.09%",
-   "Country": "United States",
-   "Currency": "INR"
+   "Country": "China",
+   "Currency": "CNY"
   },
   {
    "Name": "China Government Bond",
@@ -1667,10 +1643,22 @@
    "Coupon": "2.850",
    "Asset Category": "Bond",
    "Par Value": "26,390,000",
-   "Market Value": "$4,047,835.93",
+   "Market Value": "$4,059,866.20",
    "Weight": "0.09%",
    "Country": "China",
    "Currency": "CNY"
+  },
+  {
+   "Name": "India Government Bond",
+   "Maturity": "Jun 03 2029",
+   "Identifier": "BBG01N2N8LQ2",
+   "Coupon": "7.040",
+   "Asset Category": "Bond",
+   "Par Value": "363,080,000",
+   "Market Value": "$4,048,623.30",
+   "Weight": "0.09%",
+   "Country": "India",
+   "Currency": "INR"
   },
   {
    "Name": "China Government Bond",
@@ -1679,7 +1667,7 @@
    "Coupon": "3.000",
    "Asset Category": "Bond",
    "Par Value": "22,480,000",
-   "Market Value": "$4,036,262.48",
+   "Market Value": "$4,035,620.21",
    "Weight": "0.09%",
    "Country": "China",
    "Currency": "CNY"
@@ -1691,10 +1679,22 @@
    "Coupon": "1.540",
    "Asset Category": "Bond",
    "Par Value": "26,180,000",
-   "Market Value": "$4,008,618.27",
+   "Market Value": "$4,019,650.13",
    "Weight": "0.09%",
    "Country": "China",
    "Currency": "CNY"
+  },
+  {
+   "Name": "Inter-American Development Bank",
+   "Maturity": "Aug 08 2033",
+   "Identifier": "BBG01HMGFVS6",
+   "Coupon": "7.000",
+   "Asset Category": "Bond",
+   "Par Value": "387,000,000",
+   "Market Value": "$4,005,523.02",
+   "Weight": "0.09%",
+   "Country": "United States",
+   "Currency": "INR"
   },
   {
    "Name": "Malaysia Government Investment Issue",
@@ -1703,7 +1703,7 @@
    "Coupon": "4.258",
    "Asset Category": "Bond",
    "Par Value": "16,021,000",
-   "Market Value": "$3,974,081.53",
+   "Market Value": "$3,976,823.34",
    "Weight": "0.09%",
    "Country": "Malaysia",
    "Currency": "MYR"
@@ -1715,7 +1715,7 @@
    "Coupon": "11.250",
    "Asset Category": "Bond",
    "Par Value": "213,400,000",
-   "Market Value": "$3,939,825.24",
+   "Market Value": "$3,955,617.89",
    "Weight": "0.09%",
    "Country": "Dominican Republic",
    "Currency": "DOP"
@@ -1727,8 +1727,8 @@
    "Coupon": "4.504",
    "Asset Category": "Bond",
    "Par Value": "15,740,000",
-   "Market Value": "$3,933,442.74",
-   "Weight": "0.09%",
+   "Market Value": "$3,933,743.67",
+   "Weight": "0.08%",
    "Country": "Malaysia",
    "Currency": "MYR"
   },
@@ -1739,22 +1739,10 @@
    "Coupon": "8.250",
    "Asset Category": "Bond",
    "Par Value": "66,786,000,000",
-   "Market Value": "$3,894,497.50",
+   "Market Value": "$3,884,956.82",
    "Weight": "0.08%",
    "Country": "Indonesia",
    "Currency": "IDR"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Nov 15 2032",
-   "Identifier": "BBG01BFCF6Z3",
-   "Coupon": "2.800",
-   "Asset Category": "Bond",
-   "Par Value": "23,750,000",
-   "Market Value": "$3,860,724.78",
-   "Weight": "0.08%",
-   "Country": "China",
-   "Currency": "CNY"
   },
   {
    "Name": "China Government Bond",
@@ -1763,7 +1751,31 @@
    "Coupon": "2.910",
    "Asset Category": "Bond",
    "Par Value": "24,820,000",
-   "Market Value": "$3,858,768.18",
+   "Market Value": "$3,871,486.13",
+   "Weight": "0.08%",
+   "Country": "China",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Nov 15 2032",
+   "Identifier": "BBG01BFCF6Z3",
+   "Coupon": "2.800",
+   "Asset Category": "Bond",
+   "Par Value": "23,750,000",
+   "Market Value": "$3,869,312.05",
+   "Weight": "0.08%",
+   "Country": "China",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Nov 21 2029",
+   "Identifier": "BBG00QV0DXC7",
+   "Coupon": "3.130",
+   "Asset Category": "Bond",
+   "Par Value": "23,990,000",
+   "Market Value": "$3,824,570.91",
    "Weight": "0.08%",
    "Country": "China",
    "Currency": "CNY"
@@ -1775,22 +1787,10 @@
    "Coupon": "4.662",
    "Asset Category": "Bond",
    "Par Value": "14,702,000",
-   "Market Value": "$3,832,817.82",
+   "Market Value": "$3,823,960.56",
    "Weight": "0.08%",
    "Country": "Malaysia",
    "Currency": "MYR"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Nov 21 2029",
-   "Identifier": "BBG00QV0DXC7",
-   "Coupon": "3.130",
-   "Asset Category": "Bond",
-   "Par Value": "23,990,000",
-   "Market Value": "$3,814,294.93",
-   "Weight": "0.08%",
-   "Country": "China",
-   "Currency": "CNY"
   },
   {
    "Name": "Indonesia Treasury Bond",
@@ -1799,7 +1799,7 @@
    "Coupon": "6.250",
    "Asset Category": "Bond",
    "Par Value": "74,645,000,000",
-   "Market Value": "$3,793,385.33",
+   "Market Value": "$3,804,954.45",
    "Weight": "0.08%",
    "Country": "Indonesia",
    "Currency": "IDR"
@@ -1811,7 +1811,19 @@
    "Coupon": "1.450",
    "Asset Category": "Bond",
    "Par Value": "24,960,000",
-   "Market Value": "$3,793,141.86",
+   "Market Value": "$3,804,759.71",
+   "Weight": "0.08%",
+   "Country": "China",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "May 25 2034",
+   "Identifier": "BBG01MZDW4M5",
+   "Coupon": "2.270",
+   "Asset Category": "Bond",
+   "Par Value": "23,550,000",
+   "Market Value": "$3,747,119.65",
    "Weight": "0.08%",
    "Country": "China",
    "Currency": "CNY"
@@ -1823,22 +1835,10 @@
    "Coupon": "6.950",
    "Asset Category": "Bond",
    "Par Value": "340,500,000",
-   "Market Value": "$3,742,354.92",
+   "Market Value": "$3,710,989.41",
    "Weight": "0.08%",
    "Country": "Luxembourg",
    "Currency": "INR"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "May 25 2034",
-   "Identifier": "BBG01MZDW4M5",
-   "Coupon": "2.270",
-   "Asset Category": "Bond",
-   "Par Value": "23,550,000",
-   "Market Value": "$3,736,296.29",
-   "Weight": "0.08%",
-   "Country": "China",
-   "Currency": "CNY"
   },
   {
    "Name": "China Government Bond",
@@ -1847,22 +1847,10 @@
    "Coupon": "1.790",
    "Asset Category": "Bond",
    "Par Value": "23,800,000",
-   "Market Value": "$3,692,388.46",
+   "Market Value": "$3,702,062.94",
    "Weight": "0.08%",
    "Country": "China",
    "Currency": "CNY"
-  },
-  {
-   "Name": "India Government Bond",
-   "Maturity": "Aug 18 2055",
-   "Identifier": "BBG01WMC33D3",
-   "Coupon": "7.240",
-   "Asset Category": "Bond",
-   "Par Value": "350,520,000",
-   "Market Value": "$3,674,233.66",
-   "Weight": "0.08%",
-   "Country": "India",
-   "Currency": "INR"
   },
   {
    "Name": "China Government Bond",
@@ -1871,7 +1859,7 @@
    "Coupon": "2.570",
    "Asset Category": "Bond",
    "Par Value": "22,170,000",
-   "Market Value": "$3,664,650.69",
+   "Market Value": "$3,661,308.82",
    "Weight": "0.08%",
    "Country": "China",
    "Currency": "CNY"
@@ -1883,10 +1871,22 @@
    "Coupon": "1.570",
    "Asset Category": "Bond",
    "Par Value": "23,820,000",
-   "Market Value": "$3,639,987.35",
+   "Market Value": "$3,647,566.39",
    "Weight": "0.08%",
    "Country": "China",
    "Currency": "CNY"
+  },
+  {
+   "Name": "India Government Bond",
+   "Maturity": "Aug 18 2055",
+   "Identifier": "BBG01WMC33D3",
+   "Coupon": "7.240",
+   "Asset Category": "Bond",
+   "Par Value": "350,520,000",
+   "Market Value": "$3,636,943.58",
+   "Weight": "0.08%",
+   "Country": "India",
+   "Currency": "INR"
   },
   {
    "Name": "Malaysia Government Bond",
@@ -1895,7 +1895,7 @@
    "Coupon": "3.237",
    "Asset Category": "Bond",
    "Par Value": "14,920,000",
-   "Market Value": "$3,635,993.84",
+   "Market Value": "$3,636,406.87",
    "Weight": "0.08%",
    "Country": "Malaysia",
    "Currency": "MYR"
@@ -1907,7 +1907,7 @@
    "Coupon": "2.750",
    "Asset Category": "Bond",
    "Par Value": "22,990,000",
-   "Market Value": "$3,623,129.49",
+   "Market Value": "$3,634,428.45",
    "Weight": "0.08%",
    "Country": "China",
    "Currency": "CNY"
@@ -1919,22 +1919,10 @@
    "Coupon": "7.020",
    "Asset Category": "Bond",
    "Par Value": "70,500,000",
-   "Market Value": "$3,571,376.96",
+   "Market Value": "$3,587,757.20",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "MXN"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Jul 25 2027",
-   "Identifier": "BBG018V2SB89",
-   "Coupon": "2.500",
-   "Asset Category": "Bond",
-   "Par Value": "23,000,000",
-   "Market Value": "$3,502,871.37",
-   "Weight": "0.08%",
-   "Country": "China",
-   "Currency": "CNY"
   },
   {
    "Name": "Republic Of South Africa Government Bon",
@@ -1943,7 +1931,7 @@
    "Coupon": "6.250",
    "Asset Category": "Bond",
    "Par Value": "72,583,000",
-   "Market Value": "$3,482,171.33",
+   "Market Value": "$3,574,500.62",
    "Weight": "0.08%",
    "Country": "South Africa",
    "Currency": "ZAR"
@@ -1955,10 +1943,22 @@
    "Coupon": "4.500",
    "Asset Category": "Bond",
    "Par Value": "1,208,910,000",
-   "Market Value": "$3,475,411.12",
+   "Market Value": "$3,520,704.66",
    "Weight": "0.08%",
    "Country": "Hungary",
    "Currency": "HUF"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Jul 25 2027",
+   "Identifier": "BBG018V2SB89",
+   "Coupon": "2.500",
+   "Asset Category": "Bond",
+   "Par Value": "23,000,000",
+   "Market Value": "$3,513,547.26",
+   "Weight": "0.08%",
+   "Country": "China",
+   "Currency": "CNY"
   },
   {
    "Name": "China Government Bond",
@@ -1967,19 +1967,7 @@
    "Coupon": "2.890",
    "Asset Category": "Bond",
    "Par Value": "21,300,000",
-   "Market Value": "$3,444,552.50",
-   "Weight": "0.07%",
-   "Country": "China",
-   "Currency": "CNY"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Jul 15 2045",
-   "Identifier": "BBG01VYCLZ96",
-   "Coupon": "1.920",
-   "Asset Category": "Bond",
-   "Par Value": "22,960,000",
-   "Market Value": "$3,443,325.13",
+   "Market Value": "$3,453,903.90",
    "Weight": "0.07%",
    "Country": "China",
    "Currency": "CNY"
@@ -1991,10 +1979,34 @@
    "Coupon": "6.750",
    "Asset Category": "Bond",
    "Par Value": "65,300,000",
-   "Market Value": "$3,425,380.93",
+   "Market Value": "$3,441,759.49",
    "Weight": "0.07%",
    "Country": "United States",
    "Currency": "MXN"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Jul 15 2045",
+   "Identifier": "BBG01VYCLZ96",
+   "Coupon": "1.920",
+   "Asset Category": "Bond",
+   "Par Value": "22,960,000",
+   "Market Value": "$3,439,977.18",
+   "Weight": "0.07%",
+   "Country": "China",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "Republic Of South Africa Government Bon",
+   "Maturity": "Mar 31 2039",
+   "Identifier": "BBG01XHZ15R8",
+   "Coupon": "9.875",
+   "Asset Category": "Bond",
+   "Par Value": "55,660,000",
+   "Market Value": "$3,439,525.68",
+   "Weight": "0.07%",
+   "Country": "South Africa",
+   "Currency": "ZAR"
   },
   {
    "Name": "China Government Bond",
@@ -2003,7 +2015,7 @@
    "Coupon": "2.040",
    "Asset Category": "Bond",
    "Par Value": "21,770,000",
-   "Market Value": "$3,401,748.40",
+   "Market Value": "$3,411,233.87",
    "Weight": "0.07%",
    "Country": "China",
    "Currency": "CNY"
@@ -2015,7 +2027,7 @@
    "Coupon": "3.336",
    "Asset Category": "Bond",
    "Par Value": "14,030,000",
-   "Market Value": "$3,397,506.62",
+   "Market Value": "$3,395,225.21",
    "Weight": "0.07%",
    "Country": "Malaysia",
    "Currency": "MYR"
@@ -2027,7 +2039,7 @@
    "Coupon": "2.150",
    "Asset Category": "Bond",
    "Par Value": "22,280,000",
-   "Market Value": "$3,393,232.34",
+   "Market Value": "$3,381,492.44",
    "Weight": "0.07%",
    "Country": "China",
    "Currency": "CNY"
@@ -2039,19 +2051,19 @@
    "Coupon": "3.624",
    "Asset Category": "Bond",
    "Par Value": "13,780,000",
-   "Market Value": "$3,348,538.88",
+   "Market Value": "$3,348,451.69",
    "Weight": "0.07%",
    "Country": "Malaysia",
    "Currency": "MYR"
   },
   {
    "Name": "Republic Of South Africa Government Bon",
-   "Maturity": "Mar 31 2039",
-   "Identifier": "BBG01XHZ15R8",
-   "Coupon": "9.875",
+   "Maturity": "Mar 31 2042",
+   "Identifier": "BBG01XHZ1MZ2",
+   "Coupon": "10.125",
    "Asset Category": "Bond",
-   "Par Value": "55,660,000",
-   "Market Value": "$3,346,964.57",
+   "Par Value": "53,590,000",
+   "Market Value": "$3,345,387.09",
    "Weight": "0.07%",
    "Country": "South Africa",
    "Currency": "ZAR"
@@ -2063,7 +2075,7 @@
    "Coupon": "1.490",
    "Asset Category": "Bond",
    "Par Value": "21,690,000",
-   "Market Value": "$3,320,477.77",
+   "Market Value": "$3,330,823.32",
    "Weight": "0.07%",
    "Country": "China",
    "Currency": "CNY"
@@ -2075,7 +2087,7 @@
    "Coupon": "10.500",
    "Asset Category": "Bond",
    "Par Value": "184,450,000",
-   "Market Value": "$3,296,661.25",
+   "Market Value": "$3,301,021.17",
    "Weight": "0.07%",
    "Country": "Dominican Republic",
    "Currency": "DOP"
@@ -2087,46 +2099,10 @@
    "Coupon": "8.500",
    "Asset Category": "Bond",
    "Par Value": "126,992,000",
-   "Market Value": "$3,267,853.43",
+   "Market Value": "$3,255,991.92",
    "Weight": "0.07%",
    "Country": "Uruguay",
    "Currency": "UYU"
-  },
-  {
-   "Name": "Republic Of South Africa Government Bon",
-   "Maturity": "Mar 31 2042",
-   "Identifier": "BBG01XHZ1MZ2",
-   "Coupon": "10.125",
-   "Asset Category": "Bond",
-   "Par Value": "53,590,000",
-   "Market Value": "$3,247,545.01",
-   "Weight": "0.07%",
-   "Country": "South Africa",
-   "Currency": "ZAR"
-  },
-  {
-   "Name": "India Government Bond",
-   "Maturity": "Apr 17 2030",
-   "Identifier": "BBG01G68Q9C8",
-   "Coupon": "7.170",
-   "Asset Category": "Bond",
-   "Par Value": "295,020,000",
-   "Market Value": "$3,242,452.75",
-   "Weight": "0.07%",
-   "Country": "India",
-   "Currency": "INR"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Sep 01 2032",
-   "Identifier": "BBG019CFT046",
-   "Coupon": "2.600",
-   "Asset Category": "Bond",
-   "Par Value": "19,980,000",
-   "Market Value": "$3,221,230.79",
-   "Weight": "0.07%",
-   "Country": "China",
-   "Currency": "CNY"
   },
   {
    "Name": "International Bank For Reconstruction &",
@@ -2135,9 +2111,21 @@
    "Coupon": "2.750",
    "Asset Category": "Bond",
    "Par Value": "20,000,000",
-   "Market Value": "$3,221,104.50",
+   "Market Value": "$3,232,230.79",
    "Weight": "0.07%",
    "Country": "United States",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Sep 01 2032",
+   "Identifier": "BBG019CFT046",
+   "Coupon": "2.600",
+   "Asset Category": "Bond",
+   "Par Value": "19,980,000",
+   "Market Value": "$3,228,050.71",
+   "Weight": "0.07%",
+   "Country": "China",
    "Currency": "CNY"
   },
   {
@@ -2147,22 +2135,22 @@
    "Coupon": "3.720",
    "Asset Category": "Bond",
    "Par Value": "16,250,000",
-   "Market Value": "$3,216,749.87",
+   "Market Value": "$3,217,103.23",
    "Weight": "0.07%",
    "Country": "China",
    "Currency": "CNY"
   },
   {
-   "Name": "Turkiye Government Bond",
-   "Maturity": "Jul 13 2033",
-   "Identifier": "BBG01HMH2KP5",
-   "Coupon": "17.800",
+   "Name": "India Government Bond",
+   "Maturity": "Apr 17 2030",
+   "Identifier": "BBG01G68Q9C8",
+   "Coupon": "7.170",
    "Asset Category": "Bond",
-   "Par Value": "248,303,000",
-   "Market Value": "$3,196,430.37",
+   "Par Value": "295,020,000",
+   "Market Value": "$3,207,002.55",
    "Weight": "0.07%",
-   "Country": "Turkey",
-   "Currency": "TRY"
+   "Country": "India",
+   "Currency": "INR"
   },
   {
    "Name": "Mexican Bonos",
@@ -2171,10 +2159,34 @@
    "Coupon": "8.000",
    "Asset Category": "Bond",
    "Par Value": "64,550,000",
-   "Market Value": "$3,174,525.22",
+   "Market Value": "$3,194,552.09",
    "Weight": "0.07%",
    "Country": "Mexico",
    "Currency": "MXN"
+  },
+  {
+   "Name": "Turkiye Government Bond",
+   "Maturity": "Jul 13 2033",
+   "Identifier": "BBG01HMH2KP5",
+   "Coupon": "17.800",
+   "Asset Category": "Bond",
+   "Par Value": "248,303,000",
+   "Market Value": "$3,142,487.09",
+   "Weight": "0.07%",
+   "Country": "Turkey",
+   "Currency": "TRY"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "May 15 2035",
+   "Identifier": "BBG01TYBDVT9",
+   "Coupon": "1.650",
+   "Asset Category": "Bond",
+   "Par Value": "20,610,000",
+   "Market Value": "$3,132,705.09",
+   "Weight": "0.07%",
+   "Country": "China",
+   "Currency": "CNY"
   },
   {
    "Name": "European Investment Bank",
@@ -2183,7 +2195,7 @@
    "Coupon": "7.400",
    "Asset Category": "Bond",
    "Par Value": "302,500,000",
-   "Market Value": "$3,169,708.35",
+   "Market Value": "$3,128,670.37",
    "Weight": "0.07%",
    "Country": "Luxembourg",
    "Currency": "INR"
@@ -2195,19 +2207,7 @@
    "Coupon": "2.490",
    "Asset Category": "Bond",
    "Par Value": "19,240,000",
-   "Market Value": "$3,129,145.99",
-   "Weight": "0.07%",
-   "Country": "China",
-   "Currency": "CNY"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "May 15 2035",
-   "Identifier": "BBG01TYBDVT9",
-   "Coupon": "1.650",
-   "Asset Category": "Bond",
-   "Par Value": "20,610,000",
-   "Market Value": "$3,126,861.70",
+   "Market Value": "$3,123,127.08",
    "Weight": "0.07%",
    "Country": "China",
    "Currency": "CNY"
@@ -2219,7 +2219,7 @@
    "Coupon": "2.330",
    "Asset Category": "Bond",
    "Par Value": "19,200,000",
-   "Market Value": "$3,070,100.52",
+   "Market Value": "$3,063,121.61",
    "Weight": "0.07%",
    "Country": "China",
    "Currency": "CNY"
@@ -2231,7 +2231,7 @@
    "Coupon": "6.375",
    "Asset Category": "Bond",
    "Par Value": "58,856,000,000",
-   "Market Value": "$3,031,105.83",
+   "Market Value": "$3,044,555.28",
    "Weight": "0.07%",
    "Country": "Indonesia",
    "Currency": "IDR"
@@ -2243,7 +2243,7 @@
    "Coupon": "2.800",
    "Asset Category": "Bond",
    "Par Value": "18,100,000",
-   "Market Value": "$2,865,775.39",
+   "Market Value": "$2,874,137.36",
    "Weight": "0.06%",
    "Country": "China",
    "Currency": "CNY"
@@ -2255,7 +2255,7 @@
    "Coupon": "1.920",
    "Asset Category": "Bond",
    "Par Value": "19,610,000",
-   "Market Value": "$2,864,337.17",
+   "Market Value": "$2,860,809.19",
    "Weight": "0.06%",
    "Country": "China",
    "Currency": "CNY"
@@ -2267,7 +2267,19 @@
    "Coupon": "3.320",
    "Asset Category": "Bond",
    "Par Value": "15,050,000",
-   "Market Value": "$2,820,498.79",
+   "Market Value": "$2,819,935.66",
+   "Weight": "0.06%",
+   "Country": "China",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Oct 18 2051",
+   "Identifier": "BBG012XBWR71",
+   "Coupon": "3.530",
+   "Asset Category": "Bond",
+   "Par Value": "14,510,000",
+   "Market Value": "$2,798,393.94",
    "Weight": "0.06%",
    "Country": "China",
    "Currency": "CNY"
@@ -2279,22 +2291,10 @@
    "Coupon": "7.370",
    "Asset Category": "Bond",
    "Par Value": "254,930,000",
-   "Market Value": "$2,820,272.19",
+   "Market Value": "$2,788,940.03",
    "Weight": "0.06%",
    "Country": "India",
    "Currency": "INR"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Oct 18 2051",
-   "Identifier": "BBG012XBWR71",
-   "Coupon": "3.530",
-   "Asset Category": "Bond",
-   "Par Value": "14,510,000",
-   "Market Value": "$2,803,955.18",
-   "Weight": "0.06%",
-   "Country": "China",
-   "Currency": "CNY"
   },
   {
    "Name": "China Government Bond",
@@ -2303,7 +2303,7 @@
    "Coupon": "2.440",
    "Asset Category": "Bond",
    "Par Value": "18,200,000",
-   "Market Value": "$2,763,505.79",
+   "Market Value": "$2,771,927.03",
    "Weight": "0.06%",
    "Country": "China",
    "Currency": "CNY"
@@ -2315,7 +2315,7 @@
    "Coupon": "9.500",
    "Asset Category": "Bond",
    "Par Value": "45,438,000,000",
-   "Market Value": "$2,749,552.43",
+   "Market Value": "$2,756,395.68",
    "Weight": "0.06%",
    "Country": "Indonesia",
    "Currency": "IDR"
@@ -2327,7 +2327,7 @@
    "Coupon": "3.280",
    "Asset Category": "Bond",
    "Par Value": "17,240,000",
-   "Market Value": "$2,727,712.00",
+   "Market Value": "$2,735,917.25",
    "Weight": "0.06%",
    "Country": "China",
    "Currency": "CNY"
@@ -2339,7 +2339,7 @@
    "Coupon": "7.260",
    "Asset Category": "Bond",
    "Par Value": "238,310,000",
-   "Market Value": "$2,677,219.21",
+   "Market Value": "$2,655,054.09",
    "Weight": "0.06%",
    "Country": "India",
    "Currency": "INR"
@@ -2351,22 +2351,10 @@
    "Coupon": "2.800",
    "Asset Category": "Bond",
    "Par Value": "16,430,000",
-   "Market Value": "$2,639,199.48",
+   "Market Value": "$2,646,709.00",
    "Weight": "0.06%",
    "Country": "China",
    "Currency": "CNY"
-  },
-  {
-   "Name": "India Government Bond",
-   "Maturity": "May 11 2036",
-   "Identifier": "BBG0222SBVF2",
-   "Coupon": "6.940",
-   "Asset Category": "Bond",
-   "Par Value": "244,900,000",
-   "Market Value": "$2,631,735.68",
-   "Weight": "0.06%",
-   "Country": "India",
-   "Currency": "INR"
   },
   {
    "Name": "Malaysia Government Investment Issue",
@@ -2375,10 +2363,22 @@
    "Coupon": "3.227",
    "Asset Category": "Bond",
    "Par Value": "10,829,000",
-   "Market Value": "$2,627,577.84",
+   "Market Value": "$2,628,822.39",
    "Weight": "0.06%",
    "Country": "Malaysia",
    "Currency": "MYR"
+  },
+  {
+   "Name": "India Government Bond",
+   "Maturity": "May 11 2036",
+   "Identifier": "BBG0222SBVF2",
+   "Coupon": "6.940",
+   "Asset Category": "Bond",
+   "Par Value": "244,900,000",
+   "Market Value": "$2,592,452.01",
+   "Weight": "0.06%",
+   "Country": "India",
+   "Currency": "INR"
   },
   {
    "Name": "Romania Government Bond",
@@ -2387,22 +2387,10 @@
    "Coupon": "7.250",
    "Asset Category": "Bond",
    "Par Value": "12,430,000",
-   "Market Value": "$2,598,143.58",
+   "Market Value": "$2,591,451.38",
    "Weight": "0.06%",
    "Country": "Romania",
    "Currency": "RON"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "Apr 25 2045",
-   "Identifier": "BBG01TLFCFS1",
-   "Coupon": "1.980",
-   "Asset Category": "Bond",
-   "Par Value": "17,010,000",
-   "Market Value": "$2,564,204.84",
-   "Weight": "0.06%",
-   "Country": "China",
-   "Currency": "CNY"
   },
   {
    "Name": "European Investment Bank",
@@ -2411,10 +2399,22 @@
    "Coupon": "6.000",
    "Asset Category": "Bond",
    "Par Value": "10,150,000",
-   "Market Value": "$2,562,558.95",
+   "Market Value": "$2,568,114.41",
    "Weight": "0.06%",
    "Country": "Luxembourg",
    "Currency": "PLN"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "Apr 25 2045",
+   "Identifier": "BBG01TLFCFS1",
+   "Coupon": "1.980",
+   "Asset Category": "Bond",
+   "Par Value": "17,010,000",
+   "Market Value": "$2,561,961.80",
+   "Weight": "0.06%",
+   "Country": "China",
+   "Currency": "CNY"
   },
   {
    "Name": "China Government Bond",
@@ -2423,7 +2423,7 @@
    "Coupon": "3.120",
    "Asset Category": "Bond",
    "Par Value": "13,920,000",
-   "Market Value": "$2,533,562.41",
+   "Market Value": "$2,522,833.41",
    "Weight": "0.05%",
    "Country": "China",
    "Currency": "CNY"
@@ -2435,7 +2435,7 @@
    "Coupon": "3.190",
    "Asset Category": "Bond",
    "Par Value": "13,530,000",
-   "Market Value": "$2,495,199.06",
+   "Market Value": "$2,489,128.84",
    "Weight": "0.05%",
    "Country": "China",
    "Currency": "CNY"
@@ -2447,31 +2447,7 @@
    "Coupon": "3.766",
    "Asset Category": "Bond",
    "Par Value": "10,380,000",
-   "Market Value": "$2,476,828.46",
-   "Weight": "0.05%",
-   "Country": "Malaysia",
-   "Currency": "MYR"
-  },
-  {
-   "Name": "China Government Bond",
-   "Maturity": "May 15 2032",
-   "Identifier": "BBG0179JT527",
-   "Coupon": "2.760",
-   "Asset Category": "Bond",
-   "Par Value": "15,150,000",
-   "Market Value": "$2,444,834.37",
-   "Weight": "0.05%",
-   "Country": "China",
-   "Currency": "CNY"
-  },
-  {
-   "Name": "Malaysia Government Bond",
-   "Maturity": "Apr 23 2046",
-   "Identifier": "BBG021T276W3",
-   "Coupon": "3.987",
-   "Asset Category": "Bond",
-   "Par Value": "10,320,000",
-   "Market Value": "$2,441,724.76",
+   "Market Value": "$2,479,255.95",
    "Weight": "0.05%",
    "Country": "Malaysia",
    "Currency": "MYR"
@@ -2483,10 +2459,34 @@
    "Coupon": "6.000",
    "Asset Category": "Bond",
    "Par Value": "783,100,000",
-   "Market Value": "$2,426,500.37",
+   "Market Value": "$2,458,612.82",
    "Weight": "0.05%",
    "Country": "Hungary",
    "Currency": "HUF"
+  },
+  {
+   "Name": "China Government Bond",
+   "Maturity": "May 15 2032",
+   "Identifier": "BBG0179JT527",
+   "Coupon": "2.760",
+   "Asset Category": "Bond",
+   "Par Value": "15,150,000",
+   "Market Value": "$2,449,976.25",
+   "Weight": "0.05%",
+   "Country": "China",
+   "Currency": "CNY"
+  },
+  {
+   "Name": "Malaysia Government Bond",
+   "Maturity": "Apr 23 2046",
+   "Identifier": "BBG021T276W3",
+   "Coupon": "3.987",
+   "Asset Category": "Bond",
+   "Par Value": "10,320,000",
+   "Market Value": "$2,446,778.24",
+   "Weight": "0.05%",
+   "Country": "Malaysia",
+   "Currency": "MYR"
   },
   {
    "Name": "China Government Bond",
@@ -2495,7 +2495,7 @@
    "Coupon": "2.620",
    "Asset Category": "Bond",
    "Par Value": "15,270,000",
-   "Market Value": "$2,388,972.34",
+   "Market Value": "$2,396,246.27",
    "Weight": "0.05%",
    "Country": "China",
    "Currency": "CNY"
@@ -2507,7 +2507,7 @@
    "Coupon": "6.750",
    "Asset Category": "Bond",
    "Par Value": "212,300,000",
-   "Market Value": "$2,292,858.00",
+   "Market Value": "$2,273,214.37",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "INR"
@@ -2519,7 +2519,7 @@
    "Coupon": "8.500",
    "Asset Category": "Bond",
    "Par Value": "15,000,000,000",
-   "Market Value": "$2,269,668.12",
+   "Market Value": "$2,263,714.85",
    "Weight": "0.05%",
    "Country": "Paraguay",
    "Currency": "PYG"
@@ -2531,7 +2531,7 @@
    "Coupon": "1.400",
    "Asset Category": "Bond",
    "Par Value": "14,450,000",
-   "Market Value": "$2,173,974.03",
+   "Market Value": "$2,181,051.60",
    "Weight": "0.05%",
    "Country": "China",
    "Currency": "CNY"
@@ -2543,7 +2543,7 @@
    "Coupon": "2.810",
    "Asset Category": "Bond",
    "Par Value": "14,000,000",
-   "Market Value": "$2,142,066.30",
+   "Market Value": "$2,148,926.17",
    "Weight": "0.05%",
    "Country": "Finland",
    "Currency": "CNY"
@@ -2555,7 +2555,7 @@
    "Coupon": "10.500",
    "Asset Category": "Bond",
    "Par Value": "33,582,000,000",
-   "Market Value": "$2,077,411.11",
+   "Market Value": "$2,108,637.69",
    "Weight": "0.05%",
    "Country": "Indonesia",
    "Currency": "IDR"
@@ -2567,7 +2567,7 @@
    "Coupon": "1.660",
    "Asset Category": "Bond",
    "Par Value": "13,470,000",
-   "Market Value": "$2,039,399.64",
+   "Market Value": "$2,046,227.81",
    "Weight": "0.04%",
    "Country": "China",
    "Currency": "CNY"
@@ -2579,7 +2579,7 @@
    "Coupon": "12.000",
    "Asset Category": "Bond",
    "Par Value": "7,100,000,000",
-   "Market Value": "$1,971,650.62",
+   "Market Value": "$2,028,676.60",
    "Weight": "0.04%",
    "Country": "United States",
    "Currency": "COP"
@@ -2591,7 +2591,7 @@
    "Coupon": "4.000",
    "Asset Category": "Bond",
    "Par Value": "51,600,000",
-   "Market Value": "$1,954,606.50",
+   "Market Value": "$1,956,518.28",
    "Weight": "0.04%",
    "Country": "Czech Republic",
    "Currency": "CZK"
@@ -2603,7 +2603,7 @@
    "Coupon": "5.020",
    "Asset Category": "Bond",
    "Par Value": "40,000,000",
-   "Market Value": "$1,943,230.19",
+   "Market Value": "$1,951,798.19",
    "Weight": "0.04%",
    "Country": "United States",
    "Currency": "MXN"
@@ -2615,7 +2615,7 @@
    "Coupon": "13.625",
    "Asset Category": "Bond",
    "Par Value": "93,130,000",
-   "Market Value": "$1,892,650.53",
+   "Market Value": "$1,895,193.30",
    "Weight": "0.04%",
    "Country": "Dominican Republic",
    "Currency": "DOP"
@@ -2627,7 +2627,7 @@
    "Coupon": "3.220",
    "Asset Category": "Bond",
    "Par Value": "60,580,000",
-   "Market Value": "$1,885,175.92",
+   "Market Value": "$1,891,444.49",
    "Weight": "0.04%",
    "Country": "Thailand",
    "Currency": "THB"
@@ -2639,7 +2639,7 @@
    "Coupon": "2.480",
    "Asset Category": "Bond",
    "Par Value": "11,770,000",
-   "Market Value": "$1,814,710.27",
+   "Market Value": "$1,820,179.43",
    "Weight": "0.04%",
    "Country": "China",
    "Currency": "CNY"
@@ -2651,7 +2651,7 @@
    "Coupon": "2.250",
    "Asset Category": "Bond",
    "Par Value": "10,740,000",
-   "Market Value": "$1,717,378.79",
+   "Market Value": "$1,722,561.09",
    "Weight": "0.04%",
    "Country": "China",
    "Currency": "CNY"
@@ -2663,7 +2663,7 @@
    "Coupon": "7.070",
    "Asset Category": "Bond",
    "Par Value": "32,700,000",
-   "Market Value": "$1,709,164.28",
+   "Market Value": "$1,706,998.98",
    "Weight": "0.04%",
    "Country": "United States",
    "Currency": "MXN"
@@ -2675,7 +2675,7 @@
    "Coupon": "2.380",
    "Asset Category": "Bond",
    "Par Value": "9,990,000",
-   "Market Value": "$1,598,730.74",
+   "Market Value": "$1,596,939.39",
    "Weight": "0.03%",
    "Country": "China",
    "Currency": "CNY"
@@ -2687,7 +2687,7 @@
    "Coupon": "2.370",
    "Asset Category": "Bond",
    "Par Value": "9,880,000",
-   "Market Value": "$1,546,847.63",
+   "Market Value": "$1,551,466.36",
    "Weight": "0.03%",
    "Country": "China",
    "Currency": "CNY"
@@ -2699,7 +2699,7 @@
    "Coupon": "1.450",
    "Asset Category": "Bond",
    "Par Value": "10,170,000",
-   "Market Value": "$1,546,084.73",
+   "Market Value": "$1,550,472.36",
    "Weight": "0.03%",
    "Country": "China",
    "Currency": "CNY"
@@ -2711,7 +2711,7 @@
    "Coupon": "5.130",
    "Asset Category": "Bond",
    "Par Value": "33,000,000",
-   "Market Value": "$1,541,257.90",
+   "Market Value": "$1,549,144.49",
    "Weight": "0.03%",
    "Country": "United States",
    "Currency": "MXN"
@@ -2723,7 +2723,7 @@
    "Coupon": "7.000",
    "Asset Category": "Bond",
    "Par Value": "28,450,000,000",
-   "Market Value": "$1,494,809.89",
+   "Market Value": "$1,499,742.00",
    "Weight": "0.03%",
    "Country": "Indonesia",
    "Currency": "IDR"
@@ -2735,7 +2735,7 @@
    "Coupon": "6.790",
    "Asset Category": "Bond",
    "Par Value": "134,300,000",
-   "Market Value": "$1,469,770.39",
+   "Market Value": "$1,449,681.42",
    "Weight": "0.03%",
    "Country": "India",
    "Currency": "INR"
@@ -2747,7 +2747,7 @@
    "Coupon": "5.730",
    "Asset Category": "Bond",
    "Par Value": "5,600,000",
-   "Market Value": "$1,410,732.76",
+   "Market Value": "$1,414,074.00",
    "Weight": "0.03%",
    "Country": "United States",
    "Currency": "PLN"
@@ -2759,7 +2759,7 @@
    "Coupon": "7.250",
    "Asset Category": "Bond",
    "Par Value": "25,640,000,000",
-   "Market Value": "$1,383,682.13",
+   "Market Value": "$1,385,472.24",
    "Weight": "0.03%",
    "Country": "Indonesia",
    "Currency": "IDR"
@@ -2771,7 +2771,7 @@
    "Coupon": "6.375",
    "Asset Category": "Bond",
    "Par Value": "26,900,000,000",
-   "Market Value": "$1,356,818.03",
+   "Market Value": "$1,360,855.50",
    "Weight": "0.03%",
    "Country": "Indonesia",
    "Currency": "IDR"
@@ -2783,7 +2783,7 @@
    "Coupon": "11.700",
    "Asset Category": "Bond",
    "Par Value": "130,712,000",
-   "Market Value": "$1,334,918.85",
+   "Market Value": "$1,304,923.18",
    "Weight": "0.03%",
    "Country": "Turkey",
    "Currency": "TRY"
@@ -2795,7 +2795,7 @@
    "Coupon": "6.875",
    "Asset Category": "Bond",
    "Par Value": "24,600,000,000",
-   "Market Value": "$1,288,571.39",
+   "Market Value": "$1,290,687.52",
    "Weight": "0.03%",
    "Country": "Indonesia",
    "Currency": "IDR"
@@ -2807,7 +2807,7 @@
    "Coupon": "3.010",
    "Asset Category": "Bond",
    "Par Value": "8,020,000",
-   "Market Value": "$1,255,779.22",
+   "Market Value": "$1,259,714.66",
    "Weight": "0.03%",
    "Country": "China",
    "Currency": "CNY"
@@ -2819,7 +2819,7 @@
    "Coupon": "8.500",
    "Asset Category": "Bond",
    "Par Value": "47,912,000",
-   "Market Value": "$1,232,912.42",
+   "Market Value": "$1,228,437.27",
    "Weight": "0.03%",
    "Country": "Uruguay",
    "Currency": "UYU"
@@ -2831,7 +2831,7 @@
    "Coupon": "2.640",
    "Asset Category": "Bond",
    "Par Value": "7,570,000",
-   "Market Value": "$1,180,185.63",
+   "Market Value": "$1,183,750.27",
    "Weight": "0.03%",
    "Country": "China",
    "Currency": "CNY"
@@ -2843,7 +2843,7 @@
    "Coupon": "2.620",
    "Asset Category": "Bond",
    "Par Value": "6,780,000",
-   "Market Value": "$1,053,370.63",
+   "Market Value": "$1,056,644.11",
    "Weight": "0.02%",
    "Country": "China",
    "Currency": "CNY"
@@ -2855,7 +2855,7 @@
    "Coupon": "1.320",
    "Asset Category": "Bond",
    "Par Value": "6,810,000",
-   "Market Value": "$1,032,769.65",
+   "Market Value": "$1,036,276.16",
    "Weight": "0.02%",
    "Country": "China",
    "Currency": "CNY"
@@ -2867,7 +2867,7 @@
    "Coupon": "2.875",
    "Asset Category": "Bond",
    "Par Value": "4,088,000",
-   "Market Value": "$945,822.04",
+   "Market Value": "$948,807.24",
    "Weight": "0.02%",
    "Country": "Luxembourg",
    "Currency": "PLN"
@@ -2879,7 +2879,7 @@
    "Coupon": "5.250",
    "Asset Category": "Bond",
    "Par Value": "18,000,000,000",
-   "Market Value": "$927,056.54",
+   "Market Value": "$925,130.90",
    "Weight": "0.02%",
    "Country": "United Kingdom",
    "Currency": "IDR"
@@ -2891,7 +2891,7 @@
    "Coupon": "",
    "Asset Category": "Bond",
    "Par Value": "3,775,000",
-   "Market Value": "$882,217.68",
+   "Market Value": "$883,484.88",
    "Weight": "0.02%",
    "Country": "Poland",
    "Currency": "PLN"
@@ -2903,7 +2903,7 @@
    "Coupon": "7.000",
    "Asset Category": "Bond",
    "Par Value": "735,000,000",
-   "Market Value": "$757,780.31",
+   "Market Value": "$762,563.12",
    "Weight": "0.02%",
    "Country": "Chile",
    "Currency": "CLP"
@@ -2915,7 +2915,7 @@
    "Coupon": "1.500",
    "Asset Category": "Bond",
    "Par Value": "4,620,000",
-   "Market Value": "$704,343.67",
+   "Market Value": "$706,268.66",
    "Weight": "0.02%",
    "Country": "China",
    "Currency": "CNY"
@@ -2927,7 +2927,7 @@
    "Coupon": "6.280",
    "Asset Category": "Bond",
    "Par Value": "57,770,000",
-   "Market Value": "$619,234.21",
+   "Market Value": "$612,838.97",
    "Weight": "0.01%",
    "Country": "India",
    "Currency": "INR"
@@ -2939,22 +2939,10 @@
    "Coupon": "2.750",
    "Asset Category": "Bond",
    "Par Value": "2,434,000",
-   "Market Value": "$595,342.13",
+   "Market Value": "$596,717.20",
    "Weight": "0.01%",
    "Country": "Poland",
    "Currency": "PLN"
-  },
-  {
-   "Name": "India Government Bond",
-   "Maturity": "Jan 27 2033",
-   "Identifier": "BBG01ZQJVG92",
-   "Coupon": "6.680",
-   "Asset Category": "Bond",
-   "Par Value": "54,130,000",
-   "Market Value": "$589,740.14",
-   "Weight": "0.01%",
-   "Country": "India",
-   "Currency": "INR"
   },
   {
    "Name": "Eskom Holdings",
@@ -2963,10 +2951,22 @@
    "Coupon": "7.500",
    "Asset Category": "Bond",
    "Par Value": "11,000,000",
-   "Market Value": "$581,559.26",
+   "Market Value": "$595,445.85",
    "Weight": "0.01%",
    "Country": "South Africa",
    "Currency": "ZAR"
+  },
+  {
+   "Name": "India Government Bond",
+   "Maturity": "Jan 27 2033",
+   "Identifier": "BBG01ZQJVG92",
+   "Coupon": "6.680",
+   "Asset Category": "Bond",
+   "Par Value": "54,130,000",
+   "Market Value": "$583,600.01",
+   "Weight": "0.01%",
+   "Country": "India",
+   "Currency": "INR"
   },
   {
    "Name": "India Government Bond",
@@ -2975,7 +2975,7 @@
    "Coupon": "6.790",
    "Asset Category": "Bond",
    "Par Value": "52,800,000",
-   "Market Value": "$580,403.49",
+   "Market Value": "$574,661.72",
    "Weight": "0.01%",
    "Country": "India",
    "Currency": "INR"
@@ -2987,7 +2987,7 @@
    "Coupon": "6.625",
    "Asset Category": "Bond",
    "Par Value": "10,084,000,000",
-   "Market Value": "$552,412.45",
+   "Market Value": "$552,952.71",
    "Weight": "0.01%",
    "Country": "Indonesia",
    "Currency": "IDR"
@@ -2999,7 +2999,7 @@
    "Coupon": "1.750",
    "Asset Category": "Bond",
    "Par Value": "3,000,000",
-   "Market Value": "$456,799.54",
+   "Market Value": "$458,058.83",
    "Weight": "0.01%",
    "Country": "Germany",
    "Currency": "CNY"
@@ -3011,7 +3011,7 @@
    "Coupon": "7.370",
    "Asset Category": "Bond",
    "Par Value": "39,470,000",
-   "Market Value": "$424,406.26",
+   "Market Value": "$416,915.82",
    "Weight": "0.01%",
    "Country": "India",
    "Currency": "INR"

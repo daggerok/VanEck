@@ -11,26 +11,26 @@
  "nav": {
   "display": "$17.15",
   "value": 17.15,
-  "asOfDate": "Nov 27 2026"
+  "asOfDate": "Nov 30 2026"
  },
  "navValue": 17.15,
  "aum": {
-  "display": "$402.14M",
-  "value": 402144244.58,
-  "asOfDate": "Nov 27 2026",
+  "display": "$402.10M",
+  "value": 402096424.38,
+  "asOfDate": "Nov 30 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 402144244.58,
- "asOfDate": "Nov 27 2026",
+ "aumValue": 402096424.38,
+ "asOfDate": "Nov 30 2026",
  "inceptionDate": "Feb 22 2008",
  "exchange": "Cboe BZX",
- "closePrice": "$17.21",
- "closePriceValue": 17.21,
+ "closePrice": "$17.18",
+ "closePriceValue": 17.18,
  "premiumDiscount": {
-  "display": "0.06%",
-  "value": 0.06
+  "display": "0.03%",
+  "value": 0.03
  },
- "premiumDiscountValue": 0.06,
+ "premiumDiscountValue": 0.03,
  "distributions": {
   "frequency": "Monthly",
   "paymentsPerYear": 12,
@@ -40,6 +40,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 01 2026",
+    "Payable Date": "Dec 04 2026",
+    "Dividend": "$0.0424"
+   },
    {
     "Ex-Date": "Nov 02 2026",
     "Payable Date": "Nov 05 2026",
@@ -1166,9 +1171,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 27 2026",
-   "ytd": 1.33,
-   "ytdText": "1.33%",
+   "asOfDate": "Nov 30 2026",
+   "ytd": 1.32,
+   "ytdText": "1.32%",
    "yr1": 1.83,
    "yr3": 3.63,
    "yr5": 1.31,
@@ -1186,7 +1191,7 @@
   }
  },
  "metrics": {
-  "ytd": 1.33,
+  "ytd": 1.32,
   "tr1y": 1.83,
   "tr3y": 11.29,
   "tr5y": 6.75,
@@ -1201,10 +1206,10 @@
   "distributionYieldText": "2.91%",
   "yield12M": 2.75,
   "yield12MText": "2.75%",
-  "secYield": 3.18,
-  "secYieldText": "3.18%",
+  "secYield": 3.19,
+  "secYieldText": "3.19%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-11-27",
+  "ytdAsOf": "2026-11-30",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-10-31"
  },
@@ -1212,11 +1217,11 @@
  "providerCategory": "Municipal Bond",
  "terGross": "0.07%",
  "terGrossValue": 0.07,
- "netAssetsAsOf": "Nov 27 2026",
+ "netAssetsAsOf": "Nov 30 2026",
  "holdings": {
-  "totalRows": 358,
+  "totalRows": 359,
   "pageSize": 250,
-  "asOfDate": "Nov 26 2026",
+  "asOfDate": "Nov 27 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/short-muni-etf-smb/downloads/holdings/)",
   "pageCount": 2,
   "pages": [
@@ -1225,9 +1230,9 @@
   ]
  },
  "history": {
-  "totalRows": 5093,
+  "totalRows": 5096,
   "pageSize": 1000,
-  "asOfDate": "Nov 27 2026",
+  "asOfDate": "Nov 30 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/short-muni-etf-smb/downloads/fundhistoprices/)",
   "pageCount": 6,
   "pages": [
@@ -1239,10 +1244,10 @@
    "history/006.json"
   ]
  },
- "totalNetAssets": 402140000,
- "secYield": 3.18,
- "secYieldValue": 3.18,
- "secYieldText": "3.18%",
+ "totalNetAssets": 402100000,
+ "secYield": 3.19,
+ "secYieldValue": 3.19,
+ "secYieldText": "3.19%",
  "indexTicker": "MBNS",
  "indexName": "ICE Short AMT-Free Broad National Municipal Index",
  "categoryPath": "Income > Municipal Bond",
@@ -1281,23 +1286,23 @@
   "grossValue": 0.07
  },
  "marketPrice": {
-  "display": "$17.21",
-  "value": 17.21,
-  "asOfDate": "Nov 27 2026"
+  "display": "$17.18",
+  "value": 17.18,
+  "asOfDate": "Nov 30 2026"
  },
  "yields": {
   "dividendYield": 2.91,
   "dividendYieldText": "2.91%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 2.96,
-  "indicatedYieldText": "2.96%",
+  "indicatedYield": 2.97,
+  "indicatedYieldText": "2.97%",
   "distributionYield": 2.91,
   "distributionYieldText": "2.91%",
   "yield12M": 2.75,
   "yield12MText": "2.75%",
   "distributionRate": null,
-  "secYield": 3.18,
-  "secYieldText": "3.18%",
+  "secYield": 3.19,
+  "secYieldText": "3.19%",
   "secYieldKind": "official VanEck fund page, server-rendered for this fund"
  }
 }

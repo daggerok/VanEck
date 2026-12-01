@@ -2,7 +2,7 @@
  "ticker": "CBON",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 3401,
+ "totalRows": 3404,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 09 2020",
+   "NAV": "21.9734",
+   "Close": "22.19",
+   "Volume": "2,156",
+   "Premium/Discount": "0.22",
+   "Total Net Assets": "4,394,676.29",
+   "Index Level": "116.25"
+  },
+  {
+   "Date": "Jun 08 2020",
+   "NAV": "22.0020",
+   "Close": "22.16",
+   "Volume": "557",
+   "Premium/Discount": "0.15",
+   "Total Net Assets": "4,400,390.21",
+   "Index Level": "116.41"
+  },
+  {
+   "Date": "Jun 05 2020",
+   "NAV": "21.9415",
+   "Close": "22.16",
+   "Volume": "2,435",
+   "Premium/Discount": "0.22",
+   "Total Net Assets": "4,388,296.80",
+   "Index Level": "116.06"
+  },
   {
    "Date": "Jun 04 2020",
    "NAV": "21.8860",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "-0.25",
    "Total Net Assets": "9,596,071.48",
    "Index Level": "106.45"
-  },
-  {
-   "Date": "Jun 17 2016",
-   "NAV": "23.9394",
-   "Close": "23.66",
-   "Volume": "1,917",
-   "Premium/Discount": "-0.28",
-   "Total Net Assets": "9,575,777.49",
-   "Index Level": "106.20"
-  },
-  {
-   "Date": "Jun 16 2016",
-   "NAV": "23.9179",
-   "Close": "23.68",
-   "Volume": "542",
-   "Premium/Discount": "-0.24",
-   "Total Net Assets": "9,567,162.91",
-   "Index Level": "106.06"
-  },
-  {
-   "Date": "Jun 15 2016",
-   "NAV": "23.9405",
-   "Close": "23.74",
-   "Volume": "201",
-   "Premium/Discount": "-0.21",
-   "Total Net Assets": "9,576,194.75",
-   "Index Level": "106.17"
   }
  ]
 }
