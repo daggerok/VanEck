@@ -9,28 +9,28 @@
  "ter": "0.60%",
  "terValue": 0.6,
  "nav": {
-  "display": "$14.57",
-  "value": 14.57,
-  "asOfDate": "Nov 30 2026"
+  "display": "$14.23",
+  "value": 14.23,
+  "asOfDate": "Dec 01 2026"
  },
- "navValue": 14.57,
+ "navValue": 14.23,
  "aum": {
-  "display": "$20.40M",
-  "value": 20400811.21,
-  "asOfDate": "Nov 30 2026",
+  "display": "$19.92M",
+  "value": 19920627.56,
+  "asOfDate": "Dec 01 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 20400811.21,
- "asOfDate": "Nov 30 2026",
+ "aumValue": 19920627.56,
+ "asOfDate": "Dec 01 2026",
  "inceptionDate": "May 12 2009",
  "exchange": "NYSE Arca",
- "closePrice": "$14.65",
- "closePriceValue": 14.65,
+ "closePrice": "$14.20",
+ "closePriceValue": 14.2,
  "premiumDiscount": {
-  "display": "0.08%",
-  "value": 0.08
+  "display": "-0.03%",
+  "value": -0.03
  },
- "premiumDiscountValue": 0.08,
+ "premiumDiscountValue": -0.03,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -141,9 +141,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
-   "ytd": -9.75,
-   "ytdText": "-9.75%",
+   "asOfDate": "Dec 01 2026",
+   "ytd": -11.88,
+   "ytdText": "-11.88%",
    "yr1": -16.04,
    "yr3": 0.39,
    "yr5": -0.37,
@@ -161,7 +161,7 @@
   }
  },
  "metrics": {
-  "ytd": -9.75,
+  "ytd": -11.88,
   "tr1y": -16.04,
   "tr3y": 1.17,
   "tr5y": -1.83,
@@ -179,7 +179,7 @@
   "secYield": 5.23,
   "secYieldText": "5.23%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-11-30",
+  "ytdAsOf": "2026-12-01",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-10-31"
  },
@@ -187,11 +187,11 @@
  "providerCategory": "Country/Regional",
  "terGross": "1.17%",
  "terGrossValue": 1.17,
- "netAssetsAsOf": "Nov 30 2026",
+ "netAssetsAsOf": "Dec 01 2026",
  "holdings": {
-  "totalRows": 94,
+  "totalRows": 95,
   "pageSize": 250,
-  "asOfDate": "Nov 30 2026",
+  "asOfDate": "Dec 01 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/brazil-small-cap-etf-brf/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -199,9 +199,9 @@
   ]
  },
  "history": {
-  "totalRows": 4789,
+  "totalRows": 4790,
   "pageSize": 1000,
-  "asOfDate": "Nov 30 2026",
+  "asOfDate": "Dec 01 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/brazil-small-cap-etf-brf/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -212,7 +212,7 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 20400000,
+ "totalNetAssets": 19920000,
  "indexTicker": "MVBRFTR",
  "indexName": "Brazil Small-Cap Index",
  "categoryPath": "Equity > Country/Regional",
@@ -251,16 +251,16 @@
   "grossValue": 1.17
  },
  "marketPrice": {
-  "display": "$14.65",
-  "value": 14.65,
-  "asOfDate": "Nov 30 2026"
+  "display": "$14.20",
+  "value": 14.2,
+  "asOfDate": "Dec 01 2026"
  },
  "yields": {
   "dividendYield": 5.45,
   "dividendYieldText": "5.45%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 6.1,
-  "indicatedYieldText": "6.10%",
+  "indicatedYield": 6.25,
+  "indicatedYieldText": "6.25%",
   "distributionYield": 5.45,
   "distributionYieldText": "5.45%",
   "yield12M": 5.51,

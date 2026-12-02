@@ -2,7 +2,7 @@
  "ticker": "DGIN",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1575,
+ "totalRows": 1576,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 01 2026",
+   "NAV": "37.9236",
+   "Close": "37.66",
+   "Volume": "342",
+   "Premium/Discount": "-0.27",
+   "Total Net Assets": "11,377,091.85",
+   "Index Level": "3,062.88"
+  },
   {
    "Date": "Nov 30 2026",
    "NAV": "38.1090",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.17",
    "Total Net Assets": "17,460,016.61",
    "Index Level": "2,907.71"
-  },
-  {
-   "Date": "Mar 06 2024",
-   "NAV": "38.5355",
-   "Close": "38.73",
-   "Volume": "6,974",
-   "Premium/Discount": "0.19",
-   "Total Net Assets": "17,340,960.91",
-   "Index Level": "2,896.02"
   }
  ]
 }

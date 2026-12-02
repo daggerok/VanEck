@@ -2,7 +2,7 @@
  "ticker": "MBBB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1879,
+ "totalRows": 1880,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 01 2026",
+   "NAV": "20.2118",
+   "Close": "20.20",
+   "Volume": "19",
+   "Premium/Discount": "-0.02",
+   "Total Net Assets": "4,042,363.79",
+   "Index Level": "329.20"
+  },
   {
    "Date": "Nov 30 2026",
    "NAV": "20.4374",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.00",
    "Total Net Assets": "8,485,441.39",
    "Index Level": "299.49"
-  },
-  {
-   "Date": "Mar 06 2024",
-   "NAV": "21.1846",
-   "Close": "21.17",
-   "Volume": "7",
-   "Premium/Discount": "-0.01",
-   "Total Net Assets": "8,473,848.52",
-   "Index Level": "299.10"
   }
  ]
 }

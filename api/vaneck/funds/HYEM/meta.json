@@ -9,28 +9,28 @@
  "ter": "0.40%",
  "terValue": 0.4,
  "nav": {
-  "display": "$19.00",
-  "value": 19,
-  "asOfDate": "Nov 30 2026"
+  "display": "$18.86",
+  "value": 18.86,
+  "asOfDate": "Dec 01 2026"
  },
- "navValue": 19,
+ "navValue": 18.86,
  "aum": {
-  "display": "$497.73M",
-  "value": 497731364.22,
-  "asOfDate": "Nov 30 2026",
+  "display": "$494.06M",
+  "value": 494062388.33,
+  "asOfDate": "Dec 01 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 497731364.22,
- "asOfDate": "Nov 30 2026",
+ "aumValue": 494062388.33,
+ "asOfDate": "Dec 01 2026",
  "inceptionDate": "May 08 2012",
  "exchange": "NYSE Arca",
- "closePrice": "$18.97",
- "closePriceValue": 18.97,
+ "closePrice": "$18.86",
+ "closePriceValue": 18.86,
  "premiumDiscount": {
-  "display": "-0.03%",
-  "value": -0.03
+  "display": "0.00%",
+  "value": 0
  },
- "premiumDiscountValue": -0.03,
+ "premiumDiscountValue": 0,
  "distributions": {
   "frequency": "Monthly",
   "paymentsPerYear": 12,
@@ -916,9 +916,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
-   "ytd": 1.14,
-   "ytdText": "1.14%",
+   "asOfDate": "Dec 01 2026",
+   "ytd": 0.39,
+   "ytdText": "0.39%",
    "yr1": 2.96,
    "yr3": 10.18,
    "yr5": 3.21,
@@ -936,7 +936,7 @@
   }
  },
  "metrics": {
-  "ytd": 1.14,
+  "ytd": 0.39,
   "tr1y": 2.96,
   "tr3y": 33.74,
   "tr5y": 17.11,
@@ -954,7 +954,7 @@
   "secYield": 8.23,
   "secYieldText": "8.23%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-11-30",
+  "ytdAsOf": "2026-12-01",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-10-31"
  },
@@ -962,11 +962,11 @@
  "providerCategory": "International Bond",
  "terGross": "0.40%",
  "terGrossValue": 0.4,
- "netAssetsAsOf": "Nov 30 2026",
+ "netAssetsAsOf": "Dec 01 2026",
  "holdings": {
   "totalRows": 551,
   "pageSize": 250,
-  "asOfDate": "Nov 30 2026",
+  "asOfDate": "Dec 01 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/emerging-markets-high-yield-bond-etf-hyem/downloads/holdings/)",
   "pageCount": 3,
   "pages": [
@@ -976,9 +976,9 @@
   ]
  },
  "history": {
-  "totalRows": 4035,
+  "totalRows": 4036,
   "pageSize": 1000,
-  "asOfDate": "Nov 30 2026",
+  "asOfDate": "Dec 01 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/emerging-markets-high-yield-bond-etf-hyem/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -989,7 +989,7 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 497730000,
+ "totalNetAssets": 494060000,
  "secYield": 8.23,
  "secYieldValue": 8.23,
  "secYieldText": "8.23%",
@@ -1031,16 +1031,16 @@
   "grossValue": 0.4
  },
  "marketPrice": {
-  "display": "$18.97",
-  "value": 18.97,
-  "asOfDate": "Nov 30 2026"
+  "display": "$18.86",
+  "value": 18.86,
+  "asOfDate": "Dec 01 2026"
  },
  "yields": {
   "dividendYield": 7.03,
   "dividendYieldText": "7.03%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 7.23,
-  "indicatedYieldText": "7.23%",
+  "indicatedYield": 7.29,
+  "indicatedYieldText": "7.29%",
   "distributionYield": 7.03,
   "distributionYieldText": "7.03%",
   "yield12M": 6.91,

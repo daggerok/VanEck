@@ -2,7 +2,7 @@
  "ticker": "SLX",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 5439,
+ "totalRows": 5440,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 06 2024",
+   "NAV": "70.2949",
+   "Close": "70.24",
+   "Volume": "12,220",
+   "Premium/Discount": "-0.05",
+   "Total Net Assets": "110,714,427.56",
+   "Index Level": "1,386.45"
+  },
   {
    "Date": "Mar 05 2024",
    "NAV": "69.7741",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.02",
    "Total Net Assets": "38,588,747.92",
    "Index Level": "431.83"
-  },
-  {
-   "Date": "Jun 10 2020",
-   "NAV": "29.4233",
-   "Close": "29.45",
-   "Volume": "11,812",
-   "Premium/Discount": "0.03",
-   "Total Net Assets": "42,663,817.72",
-   "Index Level": "477.40"
   }
  ]
 }

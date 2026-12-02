@@ -2,7 +2,7 @@
  "ticker": "FLTR",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 4297,
+ "totalRows": 4298,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 01 2026",
+   "NAV": "25.4585",
+   "Close": "25.44",
+   "Volume": "1,843,626",
+   "Premium/Discount": "-0.02",
+   "Total Net Assets": "3,837,863,815.91",
+   "Index Level": "1,565.51"
+  },
   {
    "Date": "Nov 30 2026",
    "NAV": "25.5494",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.04",
    "Total Net Assets": "1,370,369,627.52",
    "Index Level": "1,354.58"
-  },
-  {
-   "Date": "Mar 06 2024",
-   "NAV": "25.3495",
-   "Close": "25.37",
-   "Volume": "361,702",
-   "Premium/Discount": "0.02",
-   "Total Net Assets": "1,361,269,694.15",
-   "Index Level": "1,354.41"
   }
  ]
 }
