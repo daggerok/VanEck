@@ -2,7 +2,7 @@
  "ticker": "CLOI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1490,
+ "totalRows": 1491,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 02 2026",
+   "NAV": "52.7620",
+   "Close": "52.77",
+   "Volume": "226,709",
+   "Premium/Discount": "0.01",
+   "Total Net Assets": "2,004,955,454.23",
+   "Index Level": "181.49"
+  },
   {
    "Date": "Dec 01 2026",
    "NAV": "52.7588",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.06",
    "Total Net Assets": "272,554,734.67",
    "Index Level": "154.79"
-  },
-  {
-   "Date": "Mar 07 2024",
-   "NAV": "52.3923",
-   "Close": "52.47",
-   "Volume": "38,264",
-   "Premium/Discount": "0.08",
-   "Total Net Assets": "272,440,026.13",
-   "Index Level": "154.75"
   }
  ]
 }

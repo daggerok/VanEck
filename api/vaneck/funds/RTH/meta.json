@@ -9,28 +9,28 @@
  "ter": "0.35%",
  "terValue": 0.35,
  "nav": {
-  "display": "$281.35",
-  "value": 281.35,
-  "asOfDate": "Dec 01 2026"
+  "display": "$282.35",
+  "value": 282.35,
+  "asOfDate": "Dec 02 2026"
  },
- "navValue": 281.35,
+ "navValue": 282.35,
  "aum": {
-  "display": "$262.09M",
-  "value": 262089750.14,
-  "asOfDate": "Dec 01 2026",
+  "display": "$265.84M",
+  "value": 265839306.83,
+  "asOfDate": "Dec 02 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 262089750.14,
- "asOfDate": "Dec 01 2026",
+ "aumValue": 265839306.83,
+ "asOfDate": "Dec 02 2026",
  "inceptionDate": "Dec 20 2011",
  "exchange": "NASDAQ",
- "closePrice": "$281.33",
- "closePriceValue": 281.33,
+ "closePrice": "$282.47",
+ "closePriceValue": 282.47,
  "premiumDiscount": {
-  "display": "-0.02%",
-  "value": -0.02
+  "display": "0.12%",
+  "value": 0.12
  },
- "premiumDiscountValue": -0.02,
+ "premiumDiscountValue": 0.12,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -121,15 +121,15 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 01 2026",
-   "ytd": 12.81,
-   "ytdText": "12.81%",
-   "yr1": 8.41,
-   "yr3": 18.06,
-   "yr5": 8.58,
-   "yr10": 14.81,
-   "sinceInception": 15.45,
-   "tenorsAsOf": "Oct 31 2026"
+   "asOfDate": "Dec 02 2026",
+   "ytd": 13.2,
+   "ytdText": "13.20%",
+   "yr1": 11.54,
+   "yr3": 17.63,
+   "yr5": 9.2,
+   "yr10": 15.02,
+   "sinceInception": 15.78,
+   "tenorsAsOf": "Nov 30 2026"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -141,15 +141,15 @@
   }
  },
  "metrics": {
-  "ytd": 12.81,
-  "tr1y": 8.41,
-  "tr3y": 64.57,
-  "tr5y": 50.92,
-  "tr10y": 298.09,
-  "cagr3y": 18.06,
-  "cagr5y": 8.58,
-  "cagr10y": 14.81,
-  "siAnn": 15.45,
+  "ytd": 13.2,
+  "tr1y": 11.54,
+  "tr3y": 62.77,
+  "tr5y": 55.25,
+  "tr10y": 305.2,
+  "cagr3y": 17.63,
+  "cagr5y": 9.2,
+  "cagr10y": 15.02,
+  "siAnn": 15.78,
   "dividendYield": 0.96,
   "dividendYieldText": "0.96%",
   "distributionYield": 0.96,
@@ -159,19 +159,19 @@
   "secYield": 0.75,
   "secYieldText": "0.75%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-01",
+  "ytdAsOf": "2026-12-02",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-10-31"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "12 - Annually",
  "providerCategory": "Equity Thematic",
  "terGross": "0.35%",
  "terGrossValue": 0.35,
- "netAssetsAsOf": "Dec 01 2026",
+ "netAssetsAsOf": "Dec 02 2026",
  "holdings": {
   "totalRows": 27,
   "pageSize": 250,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/retail-etf-rth/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -179,9 +179,9 @@
   ]
  },
  "history": {
-  "totalRows": 4131,
+  "totalRows": 4132,
   "pageSize": 1000,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/retail-etf-rth/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -192,7 +192,7 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 262090000,
+ "totalNetAssets": 265840000,
  "indexTicker": "MVRTHTR",
  "indexName": "US Listed Retail 25 Index",
  "categoryPath": "Equity > Equity Thematic",
@@ -231,9 +231,9 @@
   "grossValue": 0.35
  },
  "marketPrice": {
-  "display": "$281.33",
-  "value": 281.33,
-  "asOfDate": "Dec 01 2026"
+  "display": "$282.47",
+  "value": 282.47,
+  "asOfDate": "Dec 02 2026"
  },
  "yields": {
   "dividendYield": 0.96,

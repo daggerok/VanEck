@@ -9,28 +9,28 @@
  "ter": "0.70%",
  "terValue": 0.7,
  "nav": {
-  "display": "$37.92",
-  "value": 37.92,
-  "asOfDate": "Dec 01 2026"
+  "display": "$37.63",
+  "value": 37.63,
+  "asOfDate": "Dec 02 2026"
  },
- "navValue": 37.92,
+ "navValue": 37.63,
  "aum": {
-  "display": "$11.38M",
-  "value": 11377091.85,
-  "asOfDate": "Dec 01 2026",
+  "display": "$11.29M",
+  "value": 11287830.03,
+  "asOfDate": "Dec 02 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 11377091.85,
- "asOfDate": "Dec 01 2026",
+ "aumValue": 11287830.03,
+ "asOfDate": "Dec 02 2026",
  "inceptionDate": "Feb 15 2022",
  "exchange": "NYSE Arca",
- "closePrice": "$37.66",
- "closePriceValue": 37.66,
+ "closePrice": "$37.44",
+ "closePriceValue": 37.44,
  "premiumDiscount": {
-  "display": "-0.27%",
-  "value": -0.27
+  "display": "-0.19%",
+  "value": -0.19
  },
- "premiumDiscountValue": -0.27,
+ "premiumDiscountValue": -0.19,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -61,15 +61,15 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 01 2026",
-   "ytd": -7.41,
-   "ytdText": "-7.41%",
-   "yr1": -15.94,
-   "yr3": 3.31,
+   "asOfDate": "Dec 02 2026",
+   "ytd": -8.14,
+   "ytdText": "-8.14%",
+   "yr1": -8.23,
+   "yr3": 4.52,
    "yr5": null,
    "yr10": null,
-   "sinceInception": -0.45,
-   "tenorsAsOf": "Oct 31 2026"
+   "sinceInception": 1.71,
+   "tenorsAsOf": "Nov 30 2026"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -81,15 +81,15 @@
   }
  },
  "metrics": {
-  "ytd": -7.41,
-  "tr1y": -15.94,
-  "tr3y": 10.27,
+  "ytd": -8.14,
+  "tr1y": -8.23,
+  "tr3y": 14.19,
   "tr5y": null,
   "tr10y": null,
-  "cagr3y": 3.31,
+  "cagr3y": 4.52,
   "cagr5y": null,
   "cagr10y": null,
-  "siAnn": -0.45,
+  "siAnn": 1.71,
   "dividendYield": 2.12,
   "dividendYieldText": "2.12%",
   "distributionYield": 2.12,
@@ -99,19 +99,19 @@
   "secYield": -0.27,
   "secYieldText": "-0.27%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-01",
+  "ytdAsOf": "2026-12-02",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-10-31"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "12 - Annually",
  "providerCategory": "Country/Regional",
  "terGross": "0.70%",
  "terGrossValue": 0.7,
- "netAssetsAsOf": "Dec 01 2026",
+ "netAssetsAsOf": "Dec 02 2026",
  "holdings": {
   "totalRows": 36,
   "pageSize": 250,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/digital-india-etf-dgin/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -119,9 +119,9 @@
   ]
  },
  "history": {
-  "totalRows": 1576,
+  "totalRows": 1577,
   "pageSize": 1000,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/digital-india-etf-dgin/downloads/fundhistoprices/)",
   "pageCount": 2,
   "pages": [
@@ -129,7 +129,7 @@
    "history/002.json"
   ]
  },
- "totalNetAssets": 11380000,
+ "totalNetAssets": 11290000,
  "indexTicker": "MVDINDTR",
  "indexName": "Digital India Index",
  "categoryPath": "Equity > Country/Regional",
@@ -168,9 +168,9 @@
   "grossValue": 0.7
  },
  "marketPrice": {
-  "display": "$37.66",
-  "value": 37.66,
-  "asOfDate": "Dec 01 2026"
+  "display": "$37.44",
+  "value": 37.44,
+  "asOfDate": "Dec 02 2026"
  },
  "yields": {
   "dividendYield": 2.12,

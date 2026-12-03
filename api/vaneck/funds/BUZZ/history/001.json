@@ -2,7 +2,7 @@
  "ticker": "BUZZ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1819,
+ "totalRows": 1820,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 02 2026",
+   "NAV": "30.9588",
+   "Close": "30.96",
+   "Volume": "12,923",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "79,718,889.07",
+   "Index Level": "748.83"
+  },
   {
    "Date": "Dec 01 2026",
    "NAV": "30.9630",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.01",
    "Total Net Assets": "66,218,725.91",
    "Index Level": "505.41"
-  },
-  {
-   "Date": "Mar 07 2024",
-   "NAV": "21.1205",
-   "Close": "21.10",
-   "Volume": "16,046",
-   "Premium/Discount": "-0.02",
-   "Total Net Assets": "66,001,499.96",
-   "Index Level": "503.75"
   }
  ]
 }

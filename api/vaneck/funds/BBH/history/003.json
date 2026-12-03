@@ -2,7 +2,7 @@
  "ticker": "BBH",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4131,
+ "totalRows": 4132,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 11 2020",
+   "NAV": "153.1176",
+   "Close": "153.56",
+   "Volume": "36,875",
+   "Premium/Discount": "0.44",
+   "Total Net Assets": "443,505,516.86",
+   "Index Level": "3,703.74"
+  },
   {
    "Date": "Jun 10 2020",
    "NAV": "159.1837",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.08",
    "Total Net Assets": "502,993,248.24",
    "Index Level": "2,403.41"
-  },
-  {
-   "Date": "Jun 21 2016",
-   "NAV": "100.7681",
-   "Close": "100.71",
-   "Volume": "87,216",
-   "Premium/Discount": "-0.06",
-   "Total Net Assets": "518,603,497.81",
-   "Index Level": "2,381.70"
   }
  ]
 }

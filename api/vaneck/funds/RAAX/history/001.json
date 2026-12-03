@@ -2,7 +2,7 @@
  "ticker": "RAAX",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 2548,
+ "totalRows": 2549,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 02 2026",
+   "NAV": "37.6203",
+   "Close": "37.68",
+   "Volume": "603,293",
+   "Premium/Discount": "0.06",
+   "Total Net Assets": "1,406,998,585.30",
+   "Index Level": "340.44"
+  },
   {
    "Date": "Dec 01 2026",
    "NAV": "37.2112",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.07",
    "Total Net Assets": "82,894,366.13",
    "Index Level": "227.28"
-  },
-  {
-   "Date": "Mar 07 2024",
-   "NAV": "26.0506",
-   "Close": "26.12",
-   "Volume": "18,670",
-   "Premium/Discount": "0.07",
-   "Total Net Assets": "82,710,645.66",
-   "Index Level": "227.91"
   }
  ]
 }

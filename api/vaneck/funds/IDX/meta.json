@@ -9,28 +9,28 @@
  "ter": "0.57%",
  "terValue": 0.57,
  "nav": {
-  "display": "$9.46",
-  "value": 9.46,
-  "asOfDate": "Dec 01 2026"
+  "display": "$9.36",
+  "value": 9.36,
+  "asOfDate": "Dec 02 2026"
  },
- "navValue": 9.46,
+ "navValue": 9.36,
  "aum": {
-  "display": "$32.64M",
-  "value": 32643817.43,
-  "asOfDate": "Dec 01 2026",
+  "display": "$32.29M",
+  "value": 32292481.63,
+  "asOfDate": "Dec 02 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 32643817.43,
- "asOfDate": "Dec 01 2026",
+ "aumValue": 32292481.63,
+ "asOfDate": "Dec 02 2026",
  "inceptionDate": "Jan 15 2009",
  "exchange": "NYSE Arca",
- "closePrice": "$9.52",
- "closePriceValue": 9.52,
+ "closePrice": "$9.47",
+ "closePriceValue": 9.47,
  "premiumDiscount": {
-  "display": "0.06%",
-  "value": 0.06
+  "display": "0.11%",
+  "value": 0.11
  },
- "premiumDiscountValue": 0.06,
+ "premiumDiscountValue": 0.11,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -131,15 +131,15 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 01 2026",
-   "ytd": -43.29,
-   "ytdText": "-43.29%",
-   "yr1": -45.11,
-   "yr3": -15.65,
-   "yr5": -13.12,
-   "yr10": -7.24,
-   "sinceInception": 2.35,
-   "tenorsAsOf": "Oct 31 2026"
+   "asOfDate": "Dec 02 2026",
+   "ytd": -43.9,
+   "ytdText": "-43.90%",
+   "yr1": -44.24,
+   "yr3": -15.88,
+   "yr5": -11.68,
+   "yr10": -5.64,
+   "sinceInception": 2.64,
+   "tenorsAsOf": "Nov 30 2026"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -151,15 +151,15 @@
   }
  },
  "metrics": {
-  "ytd": -43.29,
-  "tr1y": -45.11,
-  "tr3y": -39.99,
-  "tr5y": -50.49,
-  "tr10y": -52.85,
-  "cagr3y": -15.65,
-  "cagr5y": -13.12,
-  "cagr10y": -7.24,
-  "siAnn": 2.35,
+  "ytd": -43.9,
+  "tr1y": -44.24,
+  "tr3y": -40.48,
+  "tr5y": -46.26,
+  "tr10y": -44.05,
+  "cagr3y": -15.88,
+  "cagr5y": -11.68,
+  "cagr10y": -5.64,
+  "siAnn": 2.64,
   "dividendYield": 3.03,
   "dividendYieldText": "3.03%",
   "distributionYield": 3.03,
@@ -169,19 +169,19 @@
   "secYield": 3.41,
   "secYieldText": "3.41%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-01",
+  "ytdAsOf": "2026-12-02",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-10-31"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "12 - Annually",
  "providerCategory": "Country/Regional",
  "terGross": "0.86%",
  "terGrossValue": 0.86,
- "netAssetsAsOf": "Dec 01 2026",
+ "netAssetsAsOf": "Dec 02 2026",
  "holdings": {
   "totalRows": 69,
   "pageSize": 250,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/indonesia-index-etf-idx/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -189,9 +189,9 @@
   ]
  },
  "history": {
-  "totalRows": 4870,
+  "totalRows": 4871,
   "pageSize": 1000,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/indonesia-index-etf-idx/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -202,7 +202,7 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 32640000,
+ "totalNetAssets": 32290000,
  "indexTicker": "MVIDXTR",
  "indexName": "Indonesia Index",
  "categoryPath": "Equity > Country/Regional",
@@ -241,16 +241,16 @@
   "grossValue": 0.86
  },
  "marketPrice": {
-  "display": "$9.52",
-  "value": 9.52,
-  "asOfDate": "Dec 01 2026"
+  "display": "$9.47",
+  "value": 9.47,
+  "asOfDate": "Dec 02 2026"
  },
  "yields": {
   "dividendYield": 3.03,
   "dividendYieldText": "3.03%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 3.63,
-  "indicatedYieldText": "3.63%",
+  "indicatedYield": 3.67,
+  "indicatedYieldText": "3.67%",
   "distributionYield": 3.03,
   "distributionYieldText": "3.03%",
   "yield12M": 1.47,

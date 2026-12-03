@@ -9,23 +9,23 @@
  "ter": "0.20%",
  "terValue": 0.2,
  "nav": {
-  "display": "$17.10",
-  "value": 17.1,
-  "asOfDate": "Dec 01 2026"
+  "display": "$16.86",
+  "value": 16.86,
+  "asOfDate": "Dec 02 2026"
  },
- "navValue": 17.1,
+ "navValue": 16.86,
  "aum": {
-  "display": "$851.37M",
-  "value": 851371848.14,
-  "asOfDate": "Dec 01 2026",
+  "display": "$839.78M",
+  "value": 839784934.78,
+  "asOfDate": "Dec 02 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 851371848.14,
- "asOfDate": "Dec 01 2026",
+ "aumValue": 839784934.78,
+ "asOfDate": "Dec 02 2026",
  "inceptionDate": "Jan 04 2024",
  "exchange": "Cboe BZX",
- "closePrice": "$17.08",
- "closePriceValue": 17.08,
+ "closePrice": "$16.84",
+ "closePriceValue": 16.84,
  "premiumDiscount": {
   "display": "-0.02%",
   "value": -0.02
@@ -45,15 +45,15 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 01 2026",
-   "ytd": -30.76,
-   "ytdText": "-30.76%",
-   "yr1": -30.3,
+   "asOfDate": "Dec 02 2026",
+   "ytd": -31.71,
+   "ytdText": "-31.71%",
+   "yr1": -36.32,
    "yr3": null,
    "yr5": null,
    "yr10": null,
-   "sinceInception": 21.08,
-   "tenorsAsOf": "Oct 31 2026"
+   "sinceInception": 9.68,
+   "tenorsAsOf": "Nov 30 2026"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -65,15 +65,15 @@
   }
  },
  "metrics": {
-  "ytd": -30.76,
-  "tr1y": -30.3,
+  "ytd": -31.71,
+  "tr1y": -36.32,
   "tr3y": null,
   "tr5y": null,
   "tr10y": null,
   "cagr3y": null,
   "cagr5y": null,
   "cagr10y": null,
-  "siAnn": 21.08,
+  "siAnn": 9.68,
   "dividendYield": null,
   "dividendYieldText": "—",
   "distributionYield": null,
@@ -83,19 +83,19 @@
   "secYield": null,
   "secYieldText": "—",
   "dividendYieldBasis": null,
-  "ytdAsOf": "2026-12-01",
+  "ytdAsOf": "2026-12-02",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-10-31"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "00 - Unknown",
  "providerCategory": "Equity Thematic",
  "terGross": "0.20%",
  "terGrossValue": 0.2,
- "netAssetsAsOf": "Dec 01 2026",
+ "netAssetsAsOf": "Dec 02 2026",
  "holdings": {
   "totalRows": 2,
   "pageSize": 250,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/bitcoin-etf-hodl/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -103,9 +103,9 @@
   ]
  },
  "history": {
-  "totalRows": 1063,
+  "totalRows": 1064,
   "pageSize": 1000,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/bitcoin-etf-hodl/downloads/fundhistoprices/)",
   "pageCount": 2,
   "pages": [
@@ -113,7 +113,7 @@
    "history/002.json"
   ]
  },
- "totalNetAssets": 851370000,
+ "totalNetAssets": 839780000,
  "categoryPath": "Equity > Equity Thematic",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
@@ -150,9 +150,9 @@
   "grossValue": 0.2
  },
  "marketPrice": {
-  "display": "$17.08",
-  "value": 17.08,
-  "asOfDate": "Dec 01 2026"
+  "display": "$16.84",
+  "value": 16.84,
+  "asOfDate": "Dec 02 2026"
  },
  "yields": {
   "dividendYield": null,

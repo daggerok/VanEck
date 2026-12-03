@@ -2,7 +2,7 @@
  "ticker": "NLR",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 5230,
+ "totalRows": 5231,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 07 2024",
+   "NAV": "76.7653",
+   "Close": "77.36",
+   "Volume": "37,804",
+   "Premium/Discount": "0.59",
+   "Total Net Assets": "149,050,036.35",
+   "Index Level": "2,124.44"
+  },
   {
    "Date": "Mar 06 2024",
    "NAV": "75.1747",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.05",
    "Total Net Assets": "18,284,957.35",
    "Index Level": "1,093.18"
-  },
-  {
-   "Date": "Jun 11 2020",
-   "NAV": "43.6875",
-   "Close": "43.56",
-   "Volume": "155",
-   "Premium/Discount": "-0.13",
-   "Total Net Assets": "18,201,615.30",
-   "Index Level": "1,095.61"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "CBON",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 3405,
+ "totalRows": 3406,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 02 2026",
+   "NAV": "24.2066",
+   "Close": "24.04",
+   "Volume": "6,065",
+   "Premium/Discount": "-0.17",
+   "Total Net Assets": "33,889,241.26",
+   "Index Level": "155.11"
+  },
   {
    "Date": "Dec 01 2026",
    "NAV": "24.1823",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.09",
    "Total Net Assets": "26,485,891.45",
    "Index Level": "133.02"
-  },
-  {
-   "Date": "Mar 07 2024",
-   "NAV": "22.0539",
-   "Close": "22.00",
-   "Volume": "6,058",
-   "Premium/Discount": "-0.05",
-   "Total Net Assets": "26,464,626.16",
-   "Index Level": "132.88"
   }
  ]
 }

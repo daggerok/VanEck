@@ -9,23 +9,23 @@
  "ter": "0.56%",
  "terValue": 0.56,
  "nav": {
-  "display": "$80.57",
-  "value": 80.57,
-  "asOfDate": "Dec 01 2026"
+  "display": "$81.05",
+  "value": 81.05,
+  "asOfDate": "Dec 02 2026"
  },
- "navValue": 80.57,
+ "navValue": 81.05,
  "aum": {
-  "display": "$999.05M",
-  "value": 999049565.11,
-  "asOfDate": "Dec 01 2026",
+  "display": "$1.05B",
+  "value": 1053615725.78,
+  "asOfDate": "Dec 02 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 999049565.11,
- "asOfDate": "Dec 01 2026",
+ "aumValue": 1053615725.78,
+ "asOfDate": "Dec 02 2026",
  "inceptionDate": "Aug 31 2007",
  "exchange": "NYSE Arca",
- "closePrice": "$80.46",
- "closePriceValue": 80.46,
+ "closePrice": "$80.94",
+ "closePriceValue": 80.94,
  "premiumDiscount": {
   "display": "-0.11%",
   "value": -0.11
@@ -146,15 +146,15 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 01 2026",
-   "ytd": 10.78,
-   "ytdText": "10.78%",
-   "yr1": 17.73,
-   "yr3": 7.23,
-   "yr5": -0.62,
-   "yr10": 7.29,
-   "sinceInception": 5.47,
-   "tenorsAsOf": "Oct 31 2026"
+   "asOfDate": "Dec 02 2026",
+   "ytd": 11.44,
+   "ytdText": "11.44%",
+   "yr1": 12.66,
+   "yr3": 6.03,
+   "yr5": -0.04,
+   "yr10": 6.75,
+   "sinceInception": 5.34,
+   "tenorsAsOf": "Nov 30 2026"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -166,15 +166,15 @@
   }
  },
  "metrics": {
-  "ytd": 10.78,
-  "tr1y": 17.73,
-  "tr3y": 23.3,
-  "tr5y": -3.07,
-  "tr10y": 102.14,
-  "cagr3y": 7.23,
-  "cagr5y": -0.62,
-  "cagr10y": 7.29,
-  "siAnn": 5.47,
+  "ytd": 11.44,
+  "tr1y": 12.66,
+  "tr3y": 19.2,
+  "tr5y": -0.18,
+  "tr10y": 92.14,
+  "cagr3y": 6.03,
+  "cagr5y": -0.04,
+  "cagr10y": 6.75,
+  "siAnn": 5.34,
   "dividendYield": 2.12,
   "dividendYieldText": "2.12%",
   "distributionYield": 2.12,
@@ -184,19 +184,19 @@
   "secYield": 1.44,
   "secYieldText": "1.44%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-01",
+  "ytdAsOf": "2026-12-02",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-10-31"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "12 - Annually",
  "providerCategory": "Natural Resources",
  "terGross": "0.56%",
  "terGrossValue": 0.56,
- "netAssetsAsOf": "Dec 01 2026",
+ "netAssetsAsOf": "Dec 02 2026",
  "holdings": {
-  "totalRows": 56,
+  "totalRows": 57,
   "pageSize": 250,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/agribusiness-etf-moo/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -204,9 +204,9 @@
   ]
  },
  "history": {
-  "totalRows": 5216,
+  "totalRows": 5217,
   "pageSize": 1000,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/agribusiness-etf-moo/downloads/fundhistoprices/)",
   "pageCount": 6,
   "pages": [
@@ -218,7 +218,7 @@
    "history/006.json"
   ]
  },
- "totalNetAssets": 999050000,
+ "totalNetAssets": 1050000000,
  "indexTicker": "MVMOOTR",
  "indexName": "Global Agribusiness Index",
  "categoryPath": "Equity > Natural Resources",
@@ -257,16 +257,16 @@
   "grossValue": 0.56
  },
  "marketPrice": {
-  "display": "$80.46",
-  "value": 80.46,
-  "asOfDate": "Dec 01 2026"
+  "display": "$80.94",
+  "value": 80.94,
+  "asOfDate": "Dec 02 2026"
  },
  "yields": {
   "dividendYield": 2.12,
   "dividendYieldText": "2.12%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 2.23,
-  "indicatedYieldText": "2.23%",
+  "indicatedYield": 2.22,
+  "indicatedYieldText": "2.22%",
   "distributionYield": 2.12,
   "distributionYieldText": "2.12%",
   "yield12M": 2.82,

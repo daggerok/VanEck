@@ -2,7 +2,7 @@
  "ticker": "HAP",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4965,
+ "totalRows": 4966,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 21 2016",
+   "NAV": "30.6052",
+   "Close": "30.56",
+   "Volume": "9,362",
+   "Premium/Discount": "-0.05",
+   "Total Net Assets": "91,815,624.62",
+   "Index Level": "939.83"
+  },
   {
    "Date": "Jun 20 2016",
    "NAV": "30.6042",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.01",
    "Total Net Assets": "136,734,338.27",
    "Index Level": "933.99"
-  },
-  {
-   "Date": "Jun 28 2012",
-   "NAV": "32.6844",
-   "Close": "32.74",
-   "Volume": "4,885",
-   "Premium/Discount": "0.06",
-   "Total Net Assets": "132,371,639.33",
-   "Index Level": "905.46"
   }
  ]
 }

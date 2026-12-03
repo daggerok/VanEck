@@ -9,28 +9,28 @@
  "ter": "0.18%",
  "terValue": 0.18,
  "nav": {
-  "display": "$45.45",
-  "value": 45.45,
-  "asOfDate": "Dec 01 2026"
+  "display": "$45.43",
+  "value": 45.43,
+  "asOfDate": "Dec 02 2026"
  },
- "navValue": 45.45,
+ "navValue": 45.43,
  "aum": {
   "display": "$2.30B",
-  "value": 2297403080.88,
-  "asOfDate": "Dec 01 2026",
+  "value": 2296557927.55,
+  "asOfDate": "Dec 02 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 2297403080.88,
- "asOfDate": "Dec 01 2026",
+ "aumValue": 2296557927.55,
+ "asOfDate": "Dec 02 2026",
  "inceptionDate": "Dec 04 2007",
  "exchange": "Cboe BZX",
- "closePrice": "$45.32",
- "closePriceValue": 45.32,
+ "closePrice": "$45.45",
+ "closePriceValue": 45.45,
  "premiumDiscount": {
-  "display": "-0.13%",
-  "value": -0.13
+  "display": "0.02%",
+  "value": 0.02
  },
- "premiumDiscountValue": -0.13,
+ "premiumDiscountValue": 0.02,
  "distributions": {
   "frequency": "Monthly",
   "paymentsPerYear": 12,
@@ -1181,15 +1181,15 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 01 2026",
-   "ytd": -0.73,
-   "ytdText": "-0.73%",
-   "yr1": -0.08,
-   "yr3": 4.53,
-   "yr5": 0.3,
-   "yr10": 1.75,
-   "sinceInception": 3.16,
-   "tenorsAsOf": "Oct 31 2026"
+   "asOfDate": "Dec 02 2026",
+   "ytd": -0.77,
+   "ytdText": "-0.77%",
+   "yr1": 0.47,
+   "yr3": 2.76,
+   "yr5": 0.23,
+   "yr10": 2.34,
+   "sinceInception": 3.18,
+   "tenorsAsOf": "Nov 30 2026"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -1201,37 +1201,37 @@
   }
  },
  "metrics": {
-  "ytd": -0.73,
-  "tr1y": -0.08,
-  "tr3y": 14.21,
-  "tr5y": 1.51,
-  "tr10y": 18.98,
-  "cagr3y": 4.53,
-  "cagr5y": 0.3,
-  "cagr10y": 1.75,
-  "siAnn": 3.16,
+  "ytd": -0.77,
+  "tr1y": 0.47,
+  "tr3y": 8.51,
+  "tr5y": 1.15,
+  "tr10y": 25.97,
+  "cagr3y": 2.76,
+  "cagr5y": 0.23,
+  "cagr10y": 2.34,
+  "siAnn": 3.18,
   "dividendYield": 3.2,
   "dividendYieldText": "3.20%",
   "distributionYield": 3.2,
   "distributionYieldText": "3.20%",
   "yield12M": 2.92,
   "yield12MText": "2.92%",
-  "secYield": 3.68,
-  "secYieldText": "3.68%",
+  "secYield": 3.71,
+  "secYieldText": "3.71%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-01",
+  "ytdAsOf": "2026-12-02",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-10-31"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "01 - Monthly",
  "providerCategory": "Municipal Bond",
  "terGross": "0.18%",
  "terGrossValue": 0.18,
- "netAssetsAsOf": "Dec 01 2026",
+ "netAssetsAsOf": "Dec 02 2026",
  "holdings": {
-  "totalRows": 1406,
+  "totalRows": 1408,
   "pageSize": 250,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/intermediate-muni-etf-itm/downloads/holdings/)",
   "pageCount": 6,
   "pages": [
@@ -1244,9 +1244,9 @@
   ]
  },
  "history": {
-  "totalRows": 5151,
+  "totalRows": 5152,
   "pageSize": 1000,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/intermediate-muni-etf-itm/downloads/fundhistoprices/)",
   "pageCount": 6,
   "pages": [
@@ -1259,9 +1259,9 @@
   ]
  },
  "totalNetAssets": 2300000000,
- "secYield": 3.68,
- "secYieldValue": 3.68,
- "secYieldText": "3.68%",
+ "secYield": 3.71,
+ "secYieldValue": 3.71,
+ "secYieldText": "3.71%",
  "indexTicker": "MBNI",
  "indexName": "ICE Intermediate AMT-Free Broad National Municipal Index",
  "categoryPath": "Income > Municipal Bond",
@@ -1300,9 +1300,9 @@
   "grossValue": 0.18
  },
  "marketPrice": {
-  "display": "$45.32",
-  "value": 45.32,
-  "asOfDate": "Dec 01 2026"
+  "display": "$45.45",
+  "value": 45.45,
+  "asOfDate": "Dec 02 2026"
  },
  "yields": {
   "dividendYield": 3.2,
@@ -1315,8 +1315,8 @@
   "yield12M": 2.92,
   "yield12MText": "2.92%",
   "distributionRate": null,
-  "secYield": 3.68,
-  "secYieldText": "3.68%",
+  "secYield": 3.71,
+  "secYieldText": "3.71%",
   "secYieldKind": "official VanEck fund page, server-rendered for this fund"
  }
 }

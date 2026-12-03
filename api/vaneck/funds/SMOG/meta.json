@@ -9,28 +9,28 @@
  "ter": "0.64%",
  "terValue": 0.64,
  "nav": {
-  "display": "$128.70",
-  "value": 128.7,
-  "asOfDate": "Dec 01 2026"
+  "display": "$128.28",
+  "value": 128.28,
+  "asOfDate": "Dec 02 2026"
  },
- "navValue": 128.7,
+ "navValue": 128.28,
  "aum": {
-  "display": "$123.33M",
-  "value": 123334136.89,
-  "asOfDate": "Dec 01 2026",
+  "display": "$122.93M",
+  "value": 122930929.66,
+  "asOfDate": "Dec 02 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 123334136.89,
- "asOfDate": "Dec 01 2026",
+ "aumValue": 122930929.66,
+ "asOfDate": "Dec 02 2026",
  "inceptionDate": "May 03 2007",
  "exchange": "NYSE Arca",
- "closePrice": "$128.29",
- "closePriceValue": 128.29,
+ "closePrice": "$127.64",
+ "closePriceValue": 127.64,
  "premiumDiscount": {
-  "display": "-0.41%",
-  "value": -0.41
+  "display": "-0.64%",
+  "value": -0.64
  },
- "premiumDiscountValue": -0.41,
+ "premiumDiscountValue": -0.64,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -131,15 +131,15 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 01 2026",
-   "ytd": -0.74,
-   "ytdText": "-0.74%",
-   "yr1": -3.51,
-   "yr3": 12.64,
-   "yr5": -4.77,
-   "yr10": 10.74,
-   "sinceInception": 1.39,
-   "tenorsAsOf": "Oct 31 2026"
+   "asOfDate": "Dec 02 2026",
+   "ytd": -1.07,
+   "ytdText": "-1.07%",
+   "yr1": -4.27,
+   "yr3": 8.16,
+   "yr5": -4.84,
+   "yr10": 10.73,
+   "sinceInception": 1.25,
+   "tenorsAsOf": "Nov 30 2026"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -151,15 +151,15 @@
   }
  },
  "metrics": {
-  "ytd": -0.74,
-  "tr1y": -3.51,
-  "tr3y": 42.91,
-  "tr5y": -21.66,
-  "tr10y": 177.43,
-  "cagr3y": 12.64,
-  "cagr5y": -4.77,
-  "cagr10y": 10.74,
-  "siAnn": 1.39,
+  "ytd": -1.07,
+  "tr1y": -4.27,
+  "tr3y": 26.53,
+  "tr5y": -21.97,
+  "tr10y": 177.03,
+  "cagr3y": 8.16,
+  "cagr5y": -4.84,
+  "cagr10y": 10.73,
+  "siAnn": 1.25,
   "dividendYield": 1.49,
   "dividendYieldText": "1.49%",
   "distributionYield": 1.49,
@@ -169,19 +169,19 @@
   "secYield": 0.59,
   "secYieldText": "0.59%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-01",
+  "ytdAsOf": "2026-12-02",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-10-31"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "12 - Annually",
  "providerCategory": "Natural Resources",
  "terGross": "0.64%",
  "terGrossValue": 0.64,
- "netAssetsAsOf": "Dec 01 2026",
+ "netAssetsAsOf": "Dec 02 2026",
  "holdings": {
   "totalRows": 61,
   "pageSize": 250,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/low-carbon-energy-etf-smog/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -189,9 +189,9 @@
   ]
  },
  "history": {
-  "totalRows": 5300,
+  "totalRows": 5301,
   "pageSize": 1000,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/low-carbon-energy-etf-smog/downloads/fundhistoprices/)",
   "pageCount": 6,
   "pages": [
@@ -203,7 +203,7 @@
    "history/006.json"
   ]
  },
- "totalNetAssets": 123330000,
+ "totalNetAssets": 122930000,
  "indexTicker": "MVSMOGTR",
  "indexName": "MVIS Global Low Carbon Energy Index",
  "categoryPath": "Equity > Natural Resources",
@@ -242,16 +242,16 @@
   "grossValue": 0.64
  },
  "marketPrice": {
-  "display": "$128.29",
-  "value": 128.29,
-  "asOfDate": "Dec 01 2026"
+  "display": "$127.64",
+  "value": 127.64,
+  "asOfDate": "Dec 02 2026"
  },
  "yields": {
   "dividendYield": 1.49,
   "dividendYieldText": "1.49%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 1.58,
-  "indicatedYieldText": "1.58%",
+  "indicatedYield": 1.59,
+  "indicatedYieldText": "1.59%",
   "distributionYield": 1.49,
   "distributionYieldText": "1.49%",
   "yield12M": 1.7,

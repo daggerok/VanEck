@@ -9,28 +9,28 @@
  "ter": "0.60%",
  "terValue": 0.6,
  "nav": {
-  "display": "$14.23",
-  "value": 14.23,
-  "asOfDate": "Dec 01 2026"
+  "display": "$13.92",
+  "value": 13.92,
+  "asOfDate": "Dec 02 2026"
  },
- "navValue": 14.23,
+ "navValue": 13.92,
  "aum": {
-  "display": "$19.92M",
-  "value": 19920627.56,
-  "asOfDate": "Dec 01 2026",
+  "display": "$19.49M",
+  "value": 19493236.25,
+  "asOfDate": "Dec 02 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 19920627.56,
- "asOfDate": "Dec 01 2026",
+ "aumValue": 19493236.25,
+ "asOfDate": "Dec 02 2026",
  "inceptionDate": "May 12 2009",
  "exchange": "NYSE Arca",
- "closePrice": "$14.20",
- "closePriceValue": 14.2,
+ "closePrice": "$14.03",
+ "closePriceValue": 14.03,
  "premiumDiscount": {
-  "display": "-0.03%",
-  "value": -0.03
+  "display": "0.11%",
+  "value": 0.11
  },
- "premiumDiscountValue": -0.03,
+ "premiumDiscountValue": 0.11,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -141,15 +141,15 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 01 2026",
-   "ytd": -11.88,
-   "ytdText": "-11.88%",
-   "yr1": -16.04,
-   "yr3": 0.39,
-   "yr5": -0.37,
-   "yr10": 0.11,
-   "sinceInception": 0.26,
-   "tenorsAsOf": "Oct 31 2026"
+   "asOfDate": "Dec 02 2026",
+   "ytd": -13.77,
+   "ytdText": "-13.77%",
+   "yr1": -12.6,
+   "yr3": -0.34,
+   "yr5": 2.4,
+   "yr10": 2.65,
+   "sinceInception": 0.89,
+   "tenorsAsOf": "Nov 30 2026"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -161,15 +161,15 @@
   }
  },
  "metrics": {
-  "ytd": -11.88,
-  "tr1y": -16.04,
-  "tr3y": 1.17,
-  "tr5y": -1.83,
-  "tr10y": 1.13,
-  "cagr3y": 0.39,
-  "cagr5y": -0.37,
-  "cagr10y": 0.11,
-  "siAnn": 0.26,
+  "ytd": -13.77,
+  "tr1y": -12.6,
+  "tr3y": -1,
+  "tr5y": 12.59,
+  "tr10y": 29.9,
+  "cagr3y": -0.34,
+  "cagr5y": 2.4,
+  "cagr10y": 2.65,
+  "siAnn": 0.89,
   "dividendYield": 5.45,
   "dividendYieldText": "5.45%",
   "distributionYield": 5.45,
@@ -179,19 +179,19 @@
   "secYield": 5.23,
   "secYieldText": "5.23%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-01",
+  "ytdAsOf": "2026-12-02",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-10-31"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "12 - Annually",
  "providerCategory": "Country/Regional",
  "terGross": "1.17%",
  "terGrossValue": 1.17,
- "netAssetsAsOf": "Dec 01 2026",
+ "netAssetsAsOf": "Dec 02 2026",
  "holdings": {
   "totalRows": 95,
   "pageSize": 250,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/brazil-small-cap-etf-brf/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -199,9 +199,9 @@
   ]
  },
  "history": {
-  "totalRows": 4790,
+  "totalRows": 4791,
   "pageSize": 1000,
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/brazil-small-cap-etf-brf/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -212,7 +212,7 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 19920000,
+ "totalNetAssets": 19490000,
  "indexTicker": "MVBRFTR",
  "indexName": "Brazil Small-Cap Index",
  "categoryPath": "Equity > Country/Regional",
@@ -251,16 +251,16 @@
   "grossValue": 1.17
  },
  "marketPrice": {
-  "display": "$14.20",
-  "value": 14.2,
-  "asOfDate": "Dec 01 2026"
+  "display": "$14.03",
+  "value": 14.03,
+  "asOfDate": "Dec 02 2026"
  },
  "yields": {
   "dividendYield": 5.45,
   "dividendYieldText": "5.45%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 6.25,
-  "indicatedYieldText": "6.25%",
+  "indicatedYield": 6.39,
+  "indicatedYieldText": "6.39%",
   "distributionYield": 5.45,
   "distributionYieldText": "5.45%",
   "yield12M": 5.51,

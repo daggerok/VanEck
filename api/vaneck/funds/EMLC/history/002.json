@@ -2,7 +2,7 @@
  "ticker": "EMLC",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 4489,
+ "totalRows": 4490,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 07 2024",
+   "NAV": "24.8022",
+   "Close": "24.77",
+   "Volume": "719,389",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "2,986,744,448.70",
+   "Index Level": "135.38"
+  },
   {
    "Date": "Mar 06 2024",
    "NAV": "24.7500",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.01",
    "Total Net Assets": "3,540,475,416.86",
    "Index Level": "138.13"
-  },
-  {
-   "Date": "Jun 11 2020",
-   "NAV": "31.3800",
-   "Close": "30.92",
-   "Volume": "3,073,565",
-   "Premium/Discount": "-0.46",
-   "Total Net Assets": "3,559,204,245.93",
-   "Index Level": "139.05"
   }
  ]
 }
