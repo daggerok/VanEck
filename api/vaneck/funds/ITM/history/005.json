@@ -2,7 +2,7 @@
  "ticker": "ITM",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 5152,
+ "totalRows": 5153,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 29 2012",
+   "NAV": "46.4369",
+   "Close": "46.54",
+   "Volume": "46,042",
+   "Premium/Discount": "0.10",
+   "Total Net Assets": "503,840,780.07",
+   "Index Level": "114.16"
+  },
   {
    "Date": "Jun 28 2012",
    "NAV": "46.4270",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.01",
    "Total Net Assets": "20,670,609.21",
    "Index Level": "86.12"
-  },
-  {
-   "Date": "Jul 14 2008",
-   "NAV": "41.2567",
-   "Close": "41.22",
-   "Volume": "2,000",
-   "Premium/Discount": "-0.04",
-   "Total Net Assets": "20,628,361.45",
-   "Index Level": "85.95"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "HYEM",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4037,
+ "totalRows": 4038,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 12 2020",
+   "NAV": "22.1863",
+   "Close": "22.13",
+   "Volume": "29,243",
+   "Premium/Discount": "-0.06",
+   "Total Net Assets": "332,794,376.35",
+   "Index Level": "277.88"
+  },
   {
    "Date": "Jun 11 2020",
    "NAV": "22.1947",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.03",
    "Total Net Assets": "289,343,992.88",
    "Index Level": "231.17"
-  },
-  {
-   "Date": "Jun 22 2016",
-   "NAV": "23.6259",
-   "Close": "23.61",
-   "Volume": "173,751",
-   "Premium/Discount": "-0.02",
-   "Total Net Assets": "288,235,900.21",
-   "Index Level": "230.26"
   }
  ]
 }

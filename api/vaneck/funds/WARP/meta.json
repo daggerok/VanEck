@@ -9,28 +9,28 @@
  "ter": "0.50%",
  "terValue": 0.5,
  "nav": {
-  "display": "$18.15",
-  "value": 18.15,
-  "asOfDate": "Dec 02 2026"
+  "display": "$18.34",
+  "value": 18.34,
+  "asOfDate": "Dec 03 2026"
  },
- "navValue": 18.15,
+ "navValue": 18.34,
  "aum": {
-  "display": "$40.30M",
-  "value": 40297778.44,
-  "asOfDate": "Dec 02 2026",
+  "display": "$40.71M",
+  "value": 40706989.92,
+  "asOfDate": "Dec 03 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 40297778.44,
- "asOfDate": "Dec 02 2026",
+ "aumValue": 40706989.92,
+ "asOfDate": "Dec 03 2026",
  "inceptionDate": "May 06 2026",
  "exchange": "NASDAQ",
- "closePrice": "$18.14",
- "closePriceValue": 18.14,
+ "closePrice": "$18.34",
+ "closePriceValue": 18.34,
  "premiumDiscount": {
-  "display": "-0.01%",
-  "value": -0.01
+  "display": "0.00%",
+  "value": 0
  },
- "premiumDiscountValue": -0.01,
+ "premiumDiscountValue": 0,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -89,11 +89,11 @@
  "providerCategory": "Equity Thematic",
  "terGross": "0.50%",
  "terGrossValue": 0.5,
- "netAssetsAsOf": "Dec 02 2026",
+ "netAssetsAsOf": "Dec 03 2026",
  "holdings": {
-  "totalRows": 23,
+  "totalRows": 24,
   "pageSize": 250,
-  "asOfDate": "Dec 02 2026",
+  "asOfDate": "Dec 03 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/space-etf-warp/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -101,16 +101,16 @@
   ]
  },
  "history": {
-  "totalRows": 211,
+  "totalRows": 212,
   "pageSize": 1000,
-  "asOfDate": "Dec 02 2026",
+  "asOfDate": "Dec 03 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/space-etf-warp/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 40300000,
+ "totalNetAssets": 40710000,
  "indexTicker": "MVWARPTR",
  "indexName": "Space Index",
  "categoryPath": "Equity > Equity Thematic",
@@ -149,9 +149,9 @@
   "grossValue": 0.5
  },
  "marketPrice": {
-  "display": "$18.14",
-  "value": 18.14,
-  "asOfDate": "Dec 02 2026"
+  "display": "$18.34",
+  "value": 18.34,
+  "asOfDate": "Dec 03 2026"
  },
  "yields": {
   "dividendYield": null,

@@ -2,7 +2,7 @@
  "ticker": "GRNB",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 2825,
+ "totalRows": 2826,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 08 2024",
+   "NAV": "23.6722",
+   "Close": "23.76",
+   "Volume": "9,171",
+   "Premium/Discount": "0.08",
+   "Total Net Assets": "91,138,060.73",
+   "Index Level": "119.19"
+  },
   {
    "Date": "Mar 07 2024",
    "NAV": "23.6465",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.10",
    "Total Net Assets": "32,738,997.48",
    "Index Level": "123.83"
-  },
-  {
-   "Date": "Jun 12 2020",
-   "NAV": "27.2636",
-   "Close": "27.35",
-   "Volume": "2,329",
-   "Premium/Discount": "0.09",
-   "Total Net Assets": "32,716,301.51",
-   "Index Level": "123.78"
   }
  ]
 }

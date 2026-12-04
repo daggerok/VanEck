@@ -9,23 +9,23 @@
  "ter": "0.30%",
  "terValue": 0.3,
  "nav": {
-  "display": "$40.43",
-  "value": 40.43,
-  "asOfDate": "Dec 02 2026"
+  "display": "$40.26",
+  "value": 40.26,
+  "asOfDate": "Dec 03 2026"
  },
- "navValue": 40.43,
+ "navValue": 40.26,
  "aum": {
-  "display": "$38.41M",
-  "value": 38411232.97,
-  "asOfDate": "Dec 02 2026",
+  "display": "$38.25M",
+  "value": 38250402.36,
+  "asOfDate": "Dec 03 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 38411232.97,
- "asOfDate": "Dec 02 2026",
+ "aumValue": 38250402.36,
+ "asOfDate": "Dec 03 2026",
  "inceptionDate": "Oct 30 2018",
  "exchange": "Cboe BZX",
- "closePrice": "$40.43",
- "closePriceValue": 40.43,
+ "closePrice": "$40.26",
+ "closePriceValue": 40.26,
  "premiumDiscount": {
   "display": "-0.01%",
   "value": -0.01
@@ -206,9 +206,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 02 2026",
-   "ytd": 22.31,
-   "ytdText": "22.31%",
+   "asOfDate": "Dec 03 2026",
+   "ytd": 21.8,
+   "ytdText": "21.80%",
    "yr1": 20.59,
    "yr3": 13.56,
    "yr5": 9.57,
@@ -226,7 +226,7 @@
   }
  },
  "metrics": {
-  "ytd": 22.31,
+  "ytd": 21.8,
   "tr1y": 20.59,
   "tr3y": 46.43,
   "tr5y": 57.96,
@@ -244,7 +244,7 @@
   "secYield": 2.94,
   "secYieldText": "2.94%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-02",
+  "ytdAsOf": "2026-12-03",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -252,11 +252,11 @@
  "providerCategory": "Equity Income",
  "terGross": "0.30%",
  "terGrossValue": 0.3,
- "netAssetsAsOf": "Dec 02 2026",
+ "netAssetsAsOf": "Dec 03 2026",
  "holdings": {
   "totalRows": 81,
   "pageSize": 250,
-  "asOfDate": "Dec 02 2026",
+  "asOfDate": "Dec 03 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/durable-high-dividend-etf-dura/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -264,9 +264,9 @@
   ]
  },
  "history": {
-  "totalRows": 2406,
+  "totalRows": 2407,
   "pageSize": 1000,
-  "asOfDate": "Dec 02 2026",
+  "asOfDate": "Dec 03 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/durable-high-dividend-etf-dura/downloads/fundhistoprices/)",
   "pageCount": 3,
   "pages": [
@@ -275,7 +275,7 @@
    "history/003.json"
   ]
  },
- "totalNetAssets": 38410000,
+ "totalNetAssets": 38250000,
  "secYield": 2.94,
  "secYieldValue": 2.94,
  "secYieldText": "2.94%",
@@ -315,16 +315,16 @@
   "grossValue": 0.3
  },
  "marketPrice": {
-  "display": "$40.43",
-  "value": 40.43,
-  "asOfDate": "Dec 02 2026"
+  "display": "$40.26",
+  "value": 40.26,
+  "asOfDate": "Dec 03 2026"
  },
  "yields": {
   "dividendYield": 2.77,
   "dividendYieldText": "2.77%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 2.58,
-  "indicatedYieldText": "2.58%",
+  "indicatedYield": 2.59,
+  "indicatedYieldText": "2.59%",
   "distributionYield": 2.77,
   "distributionYieldText": "2.77%",
   "yield12M": 3.99,

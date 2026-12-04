@@ -2,7 +2,7 @@
  "ticker": "ESPO",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 2416,
+ "totalRows": 2417,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 08 2024",
+   "NAV": "63.1814",
+   "Close": "63.06",
+   "Volume": "14,027",
+   "Premium/Discount": "-0.12",
+   "Total Net Assets": "259,043,820.40",
+   "Index Level": "6,681.61"
+  },
   {
    "Date": "Mar 07 2024",
    "NAV": "64.2642",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.23",
    "Total Net Assets": "251,009,580.83",
    "Index Level": "4,767.73"
-  },
-  {
-   "Date": "Jun 12 2020",
-   "NAV": "48.6348",
-   "Close": "48.81",
-   "Volume": "103,373",
-   "Premium/Discount": "0.18",
-   "Total Net Assets": "248,037,276.44",
-   "Index Level": "4,735.85"
   }
  ]
 }

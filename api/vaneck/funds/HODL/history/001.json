@@ -2,7 +2,7 @@
  "ticker": "HODL",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1064,
+ "totalRows": 1065,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 03 2026",
+   "NAV": "14.7447",
+   "Close": "14.84",
+   "Volume": "1,969,175",
+   "Premium/Discount": "0.10",
+   "Total Net Assets": "734,285,291.75",
+   "Index Level": "52,170.47"
+  },
   {
    "Date": "Dec 02 2026",
    "NAV": "16.8632",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.05",
    "Total Net Assets": "297,864,414.25",
    "Index Level": "68,491.07"
-  },
-  {
-   "Date": "Mar 08 2024",
-   "NAV": "19.5963",
-   "Close": "19.65",
-   "Volume": "2,043,168",
-   "Premium/Discount": "0.05",
-   "Total Net Assets": "297,864,414.25",
-   "Index Level": "69,287.70"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "LFEQ",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 2676,
+ "totalRows": 2677,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 08 2024",
+   "NAV": "43.1498",
+   "Close": "43.15",
+   "Volume": "508",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "25,889,902.12",
+   "Index Level": "320,968.70"
+  },
   {
    "Date": "Mar 07 2024",
    "NAV": "43.4138",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.06",
    "Total Net Assets": "35,900,639.45",
    "Index Level": "197,724.45"
-  },
-  {
-   "Date": "Jun 12 2020",
-   "NAV": "28.4623",
-   "Close": "28.43",
-   "Volume": "1,837",
-   "Premium/Discount": "-0.04",
-   "Total Net Assets": "35,577,837.46",
-   "Index Level": "196,087.70"
   }
  ]
 }

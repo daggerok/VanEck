@@ -2,7 +2,7 @@
  "ticker": "RSXJ",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4306,
+ "totalRows": 4307,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 22 2016",
+   "NAV": "26.6610",
+   "Close": "26.41",
+   "Volume": "34,050",
+   "Premium/Discount": "-0.25",
+   "Total Net Assets": "54,210,249.73",
+   "Index Level": "376.98"
+  },
   {
    "Date": "Jun 21 2016",
    "NAV": "26.7287",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.26",
    "Total Net Assets": "9,303,099.10",
    "Index Level": "548.67"
-  },
-  {
-   "Date": "Jun 29 2012",
-   "NAV": "42.4434",
-   "Close": "42.45",
-   "Volume": "200",
-   "Premium/Discount": "0.01",
-   "Total Net Assets": "9,196,069.69",
-   "Index Level": "544.35"
   }
  ]
 }
