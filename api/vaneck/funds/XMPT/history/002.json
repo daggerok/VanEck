@@ -2,7 +2,7 @@
  "ticker": "XMPT",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 3907,
+ "totalRows": 3908,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jan 30 2023",
+   "NAV": "22.4158",
+   "Close": "22.49",
+   "Volume": "74,905",
+   "Premium/Discount": "0.07",
+   "Total Net Assets": "190,534,391.16",
+   "Index Level": "2,484.84"
+  },
   {
    "Date": "Jan 27 2023",
    "NAV": "22.4202",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.02",
    "Total Net Assets": "123,775,992.77",
    "Index Level": "2,340.15"
-  },
-  {
-   "Date": "Feb 08 2019",
-   "NAV": "25.2299",
-   "Close": "25.19",
-   "Volume": "12,246",
-   "Premium/Discount": "-0.04",
-   "Total Net Assets": "123,626,287.66",
-   "Index Level": "2,337.24"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "MOTI",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 3240,
+ "totalRows": 3241,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 09 2024",
+   "NAV": "30.9712",
+   "Close": "30.89",
+   "Volume": "",
+   "Premium/Discount": "-0.08",
+   "Total Net Assets": "219,895,644.68",
+   "Index Level": "2,038.41"
+  },
   {
    "Date": "Mar 08 2024",
    "NAV": "30.9712",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.01",
    "Total Net Assets": "54,299,329.35",
    "Index Level": "1,626.45"
-  },
-  {
-   "Date": "Jun 15 2020",
-   "NAV": "28.1939",
-   "Close": "28.08",
-   "Volume": "463",
-   "Premium/Discount": "-0.12",
-   "Total Net Assets": "53,568,459.52",
-   "Index Level": "1,580.29"
   }
  ]
 }

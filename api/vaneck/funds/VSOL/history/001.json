@@ -2,7 +2,7 @@
  "ticker": "VSOL",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 400,
+ "totalRows": 401,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 04 2026",
+   "NAV": "8.0201",
+   "Close": "8.13",
+   "Volume": "25,207",
+   "Premium/Discount": "0.11",
+   "Total Net Assets": "11,428,643.40",
+   "Index Level": "61.44"
+  },
   {
    "Date": "Dec 03 2026",
    "NAV": "8.8046",

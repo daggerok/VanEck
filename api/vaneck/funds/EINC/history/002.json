@@ -2,7 +2,7 @@
  "ticker": "EINC",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 4519,
+ "totalRows": 4520,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 09 2024",
+   "NAV": "72.8024",
+   "Close": "72.81",
+   "Volume": "",
+   "Premium/Discount": "0.01",
+   "Total Net Assets": "39,292,926.43",
+   "Index Level": "2,020.79"
+  },
   {
    "Date": "Mar 08 2024",
    "NAV": "72.8024",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.07",
    "Total Net Assets": "26,023,904.47",
    "Index Level": "918.79"
-  },
-  {
-   "Date": "Jun 15 2020",
-   "NAV": "39.9762",
-   "Close": "39.84",
-   "Volume": "9,097",
-   "Premium/Discount": "-0.14",
-   "Total Net Assets": "25,573,600.57",
-   "Index Level": "902.69"
   }
  ]
 }
