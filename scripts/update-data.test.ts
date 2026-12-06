@@ -699,6 +699,10 @@ describe("pipeline", () => {
     expect(box.row("GDX")).toMatchObject({ dataFile: "./funds/GDX/meta.json", holdings: 4, history: 2 });
     expect(box.row("GDX").metrics.tr3y).toBeNull();
     for (const fund of funds) expect(fund.metrics.dividendYieldBasis).toBe(fund.metrics.dividendYield === null ? null : fund.metrics.distributionYield === fund.metrics.dividendYield ? "official-distribution-rate" : "indicated");
+    // the mock gives every fund the same 300 daily bars (2025-01-02 to 2025-10-28): 1W to 6M are covered, 1Y and longer are null; the highest close of every covered window is the last one
+    const ranges = box.json("ranges.json");
+    expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([["1W", "1M", "1Q", "6M", "1Y", "2Y", "3Y", "5Y", "10Y"], { symbols: 3 }, ["EINC", "GDX", "SMH"]]);
+    expect(ranges.ranges.GDX).toEqual({ asOf: "2025-10-28", close: 69.9, since: "2025-01-02", low: [69.2, 66.9, 60.7, 51.6, null, null, null, null, null], high: [69.9, 69.9, 69.9, 69.9, null, null, null, null, null] });
     expect(box.json("funds/GDX/meta.json").holdings.totalRows).toBe(4);
   });
 
@@ -758,12 +762,14 @@ describe("pipeline 2", () => {
   test("a failed required source keeps the fund exactly as published, the run reports the failure", async () => {
     const box = sandbox();
     await box.run({ TICKERS: "GDX" });
+    const rangesBefore = box.readFile("ranges.json");
     box.backdate();
     // the fund page is a required source: any failure keeps the previously published state (a 404 on a download would be an honest absence)
     box.setDown("gold-miners-etf-gdx");
     const error = await box.run({ TICKERS: "GDX" });
     expect(String(error)).toContain("every selected fund failed");
     expect(box.touched()).toEqual([]);
+    expect(box.readFile("ranges.json")).toBe(rangesBefore);
     expect(box.row("GDX")).toMatchObject({ dataFile: "./funds/GDX/meta.json", holdings: 4 });
   });
 
