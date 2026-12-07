@@ -2,7 +2,7 @@
  "ticker": "CRAK",
  "page": 1,
  "pageSize": 250,
- "totalRows": 32,
+ "totalRows": 33,
  "headers": [
   "Name",
   "Ticker",
@@ -15,24 +15,24 @@
  ],
  "rows": [
   {
-   "Name": "Marathon Petroleum Corp",
-   "Ticker": "MPC",
-   "Identifier": "BBG001DCCGR8",
-   "Shares Held": "69,650",
-   "Asset Category": "Stock",
-   "Market Value": "$26,173,077.00",
-   "Notional Value": "",
-   "Weight": "9.14%"
-  },
-  {
    "Name": "Reliance Industries Ltd",
    "Ticker": "RIGD LI",
    "Identifier": "BBG000BLTD46",
    "Shares Held": "456,723",
    "Asset Category": "Stock",
-   "Market Value": "$26,170,227.90",
+   "Market Value": "$26,215,900.20",
    "Notional Value": "",
-   "Weight": "9.14%"
+   "Weight": "9.17%"
+  },
+  {
+   "Name": "Marathon Petroleum Corp",
+   "Ticker": "MPC",
+   "Identifier": "BBG001DCCGR8",
+   "Shares Held": "69,650",
+   "Asset Category": "Stock",
+   "Market Value": "$26,203,026.50",
+   "Notional Value": "",
+   "Weight": "9.17%"
   },
   {
    "Name": "Valero Energy Corp",
@@ -40,7 +40,7 @@
    "Identifier": "BBG000BBGGQ1",
    "Shares Held": "71,607",
    "Asset Category": "Stock",
-   "Market Value": "$25,553,674.02",
+   "Market Value": "$25,519,302.66",
    "Notional Value": "",
    "Weight": "8.93%"
   },
@@ -50,9 +50,9 @@
    "Identifier": "BBG00286S4N9",
    "Shares Held": "86,683",
    "Asset Category": "Stock",
-   "Market Value": "$21,777,370.09",
+   "Market Value": "$21,829,379.89",
    "Notional Value": "",
-   "Weight": "7.61%"
+   "Weight": "7.64%"
   },
   {
    "Name": "Eneos Holdings Inc",
@@ -60,9 +60,9 @@
    "Identifier": "BBG000QDR164",
    "Shares Held": "2,007,500",
    "Asset Category": "Stock",
-   "Market Value": "$15,795,133.91",
+   "Market Value": "$15,556,722.02",
    "Notional Value": "",
-   "Weight": "5.52%"
+   "Weight": "5.44%"
   },
   {
    "Name": "Orlen Sa",
@@ -70,9 +70,9 @@
    "Identifier": "BBG000D0JDP8",
    "Shares Held": "484,417",
    "Asset Category": "Stock",
-   "Market Value": "$14,775,408.31",
+   "Market Value": "$14,780,709.43",
    "Notional Value": "",
-   "Weight": "5.16%"
+   "Weight": "5.17%"
   },
   {
    "Name": "Omv Ag",
@@ -80,9 +80,9 @@
    "Identifier": "BBG000BL7SJ1",
    "Shares Held": "189,699",
    "Asset Category": "Stock",
-   "Market Value": "$14,262,852.65",
+   "Market Value": "$14,155,418.54",
    "Notional Value": "",
-   "Weight": "4.98%"
+   "Weight": "4.95%"
   },
   {
    "Name": "Hf Sinclair Corp",
@@ -90,7 +90,7 @@
    "Identifier": "BBG0135B2214",
    "Shares Held": "144,684",
    "Asset Category": "Stock",
-   "Market Value": "$13,222,670.76",
+   "Market Value": "$13,209,649.20",
    "Notional Value": "",
    "Weight": "4.62%"
   },
@@ -100,9 +100,9 @@
    "Identifier": "BBG000F7KWG7",
    "Shares Held": "628,137",
    "Asset Category": "Stock",
-   "Market Value": "$12,765,043.81",
+   "Market Value": "$12,957,721.84",
    "Notional Value": "",
-   "Weight": "4.46%"
+   "Weight": "4.53%"
   },
   {
    "Name": "Neste Oyj",
@@ -110,19 +110,9 @@
    "Identifier": "BBG000C4DP34",
    "Shares Held": "448,311",
    "Asset Category": "Stock",
-   "Market Value": "$11,922,672.91",
+   "Market Value": "$11,867,037.35",
    "Notional Value": "",
-   "Weight": "4.16%"
-  },
-  {
-   "Name": "Idemitsu Kosan Co Ltd",
-   "Ticker": "5019 JP",
-   "Identifier": "BBG000BD7F98",
-   "Shares Held": "1,444,140",
-   "Asset Category": "Stock",
-   "Market Value": "$11,072,571.08",
-   "Notional Value": "",
-   "Weight": "3.87%"
+   "Weight": "4.15%"
   },
   {
    "Name": "Turkiye Petrol Rafinerileri As",
@@ -130,9 +120,19 @@
    "Identifier": "BBG000BVFL50",
    "Shares Held": "1,699,349",
    "Asset Category": "Stock",
-   "Market Value": "$10,876,957.61",
+   "Market Value": "$11,173,507.21",
    "Notional Value": "",
-   "Weight": "3.80%"
+   "Weight": "3.91%"
+  },
+  {
+   "Name": "Idemitsu Kosan Co Ltd",
+   "Ticker": "5019 JP",
+   "Identifier": "BBG000BD7F98",
+   "Shares Held": "1,444,140",
+   "Asset Category": "Stock",
+   "Market Value": "$11,012,031.19",
+   "Notional Value": "",
+   "Weight": "3.85%"
   },
   {
    "Name": "Mol Hungarian Oil & Gas Plc",
@@ -140,9 +140,9 @@
    "Identifier": "BBG000FZ5LX7",
    "Shares Held": "749,479",
    "Asset Category": "Stock",
-   "Market Value": "$10,170,639.99",
+   "Market Value": "$10,183,301.23",
    "Notional Value": "",
-   "Weight": "3.55%"
+   "Weight": "3.56%"
   },
   {
    "Name": "Sk Innovation Co Ltd",
@@ -150,9 +150,9 @@
    "Identifier": "BBG000R4Y4D1",
    "Shares Held": "132,480",
    "Asset Category": "Stock",
-   "Market Value": "$9,952,376.23",
+   "Market Value": "$9,557,345.94",
    "Notional Value": "",
-   "Weight": "3.48%"
+   "Weight": "3.34%"
   },
   {
    "Name": "Pbf Energy Inc",
@@ -160,9 +160,9 @@
    "Identifier": "BBG002832GV8",
    "Shares Held": "137,556",
    "Asset Category": "Stock",
-   "Market Value": "$8,419,802.76",
+   "Market Value": "$8,520,218.64",
    "Notional Value": "",
-   "Weight": "2.94%"
+   "Weight": "2.98%"
   },
   {
    "Name": "Hd Hyundai",
@@ -170,9 +170,9 @@
    "Identifier": "BBG00FB27NN6",
    "Shares Held": "77,393",
    "Asset Category": "Stock",
-   "Market Value": "$7,870,651.55",
+   "Market Value": "$7,545,843.43",
    "Notional Value": "",
-   "Weight": "2.75%"
+   "Weight": "2.64%"
   },
   {
    "Name": "Formosa Petrochemical Corp",
@@ -180,9 +180,9 @@
    "Identifier": "BBG000D0FJX0",
    "Shares Held": "2,858,000",
    "Asset Category": "Stock",
-   "Market Value": "$7,796,400.79",
+   "Market Value": "$7,463,950.21",
    "Notional Value": "",
-   "Weight": "2.72%"
+   "Weight": "2.61%"
   },
   {
    "Name": "Motor Oil Hellas Corinth Refineries Sa",
@@ -190,9 +190,9 @@
    "Identifier": "BBG000DQZ3Q4",
    "Shares Held": "105,042",
    "Asset Category": "Stock",
-   "Market Value": "$6,730,302.00",
+   "Market Value": "$7,020,596.53",
    "Notional Value": "",
-   "Weight": "2.35%"
+   "Weight": "2.46%"
   },
   {
    "Name": "Ampol Ltd",
@@ -200,9 +200,9 @@
    "Identifier": "BBG000BKC8M7",
    "Shares Held": "276,330",
    "Asset Category": "Stock",
-   "Market Value": "$6,658,858.04",
+   "Market Value": "$6,749,720.80",
    "Notional Value": "",
-   "Weight": "2.33%"
+   "Weight": "2.36%"
   },
   {
    "Name": "S-Oil Corp",
@@ -210,9 +210,9 @@
    "Identifier": "BBG000BCYWX6",
    "Shares Held": "68,046",
    "Asset Category": "Stock",
-   "Market Value": "$5,253,660.48",
+   "Market Value": "$5,145,043.50",
    "Notional Value": "",
-   "Weight": "1.84%"
+   "Weight": "1.80%"
   },
   {
    "Name": "Cosmo Energy Holdings Co Ltd",
@@ -220,7 +220,7 @@
    "Identifier": "BBG009XY5GF2",
    "Shares Held": "202,900",
    "Asset Category": "Stock",
-   "Market Value": "$4,328,945.32",
+   "Market Value": "$4,309,675.12",
    "Notional Value": "",
    "Weight": "1.51%"
   },
@@ -230,9 +230,9 @@
    "Identifier": "BBG00FZYFVC5",
    "Shares Held": "74,972",
    "Asset Category": "Stock",
-   "Market Value": "$4,200,681.16",
+   "Market Value": "$4,226,921.36",
    "Notional Value": "",
-   "Weight": "1.47%"
+   "Weight": "1.48%"
   },
   {
    "Name": "Par Pacific Holdings Inc",
@@ -240,9 +240,9 @@
    "Identifier": "BBG003C5DL16",
    "Shares Held": "57,352",
    "Asset Category": "Stock",
-   "Market Value": "$3,733,041.68",
+   "Market Value": "$3,822,510.80",
    "Notional Value": "",
-   "Weight": "1.30%"
+   "Weight": "1.34%"
   },
   {
    "Name": "Thai Oil Pcl",
@@ -250,9 +250,9 @@
    "Identifier": "BBG000PP48H6",
    "Shares Held": "2,003,700",
    "Asset Category": "Stock",
-   "Market Value": "$3,460,189.43",
+   "Market Value": "$3,432,176.37",
    "Notional Value": "",
-   "Weight": "1.21%"
+   "Weight": "1.20%"
   },
   {
    "Name": "Calumet Inc",
@@ -260,19 +260,39 @@
    "Identifier": "BBG01NQ82GB2",
    "Shares Held": "89,093",
    "Asset Category": "Stock",
-   "Market Value": "$2,932,941.56",
+   "Market Value": "$2,869,685.53",
    "Notional Value": "",
-   "Weight": "1.02%"
+   "Weight": "1.00%"
   },
   {
    "Name": "",
    "Ticker": "-USD CASH-",
    "Identifier": "",
-   "Shares Held": "296,952",
+   "Shares Held": "393,499",
    "Asset Category": "Cash Bal",
-   "Market Value": "$296,951.69",
+   "Market Value": "$393,498.68",
    "Notional Value": "",
-   "Weight": "0.10%"
+   "Weight": "0.14%"
+  },
+  {
+   "Name": "",
+   "Ticker": "-KRW CASH-",
+   "Identifier": "",
+   "Shares Held": "127,234,545",
+   "Asset Category": "Cash Bal",
+   "Market Value": "$96,218.51",
+   "Notional Value": "",
+   "Weight": "0.03%"
+  },
+  {
+   "Name": "",
+   "Ticker": "-EUR CASH-",
+   "Identifier": "",
+   "Shares Held": "534",
+   "Asset Category": "Cash Bal",
+   "Market Value": "$578.46",
+   "Notional Value": "",
+   "Weight": "0.00%"
   },
   {
    "Name": "",
@@ -298,29 +318,19 @@
    "Name": "",
    "Ticker": "-PLN CASH-",
    "Identifier": "",
-   "Shares Held": "56",
+   "Shares Held": "127",
    "Asset Category": "Cash Bal",
-   "Market Value": "$13.54",
+   "Market Value": "$30.87",
    "Notional Value": "",
    "Weight": "0.00%"
   },
   {
    "Name": "",
-   "Ticker": "-KRW CASH-",
+   "Ticker": "-HUF CASH-",
    "Identifier": "",
-   "Shares Held": "4,915",
+   "Shares Held": "3,501",
    "Asset Category": "Cash Bal",
-   "Market Value": "$3.72",
-   "Notional Value": "",
-   "Weight": "0.00%"
-  },
-  {
-   "Name": "",
-   "Ticker": "-EUR CASH-",
-   "Identifier": "",
-   "Shares Held": "26",
-   "Asset Category": "Cash Bal",
-   "Market Value": "$28.17",
+   "Market Value": "$10.27",
    "Notional Value": "",
    "Weight": "0.00%"
   },
@@ -330,9 +340,9 @@
    "Identifier": "",
    "Shares Held": "",
    "Asset Category": "Cash",
-   "Market Value": "$127,149.22",
+   "Market Value": "$-69,419.90",
    "Notional Value": "",
-   "Weight": "0.04%"
+   "Weight": "-0.02%"
   }
  ]
 }
