@@ -2,7 +2,7 @@
  "ticker": "CMCI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1200,
+ "totalRows": 1203,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 07 2026",
+   "NAV": "28.7188",
+   "Close": "28.71",
+   "Volume": "142",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "2,871,881.70",
+   "Index Level": "2,100.49"
+  },
+  {
+   "Date": "Dec 06 2026",
+   "NAV": "29.0218",
+   "Close": "29.02",
+   "Volume": "",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "2,902,179.75",
+   "Index Level": "2,121.89"
+  },
+  {
+   "Date": "Dec 05 2026",
+   "NAV": "29.0218",
+   "Close": "29.02",
+   "Volume": "",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "2,902,179.75",
+   "Index Level": "2,121.89"
+  },
   {
    "Date": "Dec 04 2026",
    "NAV": "29.0218",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.00",
    "Total Net Assets": "2,486,470.38",
    "Index Level": "1,546.28"
-  },
-  {
-   "Date": "Mar 12 2024",
-   "NAV": "24.6185",
-   "Close": "24.62",
-   "Volume": "11",
-   "Premium/Discount": "0.00",
-   "Total Net Assets": "2,461,850.91",
-   "Index Level": "1,530.96"
-  },
-  {
-   "Date": "Mar 11 2024",
-   "NAV": "24.5925",
-   "Close": "24.60",
-   "Volume": "1",
-   "Premium/Discount": "0.00",
-   "Total Net Assets": "2,459,251.74",
-   "Index Level": "1,529.30"
-  },
-  {
-   "Date": "Mar 10 2024",
-   "NAV": "24.4134",
-   "Close": "24.39",
-   "Volume": "",
-   "Premium/Discount": "-0.02",
-   "Total Net Assets": "2,441,342.20",
-   "Index Level": "1,517.60"
   }
  ]
 }

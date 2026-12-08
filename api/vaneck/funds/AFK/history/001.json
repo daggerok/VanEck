@@ -2,7 +2,7 @@
  "ticker": "AFK",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 5004,
+ "totalRows": 5007,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 07 2026",
+   "NAV": "24.7826",
+   "Close": "24.66",
+   "Volume": "6,573",
+   "Premium/Discount": "-0.12",
+   "Total Net Assets": "89,217,463.14",
+   "Index Level": "1,985.57"
+  },
+  {
+   "Date": "Dec 06 2026",
+   "NAV": "24.8085",
+   "Close": "24.58",
+   "Volume": "",
+   "Premium/Discount": "-0.23",
+   "Total Net Assets": "89,310,438.57",
+   "Index Level": "1,988.13"
+  },
+  {
+   "Date": "Dec 05 2026",
+   "NAV": "24.8085",
+   "Close": "24.58",
+   "Volume": "",
+   "Premium/Discount": "-0.23",
+   "Total Net Assets": "89,310,438.57",
+   "Index Level": "1,988.13"
+  },
   {
    "Date": "Dec 04 2026",
    "NAV": "24.8085",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "-0.30",
    "Total Net Assets": "39,186,407.05",
    "Index Level": "1,103.70"
-  },
-  {
-   "Date": "Mar 12 2024",
-   "NAV": "13.9725",
-   "Close": "13.77",
-   "Volume": "8,300",
-   "Premium/Discount": "-0.20",
-   "Total Net Assets": "38,424,435.86",
-   "Index Level": "1,081.35"
-  },
-  {
-   "Date": "Mar 11 2024",
-   "NAV": "13.9475",
-   "Close": "13.95",
-   "Volume": "13,330",
-   "Premium/Discount": "0.00",
-   "Total Net Assets": "39,750,433.11",
-   "Index Level": "1,080.27"
-  },
-  {
-   "Date": "Mar 10 2024",
-   "NAV": "13.8104",
-   "Close": "13.68",
-   "Volume": "",
-   "Premium/Discount": "-0.13",
-   "Total Net Assets": "39,359,723.73",
-   "Index Level": "1,070.90"
   }
  ]
 }

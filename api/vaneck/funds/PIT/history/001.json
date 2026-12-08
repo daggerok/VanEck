@@ -2,7 +2,7 @@
  "ticker": "PIT",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1366,
+ "totalRows": 1369,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 07 2026",
+   "NAV": "73.4276",
+   "Close": "73.49",
+   "Volume": "14,245",
+   "Premium/Discount": "0.06",
+   "Total Net Assets": "396,509,267.03",
+   "Index Level": "331.36"
+  },
+  {
+   "Date": "Dec 06 2026",
+   "NAV": "74.1556",
+   "Close": "74.32",
+   "Volume": "",
+   "Premium/Discount": "0.16",
+   "Total Net Assets": "400,440,440.68",
+   "Index Level": "335.28"
+  },
+  {
+   "Date": "Dec 05 2026",
+   "NAV": "74.1556",
+   "Close": "74.32",
+   "Volume": "",
+   "Premium/Discount": "0.16",
+   "Total Net Assets": "400,440,440.68",
+   "Index Level": "335.28"
+  },
   {
    "Date": "Dec 04 2026",
    "NAV": "74.1556",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.03",
    "Total Net Assets": "24,302,605.28",
    "Index Level": "229.74"
-  },
-  {
-   "Date": "Mar 12 2024",
-   "NAV": "47.8383",
-   "Close": "47.93",
-   "Volume": "",
-   "Premium/Discount": "0.09",
-   "Total Net Assets": "23,919,135.36",
-   "Index Level": "227.83"
-  },
-  {
-   "Date": "Mar 11 2024",
-   "NAV": "47.9272",
-   "Close": "47.93",
-   "Volume": "1,155",
-   "Premium/Discount": "0.01",
-   "Total Net Assets": "23,963,604.84",
-   "Index Level": "228.06"
-  },
-  {
-   "Date": "Mar 10 2024",
-   "NAV": "47.5824",
-   "Close": "47.54",
-   "Volume": "",
-   "Premium/Discount": "-0.05",
-   "Total Net Assets": "23,791,189.00",
-   "Index Level": "227.28"
   }
  ]
 }

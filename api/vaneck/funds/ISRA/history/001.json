@@ -2,7 +2,7 @@
  "ticker": "ISRA",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 3756,
+ "totalRows": 3759,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 07 2026",
+   "NAV": "63.8296",
+   "Close": "63.84",
+   "Volume": "2,344",
+   "Premium/Discount": "0.01",
+   "Total Net Assets": "151,595,317.69",
+   "Index Level": "909.89"
+  },
+  {
+   "Date": "Dec 06 2026",
+   "NAV": "65.3417",
+   "Close": "65.22",
+   "Volume": "",
+   "Premium/Discount": "-0.12",
+   "Total Net Assets": "155,186,486.77",
+   "Index Level": "931.72"
+  },
+  {
+   "Date": "Dec 05 2026",
+   "NAV": "65.3417",
+   "Close": "65.22",
+   "Volume": "",
+   "Premium/Discount": "-0.12",
+   "Total Net Assets": "155,186,486.77",
+   "Index Level": "931.72"
+  },
   {
    "Date": "Dec 04 2026",
    "NAV": "65.3417",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.14",
    "Total Net Assets": "64,143,494.94",
    "Index Level": "501.44"
-  },
-  {
-   "Date": "Mar 12 2024",
-   "NAV": "36.6313",
-   "Close": "36.68",
-   "Volume": "3,068",
-   "Premium/Discount": "0.05",
-   "Total Net Assets": "64,104,770.44",
-   "Index Level": "501.17"
-  },
-  {
-   "Date": "Mar 11 2024",
-   "NAV": "36.7196",
-   "Close": "36.85",
-   "Volume": "1,134",
-   "Premium/Discount": "0.13",
-   "Total Net Assets": "64,259,260.12",
-   "Index Level": "502.24"
-  },
-  {
-   "Date": "Mar 10 2024",
-   "NAV": "37.1892",
-   "Close": "37.31",
-   "Volume": "",
-   "Premium/Discount": "0.12",
-   "Total Net Assets": "65,081,065.02",
-   "Index Level": "507.49"
   }
  ]
 }

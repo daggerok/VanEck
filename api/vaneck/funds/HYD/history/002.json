@@ -2,7 +2,7 @@
  "ticker": "HYD",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 4860,
+ "totalRows": 4863,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 12 2024",
+   "NAV": "52.0219",
+   "Close": "52.02",
+   "Volume": "261,317",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "2,931,245,645.48",
+   "Index Level": "192.98"
+  },
+  {
+   "Date": "Mar 11 2024",
+   "NAV": "51.9976",
+   "Close": "52.04",
+   "Volume": "260,168",
+   "Premium/Discount": "0.04",
+   "Total Net Assets": "2,929,874,752.32",
+   "Index Level": "192.90"
+  },
+  {
+   "Date": "Mar 10 2024",
+   "NAV": "51.9724",
+   "Close": "52.05",
+   "Volume": "",
+   "Premium/Discount": "0.08",
+   "Total Net Assets": "2,928,456,771.75",
+   "Index Level": "192.80"
+  },
   {
    "Date": "Mar 09 2024",
    "NAV": "51.9724",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "-0.82",
    "Total Net Assets": "2,778,032,345.13",
    "Index Level": "172.87"
-  },
-  {
-   "Date": "Jun 18 2020",
-   "NAV": "59.0255",
-   "Close": "58.09",
-   "Volume": "425,569",
-   "Premium/Discount": "-0.94",
-   "Total Net Assets": "2,788,744,512.62",
-   "Index Level": "172.67"
-  },
-  {
-   "Date": "Jun 17 2020",
-   "NAV": "58.9088",
-   "Close": "58.21",
-   "Volume": "303,542",
-   "Premium/Discount": "-0.70",
-   "Total Net Assets": "2,783,229,338.75",
-   "Index Level": "172.53"
-  },
-  {
-   "Date": "Jun 16 2020",
-   "NAV": "58.8703",
-   "Close": "58.52",
-   "Volume": "876,519",
-   "Premium/Discount": "-0.35",
-   "Total Net Assets": "2,790,239,277.39",
-   "Index Level": "172.49"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "CRAK",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 3215,
+ "totalRows": 3218,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 12 2024",
+   "NAV": "36.4165",
+   "Close": "36.55",
+   "Volume": "4,657",
+   "Premium/Discount": "0.13",
+   "Total Net Assets": "43,699,804.13",
+   "Index Level": "3,711.77"
+  },
+  {
+   "Date": "Mar 11 2024",
+   "NAV": "36.3026",
+   "Close": "36.38",
+   "Volume": "4,911",
+   "Premium/Discount": "0.08",
+   "Total Net Assets": "43,563,103.42",
+   "Index Level": "3,701.40"
+  },
+  {
+   "Date": "Mar 10 2024",
+   "NAV": "36.4684",
+   "Close": "36.44",
+   "Volume": "",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "43,762,030.81",
+   "Index Level": "3,725.62"
+  },
   {
    "Date": "Mar 09 2024",
    "NAV": "36.4684",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.05",
    "Total Net Assets": "23,462,224.58",
    "Index Level": "2,036.19"
-  },
-  {
-   "Date": "Jun 18 2020",
-   "NAV": "22.4797",
-   "Close": "22.45",
-   "Volume": "27,721",
-   "Premium/Discount": "-0.03",
-   "Total Net Assets": "23,603,699.19",
-   "Index Level": "2,035.92"
-  },
-  {
-   "Date": "Jun 17 2020",
-   "NAV": "22.1200",
-   "Close": "22.23",
-   "Volume": "4,051",
-   "Premium/Discount": "0.11",
-   "Total Net Assets": "23,226,025.44",
-   "Index Level": "2,010.88"
-  },
-  {
-   "Date": "Jun 16 2020",
-   "NAV": "22.5420",
-   "Close": "22.55",
-   "Volume": "8,072",
-   "Premium/Discount": "0.01",
-   "Total Net Assets": "23,669,120.58",
-   "Index Level": "2,043.55"
   }
  ]
 }

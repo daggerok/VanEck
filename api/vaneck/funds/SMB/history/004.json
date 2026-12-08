@@ -2,7 +2,7 @@
  "ticker": "SMB",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 5100,
+ "totalRows": 5103,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 28 2016",
+   "NAV": "17.7231",
+   "Close": "17.74",
+   "Volume": "70,972",
+   "Premium/Discount": "0.02",
+   "Total Net Assets": "264,960,813.04",
+   "Index Level": "111.80"
+  },
+  {
+   "Date": "Jun 27 2016",
+   "NAV": "17.7277",
+   "Close": "17.72",
+   "Volume": "23,605",
+   "Premium/Discount": "-0.01",
+   "Total Net Assets": "265,028,500.03",
+   "Index Level": "111.84"
+  },
+  {
+   "Date": "Jun 24 2016",
+   "NAV": "17.7154",
+   "Close": "17.75",
+   "Volume": "45,240",
+   "Premium/Discount": "0.03",
+   "Total Net Assets": "264,844,553.37",
+   "Index Level": "111.75"
+  },
   {
    "Date": "Jun 23 2016",
    "NAV": "17.6654",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.05",
    "Total Net Assets": "151,634,183.58",
    "Index Level": "103.78"
-  },
-  {
-   "Date": "Jul 06 2012",
-   "NAV": "17.7251",
-   "Close": "17.76",
-   "Volume": "25,431",
-   "Premium/Discount": "0.03",
-   "Total Net Assets": "151,549,239.01",
-   "Index Level": "103.71"
-  },
-  {
-   "Date": "Jul 05 2012",
-   "NAV": "17.7237",
-   "Close": "17.70",
-   "Volume": "87,423",
-   "Premium/Discount": "-0.02",
-   "Total Net Assets": "151,537,432.28",
-   "Index Level": "103.70"
-  },
-  {
-   "Date": "Jul 03 2012",
-   "NAV": "17.7176",
-   "Close": "17.77",
-   "Volume": "8,251",
-   "Premium/Discount": "0.05",
-   "Total Net Assets": "149,713,923.68",
-   "Index Level": "103.67"
   }
  ]
 }

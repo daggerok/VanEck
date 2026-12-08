@@ -9,28 +9,28 @@
  "ter": "0.72%",
  "terValue": 0.72,
  "nav": {
-  "display": "$48.15",
-  "value": 48.15,
-  "asOfDate": "Dec 04 2026"
+  "display": "$48.44",
+  "value": 48.44,
+  "asOfDate": "Dec 07 2026"
  },
- "navValue": 48.15,
+ "navValue": 48.44,
  "aum": {
-  "display": "$90.29M",
-  "value": 90286400.86,
-  "asOfDate": "Dec 04 2026",
+  "display": "$90.82M",
+  "value": 90824195.48,
+  "asOfDate": "Dec 07 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 90286400.86,
- "asOfDate": "Dec 04 2026",
+ "aumValue": 90824195.48,
+ "asOfDate": "Dec 07 2026",
  "inceptionDate": "Aug 24 2010",
  "exchange": "NYSE Arca",
- "closePrice": "$48.18",
- "closePriceValue": 48.18,
+ "closePrice": "$48.34",
+ "closePriceValue": 48.34,
  "premiumDiscount": {
-  "display": "0.03%",
-  "value": 0.03
+  "display": "-0.10%",
+  "value": -0.1
  },
- "premiumDiscountValue": 0.03,
+ "premiumDiscountValue": -0.1,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -116,9 +116,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 04 2026",
-   "ytd": 4.07,
-   "ytdText": "4.07%",
+   "asOfDate": "Dec 07 2026",
+   "ytd": 4.69,
+   "ytdText": "4.69%",
    "yr1": 6.34,
    "yr3": 7.87,
    "yr5": 5.41,
@@ -136,7 +136,7 @@
   }
  },
  "metrics": {
-  "ytd": 4.07,
+  "ytd": 4.69,
   "tr1y": 6.34,
   "tr3y": 25.53,
   "tr5y": 30.16,
@@ -154,7 +154,7 @@
   "secYield": 0.18,
   "secYieldText": "0.18%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-04",
+  "ytdAsOf": "2026-12-07",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -162,7 +162,7 @@
  "providerCategory": "Country/Regional",
  "terGross": "0.80%",
  "terGrossValue": 0.8,
- "netAssetsAsOf": "Dec 04 2026",
+ "netAssetsAsOf": "Dec 07 2026",
  "holdings": {
   "totalRows": 83,
   "pageSize": 250,
@@ -174,9 +174,9 @@
   ]
  },
  "history": {
-  "totalRows": 4469,
+  "totalRows": 4472,
   "pageSize": 1000,
-  "asOfDate": "Dec 04 2026",
+  "asOfDate": "Dec 07 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/india-growth-leaders-etf-glin/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -187,7 +187,7 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 90290000,
+ "totalNetAssets": 90820000,
  "indexTicker": "MGINGRNR",
  "indexName": "MarketGrader India All-Cap Growth Leaders Index",
  "categoryPath": "Equity > Country/Regional",
@@ -226,16 +226,16 @@
   "grossValue": 0.8
  },
  "marketPrice": {
-  "display": "$48.18",
-  "value": 48.18,
-  "asOfDate": "Dec 04 2026"
+  "display": "$48.34",
+  "value": 48.34,
+  "asOfDate": "Dec 07 2026"
  },
  "yields": {
   "dividendYield": 0.86,
   "dividendYieldText": "0.86%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 0.81,
-  "indicatedYieldText": "0.81%",
+  "indicatedYield": 0.8,
+  "indicatedYieldText": "0.80%",
   "distributionYield": 0.86,
   "distributionYieldText": "0.86%",
   "yield12M": 0.81,
