@@ -2,7 +2,7 @@
  "ticker": "MORT",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4225,
+ "totalRows": 4226,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 19 2020",
+   "NAV": "13.4589",
+   "Close": "13.47",
+   "Volume": "68,562",
+   "Premium/Discount": "0.01",
+   "Total Net Assets": "180,348,748.12",
+   "Index Level": "1,302.47"
+  },
   {
    "Date": "Jun 18 2020",
    "NAV": "13.6543",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.00",
    "Total Net Assets": "104,738,470.01",
    "Index Level": "1,490.51"
-  },
-  {
-   "Date": "Jun 29 2016",
-   "NAV": "21.3522",
-   "Close": "21.32",
-   "Volume": "49,913",
-   "Premium/Discount": "-0.03",
-   "Total Net Assets": "103,558,236.33",
-   "Index Level": "1,473.35"
   }
  ]
 }

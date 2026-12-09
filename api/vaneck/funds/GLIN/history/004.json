@@ -2,7 +2,7 @@
  "ticker": "GLIN",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4472,
+ "totalRows": 4473,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 29 2016",
+   "NAV": "41.8589",
+   "Close": "41.95",
+   "Volume": "240,708",
+   "Premium/Discount": "0.09",
+   "Total Net Assets": "189,409,925.37",
+   "Index Level": "241.88"
+  },
   {
    "Date": "Jun 28 2016",
    "NAV": "41.0856",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.64",
    "Total Net Assets": "45,231,264.36",
    "Index Level": "230.44"
-  },
-  {
-   "Date": "Jul 09 2012",
-   "NAV": "41.3025",
-   "Close": "41.02",
-   "Volume": "6,298",
-   "Premium/Discount": "-0.29",
-   "Total Net Assets": "44,400,209.15",
-   "Index Level": "224.72"
   }
  ]
 }

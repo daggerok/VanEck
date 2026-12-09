@@ -2,7 +2,7 @@
  "ticker": "SMH",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 4137,
+ "totalRows": 4138,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 08 2026",
+   "NAV": "422.9731",
+   "Close": "422.91",
+   "Volume": "6,614,353",
+   "Premium/Discount": "-0.06",
+   "Total Net Assets": "53,523,802,132.62",
+   "Index Level": "17,327.90"
+  },
   {
    "Date": "Dec 07 2026",
    "NAV": "423.3925",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.16",
    "Total Net Assets": "19,153,930,237.15",
    "Index Level": "8,868.38"
-  },
-  {
-   "Date": "Mar 13 2024",
-   "NAV": "223.3860",
-   "Close": "223.46",
-   "Volume": "9,826,866",
-   "Premium/Discount": "0.07",
-   "Total Net Assets": "17,846,721,823.44",
-   "Index Level": "9,033.75"
   }
  ]
 }

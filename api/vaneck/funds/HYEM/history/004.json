@@ -2,7 +2,7 @@
  "ticker": "HYEM",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4042,
+ "totalRows": 4043,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 29 2016",
+   "NAV": "23.7544",
+   "Close": "23.64",
+   "Volume": "84,819",
+   "Premium/Discount": "-0.11",
+   "Total Net Assets": "289,803,966.65",
+   "Index Level": "231.63"
+  },
   {
    "Date": "Jun 28 2016",
    "NAV": "23.6220",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.38",
    "Total Net Assets": "14,870,935.23",
    "Index Level": "182.46"
-  },
-  {
-   "Date": "Jul 09 2012",
-   "NAV": "24.7350",
-   "Close": "25.21",
-   "Volume": "",
-   "Premium/Discount": "0.47",
-   "Total Net Assets": "14,841,024.06",
-   "Index Level": "182.07"
   }
  ]
 }

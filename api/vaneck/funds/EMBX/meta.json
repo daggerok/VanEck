@@ -9,28 +9,28 @@
  "ter": "0.65%",
  "terValue": 0.65,
  "nav": {
-  "display": "$48.42",
-  "value": 48.42,
-  "asOfDate": "Dec 07 2026"
+  "display": "$48.40",
+  "value": 48.4,
+  "asOfDate": "Dec 08 2026"
  },
- "navValue": 48.42,
+ "navValue": 48.4,
  "aum": {
-  "display": "$302.27M",
-  "value": 302266577.63,
-  "asOfDate": "Dec 07 2026",
+  "display": "$290.04M",
+  "value": 290037196.87,
+  "asOfDate": "Dec 08 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 302266577.63,
- "asOfDate": "Dec 07 2026",
+ "aumValue": 290037196.87,
+ "asOfDate": "Dec 08 2026",
  "inceptionDate": "Jul 09 2012",
  "exchange": "NYSE Arca",
- "closePrice": "$48.39",
- "closePriceValue": 48.39,
+ "closePrice": "$48.42",
+ "closePriceValue": 48.42,
  "premiumDiscount": {
-  "display": "-0.03%",
-  "value": -0.03
+  "display": "0.03%",
+  "value": 0.03
  },
- "premiumDiscountValue": -0.03,
+ "premiumDiscountValue": 0.03,
  "distributions": {
   "frequency": "Monthly",
   "paymentsPerYear": 12,
@@ -116,9 +116,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 07 2026",
-   "ytd": 0.6,
-   "ytdText": "0.60%",
+   "asOfDate": "Dec 08 2026",
+   "ytd": 0.56,
+   "ytdText": "0.56%",
    "yr1": 2.32,
    "yr3": 8.72,
    "yr5": 4.98,
@@ -136,7 +136,7 @@
   }
  },
  "metrics": {
-  "ytd": 0.6,
+  "ytd": 0.56,
   "tr1y": 2.32,
   "tr3y": 28.52,
   "tr5y": 27.51,
@@ -151,10 +151,10 @@
   "distributionYieldText": "6.24%",
   "yield12M": null,
   "yield12MText": "—",
-  "secYield": 6.38,
-  "secYieldText": "6.38%",
+  "secYield": 6.35,
+  "secYieldText": "6.35%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-07",
+  "ytdAsOf": "2026-12-08",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -162,7 +162,7 @@
  "providerCategory": "International Bond",
  "terGross": "0.76%",
  "terGrossValue": 0.76,
- "netAssetsAsOf": "Dec 07 2026",
+ "netAssetsAsOf": "Dec 08 2026",
  "holdings": {
   "totalRows": 147,
   "pageSize": 250,
@@ -174,9 +174,9 @@
   ]
  },
  "history": {
-  "totalRows": 3626,
+  "totalRows": 3627,
   "pageSize": 1000,
-  "asOfDate": "Dec 07 2026",
+  "asOfDate": "Dec 08 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/emerging-markets-bond-etf-embx/downloads/fundhistoprices/)",
   "pageCount": 4,
   "pages": [
@@ -186,10 +186,10 @@
    "history/004.json"
   ]
  },
- "totalNetAssets": 302270000,
- "secYield": 6.38,
- "secYieldValue": 6.38,
- "secYieldText": "6.38%",
+ "totalNetAssets": 290040000,
+ "secYield": 6.35,
+ "secYieldValue": 6.35,
+ "secYieldText": "6.35%",
  "categoryPath": "Income > International Bond",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
@@ -226,9 +226,9 @@
   "grossValue": 0.76
  },
  "marketPrice": {
-  "display": "$48.39",
-  "value": 48.39,
-  "asOfDate": "Dec 07 2026"
+  "display": "$48.42",
+  "value": 48.42,
+  "asOfDate": "Dec 08 2026"
  },
  "yields": {
   "dividendYield": 6.24,
@@ -241,8 +241,8 @@
   "yield12M": null,
   "yield12MText": "—",
   "distributionRate": null,
-  "secYield": 6.38,
-  "secYieldText": "6.38%",
+  "secYield": 6.35,
+  "secYieldText": "6.35%",
   "secYieldKind": "official VanEck fund page, server-rendered for this fund"
  }
 }
