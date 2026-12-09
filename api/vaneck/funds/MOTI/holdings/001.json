@@ -2,7 +2,7 @@
  "ticker": "MOTI",
  "page": 1,
  "pageSize": 250,
- "totalRows": 61,
+ "totalRows": 60,
  "headers": [
   "Name",
   "Ticker",
@@ -15,24 +15,24 @@
  ],
  "rows": [
   {
-   "Name": "Wisetech Global Ltd",
-   "Ticker": "WTC AU",
-   "Identifier": "BBG00CJZ0G09",
-   "Shares Held": "63,964",
-   "Asset Category": "Stock",
-   "Market Value": "$2,575,305.16",
-   "Notional Value": "",
-   "Weight": "3.51%"
-  },
-  {
    "Name": "Inner Mongolia Yili Industrial Group Co",
    "Ticker": "600887 C1",
    "Identifier": "BBG00709J682",
    "Shares Held": "447,500",
    "Asset Category": "Stock",
-   "Market Value": "$2,345,444.12",
+   "Market Value": "$2,319,625.47",
    "Notional Value": "",
-   "Weight": "3.20%"
+   "Weight": "3.17%"
+  },
+  {
+   "Name": "Wisetech Global Ltd",
+   "Ticker": "WTC AU",
+   "Identifier": "BBG00CJZ0G09",
+   "Shares Held": "63,964",
+   "Asset Category": "Stock",
+   "Market Value": "$2,297,723.20",
+   "Notional Value": "",
+   "Weight": "3.14%"
   },
   {
    "Name": "Shanxi Xinghuacun Fen Wine Factory Co L",
@@ -40,9 +40,9 @@
    "Identifier": "BBG00709J3R8",
    "Shares Held": "95,800",
    "Asset Category": "Stock",
-   "Market Value": "$2,296,194.53",
+   "Market Value": "$2,186,392.81",
    "Notional Value": "",
-   "Weight": "3.13%"
+   "Weight": "2.99%"
   },
   {
    "Name": "Relx Plc",
@@ -50,9 +50,9 @@
    "Identifier": "BBG000D03XD4",
    "Shares Held": "49,338",
    "Asset Category": "Stock",
-   "Market Value": "$2,097,370.30",
+   "Market Value": "$2,127,291.31",
    "Notional Value": "",
-   "Weight": "2.86%"
+   "Weight": "2.91%"
   },
   {
    "Name": "Yum China Holdings Inc",
@@ -60,19 +60,9 @@
    "Identifier": "BBG00B8N0HG1",
    "Shares Held": "39,617",
    "Asset Category": "Stock",
-   "Market Value": "$2,097,323.98",
+   "Market Value": "$2,048,595.07",
    "Notional Value": "",
-   "Weight": "2.86%"
-  },
-  {
-   "Name": "Koninklijke Philips Nv",
-   "Ticker": "PHIA NA",
-   "Identifier": "BBG000JX4KH9",
-   "Shares Held": "66,250",
-   "Asset Category": "Stock",
-   "Market Value": "$2,013,551.21",
-   "Notional Value": "",
-   "Weight": "2.74%"
+   "Weight": "2.80%"
   },
   {
    "Name": "Bureau Veritas Sa",
@@ -80,9 +70,9 @@
    "Identifier": "BBG000LHT4L5",
    "Shares Held": "56,241",
    "Asset Category": "Stock",
-   "Market Value": "$1,985,996.55",
+   "Market Value": "$1,996,538.90",
    "Notional Value": "",
-   "Weight": "2.71%"
+   "Weight": "2.73%"
   },
   {
    "Name": "Siemens Healthineers Ag",
@@ -90,9 +80,19 @@
    "Identifier": "BBG00JRNPKX0",
    "Shares Held": "40,511",
    "Asset Category": "Stock",
-   "Market Value": "$1,979,754.67",
+   "Market Value": "$1,969,195.80",
    "Notional Value": "",
    "Weight": "2.70%"
+  },
+  {
+   "Name": "Koninklijke Philips Nv",
+   "Ticker": "PHIA NA",
+   "Identifier": "BBG000JX4KH9",
+   "Shares Held": "66,250",
+   "Asset Category": "Stock",
+   "Market Value": "$1,940,457.29",
+   "Notional Value": "",
+   "Weight": "2.66%"
   },
   {
    "Name": "Unicharm Corp",
@@ -100,19 +100,9 @@
    "Identifier": "BBG000BDJH37",
    "Shares Held": "284,800",
    "Asset Category": "Stock",
-   "Market Value": "$1,935,214.05",
+   "Market Value": "$1,900,050.46",
    "Notional Value": "",
-   "Weight": "2.64%"
-  },
-  {
-   "Name": "Pernod Ricard Sa",
-   "Ticker": "RI FP",
-   "Identifier": "BBG000BC9MR3",
-   "Shares Held": "23,959",
-   "Asset Category": "Stock",
-   "Market Value": "$1,878,371.51",
-   "Notional Value": "",
-   "Weight": "2.56%"
+   "Weight": "2.60%"
   },
   {
    "Name": "Dassault Systemes Se",
@@ -120,7 +110,37 @@
    "Identifier": "BBG000GVXC37",
    "Shares Held": "73,379",
    "Asset Category": "Stock",
-   "Market Value": "$1,877,621.86",
+   "Market Value": "$1,890,446.99",
+   "Notional Value": "",
+   "Weight": "2.59%"
+  },
+  {
+   "Name": "Melrose Industries Plc",
+   "Ticker": "MRO LN",
+   "Identifier": "BBG00B5C2SM5",
+   "Shares Held": "266,682",
+   "Asset Category": "Stock",
+   "Market Value": "$1,878,487.59",
+   "Notional Value": "",
+   "Weight": "2.57%"
+  },
+  {
+   "Name": "Pernod Ricard Sa",
+   "Ticker": "RI FP",
+   "Identifier": "BBG000BC9MR3",
+   "Shares Held": "23,959",
+   "Asset Category": "Stock",
+   "Market Value": "$1,878,221.68",
+   "Notional Value": "",
+   "Weight": "2.57%"
+  },
+  {
+   "Name": "Hensoldt Ag",
+   "Ticker": "HAG GR",
+   "Identifier": "BBG00GQ6M668",
+   "Shares Held": "18,763",
+   "Asset Category": "Stock",
+   "Market Value": "$1,873,480.11",
    "Notional Value": "",
    "Weight": "2.56%"
   },
@@ -130,39 +150,9 @@
    "Identifier": "BBG00F136BD3",
    "Shares Held": "142,100",
    "Asset Category": "Stock",
-   "Market Value": "$1,877,391.54",
+   "Market Value": "$1,869,759.25",
    "Notional Value": "",
    "Weight": "2.56%"
-  },
-  {
-   "Name": "Elekta Ab",
-   "Ticker": "EKTAB SS",
-   "Identifier": "BBG000BH56D6",
-   "Shares Held": "310,792",
-   "Asset Category": "Stock",
-   "Market Value": "$1,859,907.19",
-   "Notional Value": "",
-   "Weight": "2.53%"
-  },
-  {
-   "Name": "Hensoldt Ag",
-   "Ticker": "HAG GR",
-   "Identifier": "BBG00GQ6M668",
-   "Shares Held": "18,763",
-   "Asset Category": "Stock",
-   "Market Value": "$1,846,387.44",
-   "Notional Value": "",
-   "Weight": "2.52%"
-  },
-  {
-   "Name": "Melrose Industries Plc",
-   "Ticker": "MRO LN",
-   "Identifier": "BBG00B5C2SM5",
-   "Shares Held": "266,682",
-   "Asset Category": "Stock",
-   "Market Value": "$1,835,903.84",
-   "Notional Value": "",
-   "Weight": "2.50%"
   },
   {
    "Name": "Spirax-Sarco Engineering Plc",
@@ -170,19 +160,19 @@
    "Identifier": "BBG000BF2FG0",
    "Shares Held": "18,380",
    "Asset Category": "Stock",
-   "Market Value": "$1,819,635.03",
+   "Market Value": "$1,838,967.83",
    "Notional Value": "",
-   "Weight": "2.48%"
+   "Weight": "2.52%"
   },
   {
-   "Name": "Thales Sa",
-   "Ticker": "HO FP",
-   "Identifier": "BBG000BCFRQ6",
-   "Shares Held": "6,359",
+   "Name": "Elekta Ab",
+   "Ticker": "EKTAB SS",
+   "Identifier": "BBG000BH56D6",
+   "Shares Held": "310,792",
    "Asset Category": "Stock",
-   "Market Value": "$1,797,750.56",
+   "Market Value": "$1,824,348.92",
    "Notional Value": "",
-   "Weight": "2.45%"
+   "Weight": "2.50%"
   },
   {
    "Name": "Sap Se",
@@ -190,19 +180,19 @@
    "Identifier": "BBG000BG7DY8",
    "Shares Held": "8,714",
    "Asset Category": "Stock",
-   "Market Value": "$1,789,471.37",
+   "Market Value": "$1,821,545.47",
    "Notional Value": "",
-   "Weight": "2.44%"
+   "Weight": "2.49%"
   },
   {
-   "Name": "Sf Holding Co Ltd",
-   "Ticker": "002352 C2",
-   "Identifier": "BBG00FNDGRJ5",
-   "Shares Held": "352,579",
+   "Name": "Thales Sa",
+   "Ticker": "HO FP",
+   "Identifier": "BBG000BCFRQ6",
+   "Shares Held": "6,359",
    "Asset Category": "Stock",
-   "Market Value": "$1,757,770.88",
+   "Market Value": "$1,821,490.37",
    "Notional Value": "",
-   "Weight": "2.40%"
+   "Weight": "2.49%"
   },
   {
    "Name": "Universal Music Group Nv",
@@ -210,19 +200,19 @@
    "Identifier": "BBG012J967J2",
    "Shares Held": "93,000",
    "Asset Category": "Stock",
-   "Market Value": "$1,754,875.47",
+   "Market Value": "$1,763,756.46",
    "Notional Value": "",
-   "Weight": "2.39%"
+   "Weight": "2.41%"
   },
   {
-   "Name": "Nintendo Co Ltd",
-   "Ticker": "7974 JP",
-   "Identifier": "BBG000BLCPP4",
-   "Shares Held": "32,800",
+   "Name": "Sf Holding Co Ltd",
+   "Ticker": "002352 C2",
+   "Identifier": "BBG00FNDGRJ5",
+   "Shares Held": "352,579",
    "Asset Category": "Stock",
-   "Market Value": "$1,745,722.02",
+   "Market Value": "$1,761,206.27",
    "Notional Value": "",
-   "Weight": "2.38%"
+   "Weight": "2.41%"
   },
   {
    "Name": "Zozo Inc",
@@ -230,9 +220,19 @@
    "Identifier": "BBG000TW0F94",
    "Shares Held": "243,600",
    "Asset Category": "Stock",
-   "Market Value": "$1,744,737.89",
+   "Market Value": "$1,727,452.05",
    "Notional Value": "",
-   "Weight": "2.38%"
+   "Weight": "2.36%"
+  },
+  {
+   "Name": "Nintendo Co Ltd",
+   "Ticker": "7974 JP",
+   "Identifier": "BBG000BLCPP4",
+   "Shares Held": "32,800",
+   "Asset Category": "Stock",
+   "Market Value": "$1,719,561.66",
+   "Notional Value": "",
+   "Weight": "2.35%"
   },
   {
    "Name": "Endeavour Group Ltd/Australia",
@@ -240,9 +240,9 @@
    "Identifier": "BBG006YQKTG8",
    "Shares Held": "772,578",
    "Asset Category": "Stock",
-   "Market Value": "$1,696,267.46",
+   "Market Value": "$1,706,954.76",
    "Notional Value": "",
-   "Weight": "2.31%"
+   "Weight": "2.34%"
   },
   {
    "Name": "Edenred",
@@ -250,9 +250,9 @@
    "Identifier": "BBG000W907Q0",
    "Shares Held": "58,997",
    "Asset Category": "Stock",
-   "Market Value": "$1,619,045.91",
+   "Market Value": "$1,625,835.28",
    "Notional Value": "",
-   "Weight": "2.21%"
+   "Weight": "2.23%"
   },
   {
    "Name": "Adyen Nv",
@@ -260,19 +260,9 @@
    "Identifier": "BBG00L088N79",
    "Shares Held": "1,634",
    "Asset Category": "Stock",
-   "Market Value": "$1,505,375.15",
+   "Market Value": "$1,522,415.69",
    "Notional Value": "",
-   "Weight": "2.05%"
-  },
-  {
-   "Name": "Oriental Land Co Ltd/Japan",
-   "Ticker": "4661 JP",
-   "Identifier": "BBG000HPZ1T3",
-   "Shares Held": "59,700",
-   "Asset Category": "Stock",
-   "Market Value": "$1,372,843.15",
-   "Notional Value": "",
-   "Weight": "1.87%"
+   "Weight": "2.08%"
   },
   {
    "Name": "Dsm-Firmenich Ag",
@@ -280,19 +270,9 @@
    "Identifier": "BBG01F6K3S63",
    "Shares Held": "10,708",
    "Asset Category": "Stock",
-   "Market Value": "$1,337,134.30",
+   "Market Value": "$1,371,616.20",
    "Notional Value": "",
-   "Weight": "1.82%"
-  },
-  {
-   "Name": "Prosus Nv",
-   "Ticker": "PRX NA",
-   "Identifier": "BBG00NQKSQ99",
-   "Shares Held": "39,089",
-   "Asset Category": "Stock",
-   "Market Value": "$1,321,309.49",
-   "Notional Value": "",
-   "Weight": "1.80%"
+   "Weight": "1.88%"
   },
   {
    "Name": "Tencent Holdings Ltd",
@@ -300,9 +280,29 @@
    "Identifier": "BBG000BJ35N5",
    "Shares Held": "30,300",
    "Asset Category": "Stock",
-   "Market Value": "$1,314,803.37",
+   "Market Value": "$1,347,392.19",
    "Notional Value": "",
-   "Weight": "1.79%"
+   "Weight": "1.84%"
+  },
+  {
+   "Name": "Prosus Nv",
+   "Ticker": "PRX NA",
+   "Identifier": "BBG00NQKSQ99",
+   "Shares Held": "39,089",
+   "Asset Category": "Stock",
+   "Market Value": "$1,334,092.07",
+   "Notional Value": "",
+   "Weight": "1.83%"
+  },
+  {
+   "Name": "Oriental Land Co Ltd/Japan",
+   "Ticker": "4661 JP",
+   "Identifier": "BBG000HPZ1T3",
+   "Shares Held": "59,700",
+   "Asset Category": "Stock",
+   "Market Value": "$1,326,377.37",
+   "Notional Value": "",
+   "Weight": "1.82%"
   },
   {
    "Name": "Alibaba Group Holding Ltd",
@@ -310,9 +310,9 @@
    "Identifier": "BBG00QV37ZP9",
    "Shares Held": "117,500",
    "Asset Category": "Stock",
-   "Market Value": "$1,269,392.95",
+   "Market Value": "$1,277,489.43",
    "Notional Value": "",
-   "Weight": "1.73%"
+   "Weight": "1.75%"
   },
   {
    "Name": "Rheinmetall Ag",
@@ -320,7 +320,7 @@
    "Identifier": "BBG000BC7QR6",
    "Shares Held": "1,341",
    "Asset Category": "Stock",
-   "Market Value": "$1,134,558.73",
+   "Market Value": "$1,134,801.04",
    "Notional Value": "",
    "Weight": "1.55%"
   },
@@ -330,9 +330,9 @@
    "Identifier": "BBG000BQ3V25",
    "Shares Held": "24,516",
    "Asset Category": "Stock",
-   "Market Value": "$1,118,628.13",
+   "Market Value": "$1,128,001.38",
    "Notional Value": "",
-   "Weight": "1.52%"
+   "Weight": "1.54%"
   },
   {
    "Name": "Diageo Plc",
@@ -340,29 +340,9 @@
    "Identifier": "BBG000BS69D5",
    "Shares Held": "41,742",
    "Asset Category": "Stock",
-   "Market Value": "$1,104,640.24",
+   "Market Value": "$1,102,277.50",
    "Notional Value": "",
    "Weight": "1.51%"
-  },
-  {
-   "Name": "Reckitt Benckiser Group Plc",
-   "Ticker": "RKT LN",
-   "Identifier": "BBG000C38NP3",
-   "Shares Held": "13,674",
-   "Asset Category": "Stock",
-   "Market Value": "$1,023,630.91",
-   "Notional Value": "",
-   "Weight": "1.40%"
-  },
-  {
-   "Name": "Symrise Ag",
-   "Ticker": "SY1 GR",
-   "Identifier": "BBG000N4B6Z1",
-   "Shares Held": "9,487",
-   "Asset Category": "Stock",
-   "Market Value": "$1,021,541.20",
-   "Notional Value": "",
-   "Weight": "1.39%"
   },
   {
    "Name": "London Stock Exchange Group Plc",
@@ -370,7 +350,27 @@
    "Identifier": "BBG000BC85S0",
    "Shares Held": "7,413",
    "Asset Category": "Stock",
-   "Market Value": "$1,021,400.18",
+   "Market Value": "$1,035,971.49",
+   "Notional Value": "",
+   "Weight": "1.42%"
+  },
+  {
+   "Name": "Symrise Ag",
+   "Ticker": "SY1 GR",
+   "Identifier": "BBG000N4B6Z1",
+   "Shares Held": "9,487",
+   "Asset Category": "Stock",
+   "Market Value": "$1,024,909.79",
+   "Notional Value": "",
+   "Weight": "1.40%"
+  },
+  {
+   "Name": "Reckitt Benckiser Group Plc",
+   "Ticker": "RKT LN",
+   "Identifier": "BBG000C38NP3",
+   "Shares Held": "13,674",
+   "Asset Category": "Stock",
+   "Market Value": "$1,014,691.77",
    "Notional Value": "",
    "Weight": "1.39%"
   },
@@ -380,9 +380,9 @@
    "Identifier": "BBG000C26F38",
    "Shares Held": "35,800",
    "Asset Category": "Stock",
-   "Market Value": "$940,113.44",
+   "Market Value": "$925,925.69",
    "Notional Value": "",
-   "Weight": "1.28%"
+   "Weight": "1.27%"
   },
   {
    "Name": "Ferrovial Se",
@@ -390,39 +390,9 @@
    "Identifier": "BBG01H0DF657",
    "Shares Held": "15,159",
    "Asset Category": "Stock",
-   "Market Value": "$920,843.67",
+   "Market Value": "$922,968.66",
    "Notional Value": "",
    "Weight": "1.26%"
-  },
-  {
-   "Name": "Hoya Corp",
-   "Ticker": "7741 JP",
-   "Identifier": "BBG000BGSH67",
-   "Shares Held": "5,600",
-   "Asset Category": "Stock",
-   "Market Value": "$885,858.33",
-   "Notional Value": "",
-   "Weight": "1.21%"
-  },
-  {
-   "Name": "Mtu Aero Engines Ag",
-   "Ticker": "MTX GR",
-   "Identifier": "BBG000BVTMG1",
-   "Shares Held": "2,338",
-   "Asset Category": "Stock",
-   "Market Value": "$875,526.80",
-   "Notional Value": "",
-   "Weight": "1.19%"
-  },
-  {
-   "Name": "Bae Systems Plc",
-   "Ticker": "BA/ LN",
-   "Identifier": "BBG000BD5TW4",
-   "Shares Held": "31,815",
-   "Asset Category": "Stock",
-   "Market Value": "$856,277.96",
-   "Notional Value": "",
-   "Weight": "1.17%"
   },
   {
    "Name": "Lasertec Corp",
@@ -430,19 +400,39 @@
    "Identifier": "BBG000BMRC48",
    "Shares Held": "3,800",
    "Asset Category": "Stock",
-   "Market Value": "$855,081.20",
+   "Market Value": "$880,818.09",
    "Notional Value": "",
-   "Weight": "1.17%"
+   "Weight": "1.21%"
   },
   {
-   "Name": "Ambev Sa",
-   "Ticker": "ABEV3 BZ",
-   "Identifier": "BBG000DCR6J5",
-   "Shares Held": "288,000",
+   "Name": "Hoya Corp",
+   "Ticker": "7741 JP",
+   "Identifier": "BBG000BGSH67",
+   "Shares Held": "5,600",
    "Asset Category": "Stock",
-   "Market Value": "$828,153.30",
+   "Market Value": "$877,628.01",
    "Notional Value": "",
-   "Weight": "1.13%"
+   "Weight": "1.20%"
+  },
+  {
+   "Name": "Bae Systems Plc",
+   "Ticker": "BA/ LN",
+   "Identifier": "BBG000BD5TW4",
+   "Shares Held": "31,815",
+   "Asset Category": "Stock",
+   "Market Value": "$875,157.71",
+   "Notional Value": "",
+   "Weight": "1.20%"
+  },
+  {
+   "Name": "Mtu Aero Engines Ag",
+   "Ticker": "MTX GR",
+   "Identifier": "BBG000BVTMG1",
+   "Shares Held": "2,338",
+   "Asset Category": "Stock",
+   "Market Value": "$866,468.27",
+   "Notional Value": "",
+   "Weight": "1.19%"
   },
   {
    "Name": "Wuliangye Yibin Co Ltd",
@@ -450,9 +440,19 @@
    "Identifier": "BBG00DY65RX9",
    "Shares Held": "71,200",
    "Asset Category": "Stock",
-   "Market Value": "$820,450.19",
+   "Market Value": "$816,960.00",
    "Notional Value": "",
    "Weight": "1.12%"
+  },
+  {
+   "Name": "Ambev Sa",
+   "Ticker": "ABEV3 BZ",
+   "Identifier": "BBG000DCR6J5",
+   "Shares Held": "288,000",
+   "Asset Category": "Stock",
+   "Market Value": "$808,543.49",
+   "Notional Value": "",
+   "Weight": "1.11%"
   },
   {
    "Name": "Ihi Corp",
@@ -460,9 +460,9 @@
    "Identifier": "BBG000BM7CD0",
    "Shares Held": "49,500",
    "Asset Category": "Stock",
-   "Market Value": "$780,690.75",
+   "Market Value": "$801,867.91",
    "Notional Value": "",
-   "Weight": "1.06%"
+   "Weight": "1.10%"
   },
   {
    "Name": "Taiwan Semiconductor Manufacturing Co L",
@@ -470,7 +470,7 @@
    "Identifier": "BBG000BN2JD8",
    "Shares Held": "12,000",
    "Asset Category": "Stock",
-   "Market Value": "$774,107.11",
+   "Market Value": "$771,636.37",
    "Notional Value": "",
    "Weight": "1.06%"
   },
@@ -480,9 +480,9 @@
    "Identifier": "BBG000BC7Q05",
    "Shares Held": "1,749",
    "Asset Category": "Stock",
-   "Market Value": "$761,921.89",
+   "Market Value": "$755,563.70",
    "Notional Value": "",
-   "Weight": "1.04%"
+   "Weight": "1.03%"
   },
   {
    "Name": "Jd.Com Inc",
@@ -490,7 +490,7 @@
    "Identifier": "BBG00VC6RYV6",
    "Shares Held": "57,850",
    "Asset Category": "Stock",
-   "Market Value": "$753,355.64",
+   "Market Value": "$754,145.68",
    "Notional Value": "",
    "Weight": "1.03%"
   },
@@ -500,9 +500,9 @@
    "Identifier": "BBG00F137K60",
    "Shares Held": "134,000",
    "Asset Category": "Stock",
-   "Market Value": "$735,320.03",
+   "Market Value": "$738,394.79",
    "Notional Value": "",
-   "Weight": "1.00%"
+   "Weight": "1.01%"
   },
   {
    "Name": "Disco Corp",
@@ -510,9 +510,9 @@
    "Identifier": "BBG000BKFJQ6",
    "Shares Held": "2,300",
    "Asset Category": "Stock",
-   "Market Value": "$635,997.18",
+   "Market Value": "$660,512.59",
    "Notional Value": "",
-   "Weight": "0.87%"
+   "Weight": "0.90%"
   },
   {
    "Name": "Tokyo Electron Ltd",
@@ -520,29 +520,19 @@
    "Identifier": "BBG000BB59S7",
    "Shares Held": "12,100",
    "Asset Category": "Stock",
-   "Market Value": "$621,441.34",
+   "Market Value": "$644,439.44",
    "Notional Value": "",
-   "Weight": "0.85%"
+   "Weight": "0.88%"
   },
   {
    "Name": "",
    "Ticker": "-USD CASH-",
    "Identifier": "",
-   "Shares Held": "144,569",
+   "Shares Held": "144,584",
    "Asset Category": "Cash Bal",
-   "Market Value": "$144,568.93",
+   "Market Value": "$144,583.55",
    "Notional Value": "",
    "Weight": "0.20%"
-  },
-  {
-   "Name": "",
-   "Ticker": "-JPY CASH-",
-   "Identifier": "",
-   "Shares Held": "1,112,670",
-   "Asset Category": "Cash Bal",
-   "Market Value": "$6,938.79",
-   "Notional Value": "",
-   "Weight": "0.01%"
   },
   {
    "Name": "",
@@ -550,7 +540,7 @@
    "Identifier": "",
    "Shares Held": "22",
    "Asset Category": "Cash Bal",
-   "Market Value": "$5.49",
+   "Market Value": "$5.46",
    "Notional Value": "",
    "Weight": "0.00%"
   },
@@ -580,7 +570,7 @@
    "Identifier": "",
    "Shares Held": "23",
    "Asset Category": "Cash Bal",
-   "Market Value": "$30.20",
+   "Market Value": "$30.24",
    "Notional Value": "",
    "Weight": "0.00%"
   },
@@ -620,9 +610,9 @@
    "Identifier": "",
    "Shares Held": "",
    "Asset Category": "Cash",
-   "Market Value": "$404,260.41",
+   "Market Value": "$409,860.42",
    "Notional Value": "",
-   "Weight": "0.55%"
+   "Weight": "0.56%"
   }
  ]
 }

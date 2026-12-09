@@ -2,7 +2,7 @@
  "ticker": "EMBX",
  "page": 1,
  "pageSize": 250,
- "totalRows": 147,
+ "totalRows": 145,
  "headers": [
   "Name",
   "Maturity",
@@ -23,7 +23,7 @@
    "Coupon": "8.500",
    "Asset Category": "Bond",
    "Par Value": "181,840,000",
-   "Market Value": "$8,546,492.14",
+   "Market Value": "$8,480,114.93",
    "Weight": "2.95%",
    "Country": "Mexico",
    "Currency": "MXN"
@@ -35,22 +35,10 @@
    "Coupon": "6.125",
    "Asset Category": "Bond",
    "Par Value": "8,020,000",
-   "Market Value": "$7,432,400.89",
-   "Weight": "2.56%",
+   "Market Value": "$7,428,517.21",
+   "Weight": "2.58%",
    "Country": "Poland",
    "Currency": "USD"
-  },
-  {
-   "Name": "Brazil Notas Do Tesouro Nacional Serie",
-   "Maturity": "Jan 01 2031",
-   "Identifier": "BBG00R7V2715",
-   "Coupon": "10.000",
-   "Asset Category": "Bond",
-   "Par Value": "41,803,000",
-   "Market Value": "$6,834,162.42",
-   "Weight": "2.36%",
-   "Country": "Brazil",
-   "Currency": "BRL"
   },
   {
    "Name": "Peru Government Bond",
@@ -59,8 +47,8 @@
    "Coupon": "7.600",
    "Asset Category": "Bond",
    "Par Value": "22,425,000",
-   "Market Value": "$6,818,677.20",
-   "Weight": "2.35%",
+   "Market Value": "$6,803,473.78",
+   "Weight": "2.37%",
    "Country": "Peru",
    "Currency": "PEN"
   },
@@ -71,9 +59,21 @@
    "Coupon": "2.700",
    "Asset Category": "Bond",
    "Par Value": "14,182,000",
-   "Market Value": "$6,740,236.04",
-   "Weight": "2.32%",
+   "Market Value": "$6,763,606.26",
+   "Weight": "2.35%",
    "Country": "United Arab Emirates",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Eagle Funding Luxco Sarl",
+   "Maturity": "Aug 17 2030",
+   "Identifier": "BBG01W9X1941",
+   "Coupon": "5.500",
+   "Asset Category": "Bond",
+   "Par Value": "6,315,000",
+   "Market Value": "$6,348,872.97",
+   "Weight": "2.21%",
+   "Country": "Mexico",
    "Currency": "USD"
   },
   {
@@ -83,22 +83,10 @@
    "Coupon": "9.762",
    "Asset Category": "Bond",
    "Par Value": "37,244,000",
-   "Market Value": "$6,476,994.43",
-   "Weight": "2.23%",
+   "Market Value": "$6,322,046.55",
+   "Weight": "2.20%",
    "Country": "Brazil",
    "Currency": "BRL"
-  },
-  {
-   "Name": "Eagle Funding Luxco Sarl",
-   "Maturity": "Aug 17 2030",
-   "Identifier": "BBG01W9X1941",
-   "Coupon": "5.500",
-   "Asset Category": "Bond",
-   "Par Value": "6,315,000",
-   "Market Value": "$6,349,802.66",
-   "Weight": "2.19%",
-   "Country": "Mexico",
-   "Currency": "USD"
   },
   {
    "Name": "Czech Republic Government Bond",
@@ -107,10 +95,22 @@
    "Coupon": "5.000",
    "Asset Category": "Bond",
    "Par Value": "129,150,000",
-   "Market Value": "$5,874,839.53",
-   "Weight": "2.02%",
+   "Market Value": "$5,864,754.46",
+   "Weight": "2.04%",
    "Country": "Czech Republic",
    "Currency": "CZK"
+  },
+  {
+   "Name": "Brazil Notas Do Tesouro Nacional Serie",
+   "Maturity": "Jan 01 2031",
+   "Identifier": "BBG00R7V2715",
+   "Coupon": "10.000",
+   "Asset Category": "Bond",
+   "Par Value": "36,203,000",
+   "Market Value": "$5,773,273.45",
+   "Weight": "2.01%",
+   "Country": "Brazil",
+   "Currency": "BRL"
   },
   {
    "Name": "Romanian Government International Bond",
@@ -119,8 +119,8 @@
    "Coupon": "6.625",
    "Asset Category": "Bond",
    "Par Value": "5,936,000",
-   "Market Value": "$5,743,297.62",
-   "Weight": "1.98%",
+   "Market Value": "$5,731,600.16",
+   "Weight": "1.99%",
    "Country": "Romania",
    "Currency": "USD"
   },
@@ -131,8 +131,8 @@
    "Coupon": "3.220",
    "Asset Category": "Bond",
    "Par Value": "178,611,000",
-   "Market Value": "$5,516,131.19",
-   "Weight": "1.90%",
+   "Market Value": "$5,591,594.63",
+   "Weight": "1.94%",
    "Country": "Thailand",
    "Currency": "THB"
   },
@@ -143,21 +143,9 @@
    "Coupon": "5.500",
    "Asset Category": "Bond",
    "Par Value": "5,451,000",
-   "Market Value": "$5,399,245.44",
-   "Weight": "1.86%",
+   "Market Value": "$5,396,268.68",
+   "Weight": "1.88%",
    "Country": "India",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Bolivian Government International Bond",
-   "Maturity": "Mar 20 2028",
-   "Identifier": "BBG00G6RWJG4",
-   "Coupon": "4.500",
-   "Asset Category": "Bond",
-   "Par Value": "5,504,942",
-   "Market Value": "$5,335,637.39",
-   "Weight": "1.84%",
-   "Country": "Bolivia",
    "Currency": "USD"
   },
   {
@@ -167,10 +155,22 @@
    "Coupon": "8.000",
    "Asset Category": "Bond",
    "Par Value": "124,010,000",
-   "Market Value": "$5,251,749.51",
+   "Market Value": "$5,208,180.63",
    "Weight": "1.81%",
    "Country": "Mexico",
    "Currency": "MXN"
+  },
+  {
+   "Name": "Bolivian Government International Bond",
+   "Maturity": "Mar 20 2028",
+   "Identifier": "BBG00G6RWJG4",
+   "Coupon": "4.500",
+   "Asset Category": "Bond",
+   "Par Value": "5,067,587",
+   "Market Value": "$4,890,018.45",
+   "Weight": "1.70%",
+   "Country": "Bolivia",
+   "Currency": "USD"
   },
   {
    "Name": "Malaysia Government Bond",
@@ -179,8 +179,8 @@
    "Coupon": "3.336",
    "Asset Category": "Bond",
    "Par Value": "19,263,000",
-   "Market Value": "$4,611,651.20",
-   "Weight": "1.59%",
+   "Market Value": "$4,645,796.85",
+   "Weight": "1.62%",
    "Country": "Malaysia",
    "Currency": "MYR"
   },
@@ -191,8 +191,8 @@
    "Coupon": "6.750",
    "Asset Category": "Bond",
    "Par Value": "1,439,300,000",
-   "Market Value": "$4,580,202.80",
-   "Weight": "1.58%",
+   "Market Value": "$4,593,965.38",
+   "Weight": "1.60%",
    "Country": "Hungary",
    "Currency": "HUF"
   },
@@ -203,8 +203,8 @@
    "Coupon": "3.875",
    "Asset Category": "Bond",
    "Par Value": "4,341,000",
-   "Market Value": "$4,332,894.59",
-   "Weight": "1.49%",
+   "Market Value": "$4,329,179.85",
+   "Weight": "1.51%",
    "Country": "India",
    "Currency": "USD"
   },
@@ -215,22 +215,10 @@
    "Coupon": "3.766",
    "Asset Category": "Bond",
    "Par Value": "16,906,000",
-   "Market Value": "$3,985,321.03",
-   "Weight": "1.37%",
+   "Market Value": "$4,006,300.18",
+   "Weight": "1.39%",
    "Country": "Malaysia",
    "Currency": "MYR"
-  },
-  {
-   "Name": "Colombia Government International Bond",
-   "Maturity": "Nov 14 2053",
-   "Identifier": "BBG01K2C9RD2",
-   "Coupon": "8.750",
-   "Asset Category": "Bond",
-   "Par Value": "3,440,000",
-   "Market Value": "$3,669,882.79",
-   "Weight": "1.26%",
-   "Country": "Colombia",
-   "Currency": "USD"
   },
   {
    "Name": "Siam Commercial Bank Pcl/Cayman Islands",
@@ -239,8 +227,8 @@
    "Coupon": "4.400",
    "Asset Category": "Bond",
    "Par Value": "3,630,000",
-   "Market Value": "$3,607,348.26",
-   "Weight": "1.24%",
+   "Market Value": "$3,606,587.75",
+   "Weight": "1.25%",
    "Country": "Thailand",
    "Currency": "USD"
   },
@@ -251,8 +239,8 @@
    "Coupon": "6.800",
    "Asset Category": "Bond",
    "Par Value": "3,526,000",
-   "Market Value": "$3,215,615.69",
-   "Weight": "1.11%",
+   "Market Value": "$3,225,002.20",
+   "Weight": "1.12%",
    "Country": "Turkey",
    "Currency": "USD"
   },
@@ -263,8 +251,8 @@
    "Coupon": "7.375",
    "Asset Category": "Bond",
    "Par Value": "2,933,000",
-   "Market Value": "$3,176,930.91",
-   "Weight": "1.09%",
+   "Market Value": "$3,179,280.74",
+   "Weight": "1.11%",
    "Country": "Oman",
    "Currency": "USD"
   },
@@ -275,8 +263,8 @@
    "Coupon": "4.250",
    "Asset Category": "Bond",
    "Par Value": "3,957,370,000",
-   "Market Value": "$3,159,004.27",
-   "Weight": "1.09%",
+   "Market Value": "$3,157,620.98",
+   "Weight": "1.10%",
    "Country": "South Korea",
    "Currency": "KRW"
   },
@@ -287,8 +275,8 @@
    "Coupon": "",
    "Asset Category": "Bond",
    "Par Value": "3,035,000",
-   "Market Value": "$3,027,732.45",
-   "Weight": "1.04%",
+   "Market Value": "$3,028,095.38",
+   "Weight": "1.05%",
    "Country": "United States",
    "Currency": "USD"
   },
@@ -299,8 +287,8 @@
    "Coupon": "7.100",
    "Asset Category": "Bond",
    "Par Value": "2,979,000",
-   "Market Value": "$3,008,706.21",
-   "Weight": "1.04%",
+   "Market Value": "$3,011,643.77",
+   "Weight": "1.05%",
    "Country": "South Africa",
    "Currency": "USD"
   },
@@ -311,8 +299,8 @@
    "Coupon": "8.750",
    "Asset Category": "Bond",
    "Par Value": "2,972,000",
-   "Market Value": "$2,950,640.14",
-   "Weight": "1.02%",
+   "Market Value": "$2,948,495.51",
+   "Weight": "1.03%",
    "Country": "Dem.Rep. Congo",
    "Currency": "USD"
   },
@@ -323,22 +311,10 @@
    "Coupon": "7.750",
    "Asset Category": "Bond",
    "Par Value": "57,730,000",
-   "Market Value": "$2,708,731.22",
-   "Weight": "0.93%",
+   "Market Value": "$2,690,358.89",
+   "Weight": "0.94%",
    "Country": "Mexico",
    "Currency": "MXN"
-  },
-  {
-   "Name": "Ypf Sa",
-   "Maturity": "Jun 27 2029",
-   "Identifier": "BBG00PK8BTN3",
-   "Coupon": "8.500",
-   "Asset Category": "Bond",
-   "Par Value": "2,601,000",
-   "Market Value": "$2,685,389.45",
-   "Weight": "0.93%",
-   "Country": "Argentina",
-   "Currency": "USD"
   },
   {
    "Name": "Malaysia Government Bond",
@@ -347,10 +323,22 @@
    "Coupon": "3.844",
    "Asset Category": "Bond",
    "Par Value": "11,008,000",
-   "Market Value": "$2,671,467.19",
-   "Weight": "0.92%",
+   "Market Value": "$2,687,769.86",
+   "Weight": "0.93%",
    "Country": "Malaysia",
    "Currency": "MYR"
+  },
+  {
+   "Name": "Ypf Sa",
+   "Maturity": "Jun 27 2029",
+   "Identifier": "BBG00PK8BTN3",
+   "Coupon": "8.500",
+   "Asset Category": "Bond",
+   "Par Value": "2,601,000",
+   "Market Value": "$2,685,886.52",
+   "Weight": "0.93%",
+   "Country": "Argentina",
+   "Currency": "USD"
   },
   {
    "Name": "Singapore Government Bond",
@@ -359,8 +347,8 @@
    "Coupon": "2.875",
    "Asset Category": "Bond",
    "Par Value": "3,291,000",
-   "Market Value": "$2,648,375.20",
-   "Weight": "0.91%",
+   "Market Value": "$2,644,862.94",
+   "Weight": "0.92%",
    "Country": "Singapore",
    "Currency": "SGD"
   },
@@ -371,9 +359,21 @@
    "Coupon": "6.750",
    "Asset Category": "Bond",
    "Par Value": "2,713,080",
-   "Market Value": "$2,638,909.07",
+   "Market Value": "$2,629,777.23",
    "Weight": "0.91%",
    "Country": "Indonesia",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Colombia Government International Bond",
+   "Maturity": "Nov 14 2053",
+   "Identifier": "BBG01K2C9RD2",
+   "Coupon": "8.750",
+   "Asset Category": "Bond",
+   "Par Value": "2,455,000",
+   "Market Value": "$2,615,359.24",
+   "Weight": "0.91%",
+   "Country": "Colombia",
    "Currency": "USD"
   },
   {
@@ -383,8 +383,8 @@
    "Coupon": "4.850",
    "Asset Category": "Bond",
    "Par Value": "2,957,000",
-   "Market Value": "$2,605,170.49",
-   "Weight": "0.90%",
+   "Market Value": "$2,609,745.43",
+   "Weight": "0.91%",
    "Country": "Indonesia",
    "Currency": "USD"
   },
@@ -395,8 +395,8 @@
    "Coupon": "3.000",
    "Asset Category": "Bond",
    "Par Value": "2,622,000",
-   "Market Value": "$2,567,007.51",
-   "Weight": "0.88%",
+   "Market Value": "$2,609,189.93",
+   "Weight": "0.91%",
    "Country": "Congo",
    "Currency": "USD"
   },
@@ -407,22 +407,10 @@
    "Coupon": "2.700",
    "Asset Category": "Bond",
    "Par Value": "83,305,000",
-   "Market Value": "$2,546,502.48",
-   "Weight": "0.88%",
+   "Market Value": "$2,571,059.27",
+   "Weight": "0.89%",
    "Country": "Thailand",
    "Currency": "THB"
-  },
-  {
-   "Name": "Romania Government Bond",
-   "Maturity": "Feb 25 2032",
-   "Identifier": "BBG015XQF9Z9",
-   "Coupon": "6.700",
-   "Asset Category": "Bond",
-   "Par Value": "11,940,000",
-   "Market Value": "$2,536,337.26",
-   "Weight": "0.87%",
-   "Country": "Romania",
-   "Currency": "RON"
   },
   {
    "Name": "Malaysia Government Bond",
@@ -431,8 +419,8 @@
    "Coupon": "4.054",
    "Asset Category": "Bond",
    "Par Value": "10,320,000",
-   "Market Value": "$2,490,340.51",
-   "Weight": "0.86%",
+   "Market Value": "$2,498,605.41",
+   "Weight": "0.87%",
    "Country": "Malaysia",
    "Currency": "MYR"
   },
@@ -443,7 +431,7 @@
    "Coupon": "9.750",
    "Asset Category": "Bond",
    "Par Value": "3,148,000",
-   "Market Value": "$2,429,968.67",
+   "Market Value": "$2,426,062.78",
    "Weight": "0.84%",
    "Country": "Singapore",
    "Currency": "USD"
@@ -455,8 +443,8 @@
    "Coupon": "9.500",
    "Asset Category": "Bond",
    "Par Value": "2,500,000",
-   "Market Value": "$2,419,369.81",
-   "Weight": "0.83%",
+   "Market Value": "$2,420,502.27",
+   "Weight": "0.84%",
    "Country": "Congo",
    "Currency": "USD"
   },
@@ -467,8 +455,8 @@
    "Coupon": "8.625",
    "Asset Category": "Bond",
    "Par Value": "2,456,000",
-   "Market Value": "$2,411,991.45",
-   "Weight": "0.83%",
+   "Market Value": "$2,409,366.09",
+   "Weight": "0.84%",
    "Country": "China",
    "Currency": "USD"
   },
@@ -479,8 +467,8 @@
    "Coupon": "4.375",
    "Asset Category": "Bond",
    "Par Value": "2,636,131",
-   "Market Value": "$2,403,594.80",
-   "Weight": "0.83%",
+   "Market Value": "$2,406,221.78",
+   "Weight": "0.84%",
    "Country": "Panama",
    "Currency": "USD"
   },
@@ -491,8 +479,8 @@
    "Coupon": "2.875",
    "Asset Category": "Bond",
    "Par Value": "2,776,000",
-   "Market Value": "$2,333,050.64",
-   "Weight": "0.80%",
+   "Market Value": "$2,321,136.19",
+   "Weight": "0.81%",
    "Country": "Mexico",
    "Currency": "USD"
   },
@@ -503,7 +491,7 @@
    "Coupon": "5.000",
    "Asset Category": "Bond",
    "Par Value": "9,915,000",
-   "Market Value": "$2,315,314.44",
+   "Market Value": "$2,306,261.83",
    "Weight": "0.80%",
    "Country": "Poland",
    "Currency": "PLN"
@@ -515,8 +503,8 @@
    "Coupon": "5.350",
    "Asset Category": "Bond",
    "Par Value": "9,305,000",
-   "Market Value": "$2,294,455.42",
-   "Weight": "0.79%",
+   "Market Value": "$2,289,260.67",
+   "Weight": "0.80%",
    "Country": "Peru",
    "Currency": "PEN"
   },
@@ -527,8 +515,8 @@
    "Coupon": "7.250",
    "Asset Category": "Bond",
    "Par Value": "2,350,000",
-   "Market Value": "$2,213,087.50",
-   "Weight": "0.76%",
+   "Market Value": "$2,211,294.07",
+   "Weight": "0.77%",
    "Country": "South Africa",
    "Currency": "USD"
   },
@@ -539,7 +527,7 @@
    "Coupon": "5.625",
    "Asset Category": "Bond",
    "Par Value": "2,199,000",
-   "Market Value": "$2,173,014.26",
+   "Market Value": "$2,169,822.99",
    "Weight": "0.75%",
    "Country": "Israel",
    "Currency": "USD"
@@ -551,8 +539,8 @@
    "Coupon": "7.375",
    "Asset Category": "Bond",
    "Par Value": "2,201,000",
-   "Market Value": "$2,154,336.72",
-   "Weight": "0.74%",
+   "Market Value": "$2,155,785.72",
+   "Weight": "0.75%",
    "Country": "Nigeria",
    "Currency": "USD"
   },
@@ -563,10 +551,22 @@
    "Coupon": "9.500",
    "Asset Category": "Bond",
    "Par Value": "2,360,000",
-   "Market Value": "$2,151,234.79",
-   "Weight": "0.74%",
+   "Market Value": "$2,152,686.73",
+   "Weight": "0.75%",
    "Country": "Congo",
    "Currency": "USD"
+  },
+  {
+   "Name": "Romania Government Bond",
+   "Maturity": "Feb 25 2032",
+   "Identifier": "BBG015XQF9Z9",
+   "Coupon": "6.700",
+   "Asset Category": "Bond",
+   "Par Value": "9,910,000",
+   "Market Value": "$2,109,580.33",
+   "Weight": "0.73%",
+   "Country": "Romania",
+   "Currency": "RON"
   },
   {
    "Name": "Bolivian Government International Bond",
@@ -575,8 +575,8 @@
    "Coupon": "7.500",
    "Asset Category": "Bond",
    "Par Value": "2,150,000",
-   "Market Value": "$2,102,309.43",
-   "Weight": "0.72%",
+   "Market Value": "$2,096,887.82",
+   "Weight": "0.73%",
    "Country": "Bolivia",
    "Currency": "USD"
   },
@@ -587,7 +587,7 @@
    "Coupon": "4.875",
    "Asset Category": "Bond",
    "Par Value": "2,152,000",
-   "Market Value": "$2,081,924.36",
+   "Market Value": "$2,083,705.30",
    "Weight": "0.72%",
    "Country": "Indonesia",
    "Currency": "USD"
@@ -599,8 +599,8 @@
    "Coupon": "9.375",
    "Asset Category": "Bond",
    "Par Value": "2,470,000",
-   "Market Value": "$2,035,776.09",
-   "Weight": "0.70%",
+   "Market Value": "$2,032,355.36",
+   "Weight": "0.71%",
    "Country": "United Kingdom",
    "Currency": "USD"
   },
@@ -611,7 +611,7 @@
    "Coupon": "3.250",
    "Asset Category": "Bond",
    "Par Value": "3,522,000",
-   "Market Value": "$2,020,013.73",
+   "Market Value": "$2,025,614.71",
    "Weight": "0.70%",
    "Country": "Chile",
    "Currency": "USD"
@@ -623,8 +623,8 @@
    "Coupon": "6.125",
    "Asset Category": "Bond",
    "Par Value": "1,961,000",
-   "Market Value": "$2,008,976.38",
-   "Weight": "0.69%",
+   "Market Value": "$2,013,251.62",
+   "Weight": "0.70%",
    "Country": "Costa Rica",
    "Currency": "USD"
   },
@@ -635,22 +635,10 @@
    "Coupon": "5.625",
    "Asset Category": "Bond",
    "Par Value": "2,776,000",
-   "Market Value": "$1,971,966.31",
-   "Weight": "0.68%",
+   "Market Value": "$1,983,379.14",
+   "Weight": "0.69%",
    "Country": "Peru",
    "Currency": "USD"
-  },
-  {
-   "Name": "Bonos De La Tesoreria De La Republica E",
-   "Maturity": "Jul 15 2032",
-   "Identifier": "BBG01ZT472T8",
-   "Coupon": "5.300",
-   "Asset Category": "Bond",
-   "Par Value": "2,000,000,000",
-   "Market Value": "$1,932,525.25",
-   "Weight": "0.67%",
-   "Country": "Chile",
-   "Currency": "CLP"
   },
   {
    "Name": "Malaysia Government Bond",
@@ -659,10 +647,22 @@
    "Coupon": "2.632",
    "Asset Category": "Bond",
    "Par Value": "8,303,000",
-   "Market Value": "$1,928,059.02",
-   "Weight": "0.66%",
+   "Market Value": "$1,938,936.98",
+   "Weight": "0.67%",
    "Country": "Malaysia",
    "Currency": "MYR"
+  },
+  {
+   "Name": "Bonos De La Tesoreria De La Republica E",
+   "Maturity": "Jul 15 2032",
+   "Identifier": "BBG01ZT472T8",
+   "Coupon": "5.300",
+   "Asset Category": "Bond",
+   "Par Value": "2,000,000,000",
+   "Market Value": "$1,929,908.75",
+   "Weight": "0.67%",
+   "Country": "Chile",
+   "Currency": "CLP"
   },
   {
    "Name": "Philippine Government International Bon",
@@ -671,8 +671,8 @@
    "Coupon": "6.250",
    "Asset Category": "Bond",
    "Par Value": "129,874,000",
-   "Market Value": "$1,913,649.10",
-   "Weight": "0.66%",
+   "Market Value": "$1,914,038.84",
+   "Weight": "0.67%",
    "Country": "Philippines",
    "Currency": "PHP"
   },
@@ -683,8 +683,8 @@
    "Coupon": "5.250",
    "Asset Category": "Bond",
    "Par Value": "2,191,000",
-   "Market Value": "$1,895,476.09",
-   "Weight": "0.65%",
+   "Market Value": "$1,889,222.61",
+   "Weight": "0.66%",
    "Country": "Uruguay",
    "Currency": "USD"
   },
@@ -695,7 +695,7 @@
    "Coupon": "3.950",
    "Asset Category": "Bond",
    "Par Value": "2,380,000",
-   "Market Value": "$1,877,479.10",
+   "Market Value": "$1,875,264.26",
    "Weight": "0.65%",
    "Country": "China",
    "Currency": "USD"
@@ -707,7 +707,7 @@
    "Coupon": "8.000",
    "Asset Category": "Bond",
    "Par Value": "76,294,000",
-   "Market Value": "$1,850,654.01",
+   "Market Value": "$1,850,998.36",
    "Weight": "0.64%",
    "Country": "Uruguay",
    "Currency": "UYU"
@@ -719,7 +719,7 @@
    "Coupon": "6.975",
    "Asset Category": "Bond",
    "Par Value": "1,867,000",
-   "Market Value": "$1,850,177.47",
+   "Market Value": "$1,850,759.72",
    "Weight": "0.64%",
    "Country": "Pakistan",
    "Currency": "USD"
@@ -731,8 +731,8 @@
    "Coupon": "5.750",
    "Asset Category": "Bond",
    "Par Value": "1,863,598",
-   "Market Value": "$1,830,440.26",
-   "Weight": "0.63%",
+   "Market Value": "$1,827,847.59",
+   "Weight": "0.64%",
    "Country": "Zambia",
    "Currency": "USD"
   },
@@ -743,33 +743,9 @@
    "Coupon": "9.750",
    "Asset Category": "Bond",
    "Par Value": "1,699,000",
-   "Market Value": "$1,817,901.69",
+   "Market Value": "$1,819,636.07",
    "Weight": "0.63%",
    "Country": "Luxembourg",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Suriname Government International Bond",
-   "Maturity": "Nov 06 2035",
-   "Identifier": "BBG01Y8HRDR1",
-   "Coupon": "8.500",
-   "Asset Category": "Bond",
-   "Par Value": "1,719,000",
-   "Market Value": "$1,810,522.42",
-   "Weight": "0.62%",
-   "Country": "Suriname",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Indofood Cbp Sukses Makmur Tbk Pt",
-   "Maturity": "Jun 09 2031",
-   "Identifier": "BBG011929P43",
-   "Coupon": "3.398",
-   "Asset Category": "Bond",
-   "Par Value": "1,930,000",
-   "Market Value": "$1,739,398.78",
-   "Weight": "0.60%",
-   "Country": "Indonesia",
    "Currency": "USD"
   },
   {
@@ -779,7 +755,7 @@
    "Coupon": "5.950",
    "Asset Category": "Bond",
    "Par Value": "1,705,000",
-   "Market Value": "$1,729,570.35",
+   "Market Value": "$1,729,146.39",
    "Weight": "0.60%",
    "Country": "Morocco",
    "Currency": "USD"
@@ -791,10 +767,22 @@
    "Coupon": "2.050",
    "Asset Category": "Bond",
    "Par Value": "57,126,000",
-   "Market Value": "$1,702,372.21",
-   "Weight": "0.59%",
+   "Market Value": "$1,712,111.60",
+   "Weight": "0.60%",
    "Country": "Thailand",
    "Currency": "THB"
+  },
+  {
+   "Name": "Indofood Cbp Sukses Makmur Tbk Pt",
+   "Maturity": "Jun 09 2031",
+   "Identifier": "BBG011929P43",
+   "Coupon": "3.398",
+   "Asset Category": "Bond",
+   "Par Value": "1,930,000",
+   "Market Value": "$1,701,043.37",
+   "Weight": "0.59%",
+   "Country": "Indonesia",
+   "Currency": "USD"
   },
   {
    "Name": "Republic Of Poland Government Bond",
@@ -803,7 +791,7 @@
    "Coupon": "1.750",
    "Asset Category": "Bond",
    "Par Value": "8,250,000",
-   "Market Value": "$1,698,167.25",
+   "Market Value": "$1,691,951.15",
    "Weight": "0.59%",
    "Country": "Poland",
    "Currency": "PLN"
@@ -815,7 +803,7 @@
    "Coupon": "5.875",
    "Asset Category": "Bond",
    "Par Value": "1,798,000",
-   "Market Value": "$1,681,023.86",
+   "Market Value": "$1,679,968.78",
    "Weight": "0.58%",
    "Country": "Dominican Republic",
    "Currency": "USD"
@@ -827,8 +815,8 @@
    "Coupon": "8.250",
    "Asset Category": "Bond",
    "Par Value": "1,563,000",
-   "Market Value": "$1,636,453.58",
-   "Weight": "0.56%",
+   "Market Value": "$1,637,798.43",
+   "Weight": "0.57%",
    "Country": "Angola",
    "Currency": "USD"
   },
@@ -839,8 +827,8 @@
    "Coupon": "11.250",
    "Asset Category": "Bond",
    "Par Value": "1,519,000",
-   "Market Value": "$1,622,576.81",
-   "Weight": "0.56%",
+   "Market Value": "$1,632,621.20",
+   "Weight": "0.57%",
    "Country": "Laos",
    "Currency": "USD"
   },
@@ -851,7 +839,7 @@
    "Coupon": "8.875",
    "Asset Category": "Bond",
    "Par Value": "1,662,000",
-   "Market Value": "$1,562,294.27",
+   "Market Value": "$1,562,694.29",
    "Weight": "0.54%",
    "Country": "Cameroon",
    "Currency": "USD"
@@ -863,7 +851,7 @@
    "Coupon": "7.700",
    "Asset Category": "Bond",
    "Par Value": "1,525,000",
-   "Market Value": "$1,556,808.96",
+   "Market Value": "$1,557,989.14",
    "Weight": "0.54%",
    "Country": "Suriname",
    "Currency": "USD"
@@ -875,7 +863,7 @@
    "Coupon": "6.000",
    "Asset Category": "Bond",
    "Par Value": "6,199,000",
-   "Market Value": "$1,556,259.88",
+   "Market Value": "$1,550,568.34",
    "Weight": "0.54%",
    "Country": "Poland",
    "Currency": "PLN"
@@ -887,7 +875,7 @@
    "Coupon": "5.500",
    "Asset Category": "Bond",
    "Par Value": "1,618,000",
-   "Market Value": "$1,510,470.25",
+   "Market Value": "$1,505,741.27",
    "Weight": "0.52%",
    "Country": "Serbia",
    "Currency": "USD"
@@ -899,7 +887,7 @@
    "Coupon": "3.700",
    "Asset Category": "Bond",
    "Par Value": "1,743,000",
-   "Market Value": "$1,503,768.40",
+   "Market Value": "$1,499,799.21",
    "Weight": "0.52%",
    "Country": "Guatemala",
    "Currency": "USD"
@@ -911,7 +899,7 @@
    "Coupon": "",
    "Asset Category": "Bond",
    "Par Value": "1,685,743",
-   "Market Value": "$1,494,905.67",
+   "Market Value": "$1,498,127.21",
    "Weight": "0.52%",
    "Country": "Ghana",
    "Currency": "USD"
@@ -923,8 +911,8 @@
    "Coupon": "9.250",
    "Asset Category": "Bond",
    "Par Value": "1,408,000",
-   "Market Value": "$1,480,823.32",
-   "Weight": "0.51%",
+   "Market Value": "$1,482,719.82",
+   "Weight": "0.52%",
    "Country": "El Salvador",
    "Currency": "USD"
   },
@@ -935,21 +923,9 @@
    "Coupon": "4.412",
    "Asset Category": "Bond",
    "Par Value": "1,504,000",
-   "Market Value": "$1,460,661.30",
-   "Weight": "0.50%",
+   "Market Value": "$1,461,600.49",
+   "Weight": "0.51%",
    "Country": "Kazakhstan",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Ecuador Government International Bond",
-   "Maturity": "Jan 29 2039",
-   "Identifier": "BBG01ZVQNC34",
-   "Coupon": "9.250",
-   "Asset Category": "Bond",
-   "Par Value": "1,550,000",
-   "Market Value": "$1,437,474.29",
-   "Weight": "0.50%",
-   "Country": "Ecuador",
    "Currency": "USD"
   },
   {
@@ -959,22 +935,10 @@
    "Coupon": "3.828",
    "Asset Category": "Bond",
    "Par Value": "5,866,000",
-   "Market Value": "$1,428,273.69",
-   "Weight": "0.49%",
+   "Market Value": "$1,436,452.17",
+   "Weight": "0.50%",
    "Country": "Malaysia",
    "Currency": "MYR"
-  },
-  {
-   "Name": "Nigeria Government International Bond",
-   "Maturity": "Jan 13 2036",
-   "Identifier": "BBG01YCDD8B8",
-   "Coupon": "8.631",
-   "Asset Category": "Bond",
-   "Par Value": "1,370,000",
-   "Market Value": "$1,423,365.33",
-   "Weight": "0.49%",
-   "Country": "Nigeria",
-   "Currency": "USD"
   },
   {
    "Name": "Thailand Government Bond",
@@ -983,21 +947,21 @@
    "Coupon": "2.980",
    "Asset Category": "Bond",
    "Par Value": "46,803,000",
-   "Market Value": "$1,421,153.39",
-   "Weight": "0.49%",
+   "Market Value": "$1,433,240.17",
+   "Weight": "0.50%",
    "Country": "Thailand",
    "Currency": "THB"
   },
   {
-   "Name": "Provincia De San Juan Argentina",
-   "Maturity": "Oct 01 2035",
-   "Identifier": "BBG025FXKL53",
-   "Coupon": "9.550",
+   "Name": "Ecuador Government International Bond",
+   "Maturity": "Jan 29 2039",
+   "Identifier": "BBG01ZVQNC34",
+   "Coupon": "9.250",
    "Asset Category": "Bond",
-   "Par Value": "1,565,000",
-   "Market Value": "$1,393,693.36",
-   "Weight": "0.48%",
-   "Country": "Argentina",
+   "Par Value": "1,550,000",
+   "Market Value": "$1,431,672.56",
+   "Weight": "0.50%",
+   "Country": "Ecuador",
    "Currency": "USD"
   },
   {
@@ -1007,9 +971,21 @@
    "Coupon": "9.500",
    "Asset Category": "Bond",
    "Par Value": "1,699,000",
-   "Market Value": "$1,360,592.24",
-   "Weight": "0.47%",
+   "Market Value": "$1,401,391.84",
+   "Weight": "0.49%",
    "Country": "United Kingdom",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Provincia De San Juan Argentina",
+   "Maturity": "Oct 01 2035",
+   "Identifier": "BBG025FXKL53",
+   "Coupon": "9.550",
+   "Asset Category": "Bond",
+   "Par Value": "1,565,000",
+   "Market Value": "$1,386,909.52",
+   "Weight": "0.48%",
+   "Country": "Argentina",
    "Currency": "USD"
   },
   {
@@ -1019,8 +995,8 @@
    "Coupon": "6.750",
    "Asset Category": "Bond",
    "Par Value": "1,301,000",
-   "Market Value": "$1,335,451.85",
-   "Weight": "0.46%",
+   "Market Value": "$1,338,921.52",
+   "Weight": "0.47%",
    "Country": "Oman",
    "Currency": "USD"
   },
@@ -1031,7 +1007,7 @@
    "Coupon": "",
    "Asset Category": "Bond",
    "Par Value": "1,571,200",
-   "Market Value": "$1,328,056.80",
+   "Market Value": "$1,328,842.40",
    "Weight": "0.46%",
    "Country": "Ecuador",
    "Currency": "USD"
@@ -1043,7 +1019,7 @@
    "Coupon": "7.950",
    "Asset Category": "Bond",
    "Par Value": "1,322,000",
-   "Market Value": "$1,320,693.16",
+   "Market Value": "$1,315,794.27",
    "Weight": "0.46%",
    "Country": "Colombia",
    "Currency": "USD"
@@ -1055,8 +1031,8 @@
    "Coupon": "8.750",
    "Asset Category": "Bond",
    "Par Value": "1,333,000",
-   "Market Value": "$1,310,875.90",
-   "Weight": "0.45%",
+   "Market Value": "$1,311,199.90",
+   "Weight": "0.46%",
    "Country": "Guyana",
    "Currency": "USD"
   },
@@ -1067,7 +1043,7 @@
    "Coupon": "7.875",
    "Asset Category": "Bond",
    "Par Value": "1,146,000",
-   "Market Value": "$1,302,676.83",
+   "Market Value": "$1,306,250.91",
    "Weight": "0.45%",
    "Country": "Jamaica",
    "Currency": "USD"
@@ -1079,7 +1055,7 @@
    "Coupon": "8.100",
    "Asset Category": "Bond",
    "Par Value": "1,428,000",
-   "Market Value": "$1,301,165.04",
+   "Market Value": "$1,304,113.86",
    "Weight": "0.45%",
    "Country": "Argentina",
    "Currency": "USD"
@@ -1091,21 +1067,9 @@
    "Coupon": "6.500",
    "Asset Category": "Bond",
    "Par Value": "1,250,000",
-   "Market Value": "$1,249,201.73",
+   "Market Value": "$1,244,727.77",
    "Weight": "0.43%",
    "Country": "Oman",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Medco Maple Tree Pte Ltd",
-   "Maturity": "Apr 27 2029",
-   "Identifier": "BBG01JS8QFV3",
-   "Coupon": "8.960",
-   "Asset Category": "Bond",
-   "Par Value": "1,183,000",
-   "Market Value": "$1,218,500.36",
-   "Weight": "0.42%",
-   "Country": "Singapore",
    "Currency": "USD"
   },
   {
@@ -1115,7 +1079,7 @@
    "Coupon": "0.500",
    "Asset Category": "Bond",
    "Par Value": "1,428,000",
-   "Market Value": "$1,214,835.30",
+   "Market Value": "$1,215,465.99",
    "Weight": "0.42%",
    "Country": "Ecuador",
    "Currency": "USD"
@@ -1127,21 +1091,9 @@
    "Coupon": "9.250",
    "Asset Category": "Bond",
    "Par Value": "1,285,000",
-   "Market Value": "$1,191,712.57",
+   "Market Value": "$1,186,902.74",
    "Weight": "0.41%",
    "Country": "Ecuador",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Primero Agila Ltd",
-   "Maturity": "Jul 16 2031",
-   "Identifier": "BBG023C4JD73",
-   "Coupon": "7.750",
-   "Asset Category": "Bond",
-   "Par Value": "1,272,000",
-   "Market Value": "$1,147,884.15",
-   "Weight": "0.40%",
-   "Country": "Philippines",
    "Currency": "USD"
   },
   {
@@ -1151,9 +1103,21 @@
    "Coupon": "4.625",
    "Asset Category": "Bond",
    "Par Value": "2,515,000",
-   "Market Value": "$1,140,065.91",
-   "Weight": "0.39%",
+   "Market Value": "$1,172,052.87",
+   "Weight": "0.41%",
    "Country": "Brazil",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Primero Agila Ltd",
+   "Maturity": "Jul 16 2031",
+   "Identifier": "BBG023C4JD73",
+   "Coupon": "7.750",
+   "Asset Category": "Bond",
+   "Par Value": "1,272,000",
+   "Market Value": "$1,148,371.51",
+   "Weight": "0.40%",
+   "Country": "Philippines",
    "Currency": "USD"
   },
   {
@@ -1163,7 +1127,7 @@
    "Coupon": "8.625",
    "Asset Category": "Bond",
    "Par Value": "1,080,000",
-   "Market Value": "$1,128,669.83",
+   "Market Value": "$1,129,337.91",
    "Weight": "0.39%",
    "Country": "Bermuda",
    "Currency": "USD"
@@ -1175,7 +1139,7 @@
    "Coupon": "6.711",
    "Asset Category": "Bond",
    "Par Value": "1,047,000",
-   "Market Value": "$1,071,993.37",
+   "Market Value": "$1,069,906.09",
    "Weight": "0.37%",
    "Country": "Mexico",
    "Currency": "USD"
@@ -1187,21 +1151,9 @@
    "Coupon": "3.900",
    "Asset Category": "Bond",
    "Par Value": "1,171,000",
-   "Market Value": "$1,061,281.62",
+   "Market Value": "$1,062,133.49",
    "Weight": "0.37%",
    "Country": "Uzbekistan",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Republic Of South Africa Government Int",
-   "Maturity": "Sep 30 2049",
-   "Identifier": "BBG00QD5SJS4",
-   "Coupon": "5.750",
-   "Asset Category": "Bond",
-   "Par Value": "1,359,000",
-   "Market Value": "$1,050,539.54",
-   "Weight": "0.36%",
-   "Country": "South Africa",
    "Currency": "USD"
   },
   {
@@ -1211,8 +1163,8 @@
    "Coupon": "5.000",
    "Asset Category": "Bond",
    "Par Value": "1,154,000",
-   "Market Value": "$1,025,856.03",
-   "Weight": "0.35%",
+   "Market Value": "$1,027,184.81",
+   "Weight": "0.36%",
    "Country": "Ghana",
    "Currency": "USD"
   },
@@ -1223,7 +1175,7 @@
    "Coupon": "9.500",
    "Asset Category": "Bond",
    "Par Value": "1,011,000",
-   "Market Value": "$981,443.93",
+   "Market Value": "$978,636.44",
    "Weight": "0.34%",
    "Country": "Dem.Rep. Congo",
    "Currency": "USD"
@@ -1235,9 +1187,21 @@
    "Coupon": "7.700",
    "Asset Category": "Bond",
    "Par Value": "905,000",
-   "Market Value": "$914,100.28",
+   "Market Value": "$913,388.85",
    "Weight": "0.32%",
    "Country": "Bahamas",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Csn Inova Ventures",
+   "Maturity": "Aug 12 2030",
+   "Identifier": "BBG0249ZWFL0",
+   "Coupon": "11.000",
+   "Asset Category": "Bond",
+   "Par Value": "1,762,000",
+   "Market Value": "$909,360.37",
+   "Weight": "0.32%",
+   "Country": "Brazil",
    "Currency": "USD"
   },
   {
@@ -1247,7 +1211,7 @@
    "Coupon": "6.600",
    "Asset Category": "Bond",
    "Par Value": "929,000",
-   "Market Value": "$905,604.68",
+   "Market Value": "$905,217.60",
    "Weight": "0.31%",
    "Country": "Dominican Republic",
    "Currency": "USD"
@@ -1259,7 +1223,7 @@
    "Coupon": "2.750",
    "Asset Category": "Bond",
    "Par Value": "1,097,000",
-   "Market Value": "$892,084.88",
+   "Market Value": "$889,722.26",
    "Weight": "0.31%",
    "Country": "Singapore",
    "Currency": "SGD"
@@ -1271,21 +1235,9 @@
    "Coupon": "5.950",
    "Asset Category": "Bond",
    "Par Value": "887,000",
-   "Market Value": "$891,457.41",
+   "Market Value": "$889,389.05",
    "Weight": "0.31%",
    "Country": "Trinidad And Tobago",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Csn Inova Ventures",
-   "Maturity": "Aug 12 2030",
-   "Identifier": "BBG0249ZWFL0",
-   "Coupon": "11.000",
-   "Asset Category": "Bond",
-   "Par Value": "1,762,000",
-   "Market Value": "$888,929.00",
-   "Weight": "0.31%",
-   "Country": "Brazil",
    "Currency": "USD"
   },
   {
@@ -1295,7 +1247,7 @@
    "Coupon": "5.875",
    "Asset Category": "Bond",
    "Par Value": "928,000",
-   "Market Value": "$867,625.22",
+   "Market Value": "$867,080.67",
    "Weight": "0.30%",
    "Country": "Dominican Republic",
    "Currency": "USD"
@@ -1307,8 +1259,8 @@
    "Coupon": "11.250",
    "Asset Category": "Bond",
    "Par Value": "790,000",
-   "Market Value": "$843,868.13",
-   "Weight": "0.29%",
+   "Market Value": "$849,092.00",
+   "Weight": "0.30%",
    "Country": "Laos",
    "Currency": "USD"
   },
@@ -1319,21 +1271,9 @@
    "Coupon": "14.375",
    "Asset Category": "Bond",
    "Par Value": "1,315,000",
-   "Market Value": "$843,791.67",
+   "Market Value": "$844,316.75",
    "Weight": "0.29%",
    "Country": "Brazil",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Guatemala Government Bond",
-   "Maturity": "Aug 10 2029",
-   "Identifier": "BBG01922BDV7",
-   "Coupon": "5.250",
-   "Asset Category": "Bond",
-   "Par Value": "819,000",
-   "Market Value": "$819,658.61",
-   "Weight": "0.28%",
-   "Country": "Guatemala",
    "Currency": "USD"
   },
   {
@@ -1343,10 +1283,22 @@
    "Coupon": "8.500",
    "Asset Category": "Bond",
    "Par Value": "5,399,000,000",
-   "Market Value": "$819,016.58",
+   "Market Value": "$819,232.40",
    "Weight": "0.28%",
    "Country": "Paraguay",
    "Currency": "PYG"
+  },
+  {
+   "Name": "Guatemala Government Bond",
+   "Maturity": "Aug 10 2029",
+   "Identifier": "BBG01922BDV7",
+   "Coupon": "5.250",
+   "Asset Category": "Bond",
+   "Par Value": "819,000",
+   "Market Value": "$818,877.15",
+   "Weight": "0.28%",
+   "Country": "Guatemala",
+   "Currency": "USD"
   },
   {
    "Name": "Alpek Sab De Cv",
@@ -1355,7 +1307,7 @@
    "Coupon": "3.250",
    "Asset Category": "Bond",
    "Par Value": "922,000",
-   "Market Value": "$814,654.30",
+   "Market Value": "$812,833.51",
    "Weight": "0.28%",
    "Country": "Mexico",
    "Currency": "USD"
@@ -1367,7 +1319,7 @@
    "Coupon": "6.950",
    "Asset Category": "Bond",
    "Par Value": "805,000",
-   "Market Value": "$813,054.42",
+   "Market Value": "$810,620.21",
    "Weight": "0.28%",
    "Country": "Virgin Islands",
    "Currency": "USD"
@@ -1379,7 +1331,7 @@
    "Coupon": "8.625",
    "Asset Category": "Bond",
    "Par Value": "727,000",
-   "Market Value": "$801,114.01",
+   "Market Value": "$801,920.69",
    "Weight": "0.28%",
    "Country": "Honduras",
    "Currency": "USD"
@@ -1391,8 +1343,8 @@
    "Coupon": "7.700",
    "Asset Category": "Bond",
    "Par Value": "782,000",
-   "Market Value": "$793,985.17",
-   "Weight": "0.27%",
+   "Market Value": "$794,455.61",
+   "Weight": "0.28%",
    "Country": "Brazil",
    "Currency": "USD"
   },
@@ -1403,7 +1355,7 @@
    "Coupon": "9.625",
    "Asset Category": "Bond",
    "Par Value": "955,000",
-   "Market Value": "$775,141.43",
+   "Market Value": "$789,101.11",
    "Weight": "0.27%",
    "Country": "United Kingdom",
    "Currency": "USD"
@@ -1415,21 +1367,21 @@
    "Coupon": "7.250",
    "Asset Category": "Bond",
    "Par Value": "822,000",
-   "Market Value": "$774,328.64",
+   "Market Value": "$774,987.98",
    "Weight": "0.27%",
    "Country": "South Africa",
    "Currency": "USD"
   },
   {
-   "Name": "Pan American Energy Llc/Argentina",
-   "Maturity": "Jan 15 2037",
-   "Identifier": "BBG01ZHCSTT1",
-   "Coupon": "7.750",
+   "Name": "Suriname Government International Bond",
+   "Maturity": "Nov 06 2035",
+   "Identifier": "BBG01Y8HRDR1",
+   "Coupon": "8.500",
    "Asset Category": "Bond",
-   "Par Value": "649,000",
-   "Market Value": "$658,410.50",
-   "Weight": "0.23%",
-   "Country": "Argentina",
+   "Par Value": "719,000",
+   "Market Value": "$757,400.20",
+   "Weight": "0.26%",
+   "Country": "Suriname",
    "Currency": "USD"
   },
   {
@@ -1439,9 +1391,33 @@
    "Coupon": "7.800",
    "Asset Category": "Bond",
    "Par Value": "665,000",
-   "Market Value": "$650,520.73",
-   "Weight": "0.22%",
+   "Market Value": "$657,713.82",
+   "Weight": "0.23%",
    "Country": "Argentina",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Pan American Energy Llc/Argentina",
+   "Maturity": "Jan 15 2037",
+   "Identifier": "BBG01ZHCSTT1",
+   "Coupon": "7.750",
+   "Asset Category": "Bond",
+   "Par Value": "649,000",
+   "Market Value": "$654,007.21",
+   "Weight": "0.23%",
+   "Country": "Argentina",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Republic Of South Africa Government Int",
+   "Maturity": "Sep 30 2049",
+   "Identifier": "BBG00QD5SJS4",
+   "Coupon": "5.750",
+   "Asset Category": "Bond",
+   "Par Value": "759,000",
+   "Market Value": "$588,453.20",
+   "Weight": "0.20%",
+   "Country": "South Africa",
    "Currency": "USD"
   },
   {
@@ -1451,9 +1427,21 @@
    "Coupon": "6.850",
    "Asset Category": "Bond",
    "Par Value": "515,000",
-   "Market Value": "$508,335.76",
+   "Market Value": "$507,609.75",
    "Weight": "0.18%",
    "Country": "Dominican Republic",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Csn Inova Ventures",
+   "Maturity": "Aug 12 2030",
+   "Identifier": "BBG0249ZRYX2",
+   "Coupon": "11.000",
+   "Asset Category": "Bond",
+   "Par Value": "947,000",
+   "Market Value": "$488,742.49",
+   "Weight": "0.17%",
+   "Country": "Cayman Islands",
    "Currency": "USD"
   },
   {
@@ -1463,22 +1451,10 @@
    "Coupon": "3.375",
    "Asset Category": "Bond",
    "Par Value": "576,000",
-   "Market Value": "$484,541.51",
+   "Market Value": "$483,618.03",
    "Weight": "0.17%",
    "Country": "Singapore",
    "Currency": "SGD"
-  },
-  {
-   "Name": "Csn Inova Ventures",
-   "Maturity": "Aug 12 2030",
-   "Identifier": "BBG0249ZRYX2",
-   "Coupon": "11.000",
-   "Asset Category": "Bond",
-   "Par Value": "947,000",
-   "Market Value": "$474,802.13",
-   "Weight": "0.16%",
-   "Country": "Cayman Islands",
-   "Currency": "USD"
   },
   {
    "Name": "Thailand Government Bond",
@@ -1487,8 +1463,8 @@
    "Coupon": "1.340",
    "Asset Category": "Bond",
    "Par Value": "16,176,000",
-   "Market Value": "$472,949.51",
-   "Weight": "0.16%",
+   "Market Value": "$476,137.95",
+   "Weight": "0.17%",
    "Country": "Thailand",
    "Currency": "THB"
   },
@@ -1499,22 +1475,10 @@
    "Coupon": "2.250",
    "Asset Category": "Bond",
    "Par Value": "144,000,000",
-   "Market Value": "$349,116.75",
+   "Market Value": "$350,169.89",
    "Weight": "0.12%",
    "Country": "Hungary",
    "Currency": "HUF"
-  },
-  {
-   "Name": "Laos Government International Bond",
-   "Maturity": "Apr 14 2032",
-   "Identifier": "BBG025KY63P9",
-   "Coupon": "11.250",
-   "Asset Category": "Bond",
-   "Par Value": "317,000",
-   "Market Value": "$318,095.19",
-   "Weight": "0.11%",
-   "Country": "Laos",
-   "Currency": "USD"
   },
   {
    "Name": "Avianca Midco 2 Plc",
@@ -1523,9 +1487,21 @@
    "Coupon": "10.250",
    "Asset Category": "Bond",
    "Par Value": "400,000",
-   "Market Value": "$312,192.42",
-   "Weight": "0.11%",
+   "Market Value": "$331,925.00",
+   "Weight": "0.12%",
    "Country": "United Kingdom",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Laos Government International Bond",
+   "Maturity": "Apr 14 2032",
+   "Identifier": "BBG025KY63P9",
+   "Coupon": "11.250",
+   "Asset Category": "Bond",
+   "Par Value": "317,000",
+   "Market Value": "$318,179.94",
+   "Weight": "0.11%",
+   "Country": "Laos",
    "Currency": "USD"
   },
   {
@@ -1535,7 +1511,7 @@
    "Coupon": "6.400",
    "Asset Category": "Bond",
    "Par Value": "314,000",
-   "Market Value": "$306,530.29",
+   "Market Value": "$306,272.11",
    "Weight": "0.11%",
    "Country": "Honduras",
    "Currency": "USD"
@@ -1547,7 +1523,7 @@
    "Coupon": "6.600",
    "Asset Category": "Bond",
    "Par Value": "284,000",
-   "Market Value": "$296,003.73",
+   "Market Value": "$295,277.64",
    "Weight": "0.10%",
    "Country": "Guatemala",
    "Currency": "USD"
@@ -1559,7 +1535,7 @@
    "Coupon": "5.000",
    "Asset Category": "Bond",
    "Par Value": "285,000,000",
-   "Market Value": "$279,955.45",
+   "Market Value": "$279,563.21",
    "Weight": "0.10%",
    "Country": "Chile",
    "Currency": "CLP"
@@ -1571,8 +1547,8 @@
    "Coupon": "2.800",
    "Asset Category": "Bond",
    "Par Value": "8,613,000",
-   "Market Value": "$274,319.09",
-   "Weight": "0.09%",
+   "Market Value": "$276,433.91",
+   "Weight": "0.10%",
    "Country": "Thailand",
    "Currency": "THB"
   },
@@ -1583,7 +1559,7 @@
    "Coupon": "6.150",
    "Asset Category": "Bond",
    "Par Value": "249,000",
-   "Market Value": "$257,595.56",
+   "Market Value": "$257,512.69",
    "Weight": "0.09%",
    "Country": "China",
    "Currency": "USD"
@@ -1595,7 +1571,7 @@
    "Coupon": "3.750",
    "Asset Category": "Bond",
    "Par Value": "247,000",
-   "Market Value": "$240,293.61",
+   "Market Value": "$240,106.32",
    "Weight": "0.08%",
    "Country": "China",
    "Currency": "USD"
@@ -1607,7 +1583,7 @@
    "Coupon": "8.250",
    "Asset Category": "Bond",
    "Par Value": "225,000",
-   "Market Value": "$235,573.94",
+   "Market Value": "$235,767.53",
    "Weight": "0.08%",
    "Country": "Angola",
    "Currency": "USD"
@@ -1619,7 +1595,7 @@
    "Coupon": "6.250",
    "Asset Category": "Bond",
    "Par Value": "220,000",
-   "Market Value": "$221,263.17",
+   "Market Value": "$220,625.96",
    "Weight": "0.08%",
    "Country": "Guatemala",
    "Currency": "USD"
@@ -1631,7 +1607,7 @@
    "Coupon": "7.500",
    "Asset Category": "Bond",
    "Par Value": "104,000",
-   "Market Value": "$104,476.56",
+   "Market Value": "$104,362.27",
    "Weight": "0.04%",
    "Country": "United Kingdom",
    "Currency": "USD"
@@ -1643,7 +1619,7 @@
    "Coupon": "8.625",
    "Asset Category": "Bond",
    "Par Value": "76,000",
-   "Market Value": "$79,424.92",
+   "Market Value": "$79,471.92",
    "Weight": "0.03%",
    "Country": "Bermuda",
    "Currency": "USD"
@@ -1655,7 +1631,7 @@
    "Coupon": "6.625",
    "Asset Category": "Bond",
    "Par Value": "71,000",
-   "Market Value": "$70,035.58",
+   "Market Value": "$70,350.40",
    "Weight": "0.02%",
    "Country": "Bahamas",
    "Currency": "USD"
@@ -1667,7 +1643,7 @@
    "Coupon": "7.950",
    "Asset Category": "Bond",
    "Par Value": "74,000",
-   "Market Value": "$68,617.54",
+   "Market Value": "$68,763.77",
    "Weight": "0.02%",
    "Country": "Singapore",
    "Currency": "USD"
@@ -1679,7 +1655,7 @@
    "Coupon": "7.960",
    "Asset Category": "Bond",
    "Par Value": "39,000",
-   "Market Value": "$40,285.28",
+   "Market Value": "$40,342.32",
    "Weight": "0.01%",
    "Country": "Benin",
    "Currency": "USD"
@@ -1691,7 +1667,7 @@
    "Coupon": "0.250",
    "Asset Category": "Bond",
    "Par Value": "927,000",
-   "Market Value": "$32,702.51",
+   "Market Value": "$32,805.49",
    "Weight": "0.01%",
    "Country": "El Salvador",
    "Currency": "USD"
@@ -1703,7 +1679,7 @@
    "Coupon": "6.000",
    "Asset Category": "Bond",
    "Par Value": "30,000,000",
-   "Market Value": "$29,628.31",
+   "Market Value": "$29,588.23",
    "Weight": "0.01%",
    "Country": "Chile",
    "Currency": "CLP"
@@ -1715,8 +1691,8 @@
    "Coupon": "",
    "Asset Category": "other",
    "Par Value": "99,676,414",
-   "Market Value": "$-3,028,881.54",
-   "Weight": "-1.04%",
+   "Market Value": "$-3,027,749.31",
+   "Weight": "-1.05%",
    "Country": "",
    "Currency": "USD"
   },
@@ -1726,9 +1702,9 @@
    "Identifier": "",
    "Coupon": "",
    "Asset Category": "Cash Bal",
-   "Par Value": "8,351,886",
-   "Market Value": "$8,351,885.54",
-   "Weight": "2.88%",
+   "Par Value": "11,587,445",
+   "Market Value": "$11,587,444.52",
+   "Weight": "4.03%",
    "Country": "United States",
    "Currency": "USD"
   },
@@ -1751,7 +1727,7 @@
    "Coupon": "",
    "Asset Category": "Cash Bal",
    "Par Value": "88",
-   "Market Value": "$95.29",
+   "Market Value": "$95.37",
    "Weight": "0.00%",
    "Country": "Europe",
    "Currency": "EUR"
@@ -1775,8 +1751,8 @@
    "Coupon": "",
    "Asset Category": "Cash",
    "Par Value": "",
-   "Market Value": "$2,863,000.83",
-   "Weight": "0.99%",
+   "Market Value": "$4,196,729.12",
+   "Weight": "1.46%",
    "Country": "",
    "Currency": "USD"
   }
