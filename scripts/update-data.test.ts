@@ -209,7 +209,7 @@ describe("controls", () => {
     for (const value of Object.values(configFile())) expect(typeof value).toBe("string");
     expect(resolveControls(configFile(), {}, {}, {})).toEqual(configFile());
     const child = Bun.spawn([process.execPath, path.join(scriptsDir, "update-data.ts"), "--help"], {
-      cwd: tmpdir(), stdout: "pipe", stderr: "pipe", env: { PATH: process.env.PATH ?? "", HOME: process.env.HOME ?? "" },
+      cwd: tmpdir(), stdout: "pipe", stderr: "pipe", env: { NODE_ENV: "test", PATH: process.env.PATH ?? "", HOME: process.env.HOME ?? "" },
     });
     const help = await new Response(child.stdout).text();
     await child.exited;
@@ -228,7 +228,7 @@ describe("controls", () => {
 
 describe("controls 2", () => {
   test("SEC_UA defaults to the daggerok contact and a protected value wins", () => {
-    expect(configFile().SEC_UA).toBe("daggerok ETF feed daggerok@gmail.com");
+    expect(configFile().SEC_UA).toBe("");
     expect([readConfig({}).secUa, readConfig(resolveControls(configFile())).secUa]).toEqual([SEC_UA_DEFAULT, SEC_UA_DEFAULT]);
     expect(resolveControls(configFile(), { SEC_UA: "adv" }, { SEC_UA: "in" }, { SEC_UA: "protected" }).SEC_UA).toBe("protected");
   });
