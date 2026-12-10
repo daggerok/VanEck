@@ -2,7 +2,7 @@
  "ticker": "PIT",
  "page": 1,
  "pageSize": 250,
- "totalRows": 39,
+ "totalRows": 38,
  "headers": [
   "Name",
   "Ticker",
@@ -20,9 +20,9 @@
    "Identifier": "BBG023Z8H1H6",
    "Shares Held": "143,627,000",
    "Asset Category": "Bond",
-   "Market Value": "$142,683,818.73",
+   "Market Value": "$142,700,365.99",
    "Notional Value": "",
-   "Weight": "35.15%"
+   "Weight": "35.08%"
   },
   {
    "Name": "United States Treasury Bill",
@@ -30,9 +30,9 @@
    "Identifier": "BBG023C7WHV5",
    "Shares Held": "133,664,000",
    "Asset Category": "Bond",
-   "Market Value": "$133,221,934.39",
+   "Market Value": "$133,237,603.82",
    "Notional Value": "",
-   "Weight": "32.82%"
+   "Weight": "32.76%"
   },
   {
    "Name": "United States Treasury Bill",
@@ -40,9 +40,39 @@
    "Identifier": "BBG024M7BMP1",
    "Shares Held": "123,740,000",
    "Asset Category": "Bond",
-   "Market Value": "$122,502,685.38",
+   "Market Value": "$122,518,493.17",
    "Notional Value": "",
-   "Weight": "30.18%"
+   "Weight": "30.12%"
+  },
+  {
+   "Name": "Other",
+   "Ticker": "",
+   "Identifier": "",
+   "Shares Held": "9,996,000",
+   "Asset Category": "other",
+   "Market Value": "$24,881,043.60",
+   "Notional Value": "",
+   "Weight": "6.12%"
+  },
+  {
+   "Name": "Other",
+   "Ticker": "",
+   "Identifier": "",
+   "Shares Held": "281,000",
+   "Asset Category": "other",
+   "Market Value": "$24,660,560.00",
+   "Notional Value": "",
+   "Weight": "6.06%"
+  },
+  {
+   "Name": "Other",
+   "Ticker": "",
+   "Identifier": "",
+   "Shares Held": "204,000",
+   "Asset Category": "other",
+   "Market Value": "$16,560,720.00",
+   "Notional Value": "",
+   "Weight": "4.07%"
   },
   {
    "Name": "Gold 100 Oz Futr Feb27",
@@ -51,7 +81,7 @@
    "Shares Held": "133",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "50501430.00",
+   "Notional Value": "50563940.00",
    "Weight": "0.00%"
   },
   {
@@ -61,7 +91,7 @@
    "Shares Held": "339",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "28798050.00",
+   "Notional Value": "28747200.00",
    "Weight": "0.00%"
   },
   {
@@ -71,27 +101,7 @@
    "Shares Held": "202",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "28181525.00",
-   "Weight": "0.00%"
-  },
-  {
-   "Name": "Gasoline Rbob Fut Jan27",
-   "Ticker": "XBF7",
-   "Identifier": "BBG01BPY92X2",
-   "Shares Held": "238",
-   "Asset Category": "Future",
-   "Market Value": "$.00",
-   "Notional Value": "24866049.60",
-   "Weight": "0.00%"
-  },
-  {
-   "Name": "Brent Crude Futr Feb27",
-   "Ticker": "COG7",
-   "Identifier": "BBG00MYZP7P6",
-   "Shares Held": "274",
-   "Asset Category": "Future",
-   "Market Value": "$.00",
-   "Notional Value": "24865500.00",
+   "Notional Value": "28570375.00",
    "Weight": "0.00%"
   },
   {
@@ -101,7 +111,7 @@
    "Shares Held": "267",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "20967510.00",
+   "Notional Value": "20956830.00",
    "Weight": "0.00%"
   },
   {
@@ -111,17 +121,7 @@
    "Shares Held": "151",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "20173902.00",
-   "Weight": "0.00%"
-  },
-  {
-   "Name": "Wti Crude Future Jan27",
-   "Ticker": "CLF7",
-   "Identifier": "BBG00JVDD4R3",
-   "Shares Held": "201",
-   "Asset Category": "Future",
-   "Market Value": "$.00",
-   "Notional Value": "16540290.00",
+   "Notional Value": "20097163.80",
    "Weight": "0.00%"
   },
   {
@@ -131,7 +131,7 @@
    "Shares Held": "255",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "16122375.00",
+   "Notional Value": "16186125.00",
    "Weight": "0.00%"
   },
   {
@@ -141,7 +141,7 @@
    "Shares Held": "70",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "15873200.00",
+   "Notional Value": "16062200.00",
    "Weight": "0.00%"
   },
   {
@@ -151,7 +151,7 @@
    "Shares Held": "651",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "14761425.00",
+   "Notional Value": "14826525.00",
    "Weight": "0.00%"
   },
   {
@@ -161,7 +161,7 @@
    "Shares Held": "90",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "14617350.00",
+   "Notional Value": "14526000.00",
    "Weight": "0.00%"
   },
   {
@@ -171,7 +171,7 @@
    "Shares Held": "199",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "14275115.75",
+   "Notional Value": "14285812.00",
    "Weight": "0.00%"
   },
   {
@@ -181,7 +181,7 @@
    "Shares Held": "148",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "12884029.00",
+   "Notional Value": "13221173.00",
    "Weight": "0.00%"
   },
   {
@@ -191,7 +191,7 @@
    "Shares Held": "121",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "12396450.00",
+   "Notional Value": "12384350.00",
    "Weight": "0.00%"
   },
   {
@@ -201,7 +201,7 @@
    "Shares Held": "124",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "10904560.00",
+   "Notional Value": "10902080.00",
    "Weight": "0.00%"
   },
   {
@@ -211,7 +211,7 @@
    "Shares Held": "352",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "10203600.00",
+   "Notional Value": "9952800.00",
    "Weight": "0.00%"
   },
   {
@@ -221,7 +221,7 @@
    "Shares Held": "96",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "9718200.00",
+   "Notional Value": "9900000.00",
    "Weight": "0.00%"
   },
   {
@@ -231,7 +231,17 @@
    "Shares Held": "188",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "8416760.00",
+   "Notional Value": "8570920.00",
+   "Weight": "0.00%"
+  },
+  {
+   "Name": "Natural Gas Futr Mar27",
+   "Ticker": "NGH27",
+   "Identifier": "BBG007LYK2Z1",
+   "Shares Held": "304",
+   "Asset Category": "Future",
+   "Market Value": "$.00",
+   "Notional Value": "7466240.00",
    "Weight": "0.00%"
   },
   {
@@ -241,17 +251,7 @@
    "Shares Held": "187",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "6507600.00",
-   "Weight": "0.00%"
-  },
-  {
-   "Name": "Soybean Meal Futr Jan27",
-   "Ticker": "SMF7",
-   "Identifier": "BBG01R6MWQ83",
-   "Shares Held": "148",
-   "Asset Category": "Future",
-   "Market Value": "$.00",
-   "Notional Value": "5211080.00",
+   "Notional Value": "6482916.00",
    "Weight": "0.00%"
   },
   {
@@ -261,17 +261,17 @@
    "Shares Held": "221",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "5144880.00",
+   "Notional Value": "5306652.00",
    "Weight": "0.00%"
   },
   {
-   "Name": "Ny Harb Ulsd Fut Feb27",
-   "Ticker": "HOG7",
-   "Identifier": "BBG01KBJXC89",
-   "Shares Held": "31",
+   "Name": "Soybean Meal Futr Jan27",
+   "Ticker": "SMF7",
+   "Identifier": "BBG01R6MWQ83",
+   "Shares Held": "148",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "4419899.40",
+   "Notional Value": "5147440.00",
    "Weight": "0.00%"
   },
   {
@@ -281,7 +281,17 @@
    "Shares Held": "224",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "4410470.40",
+   "Notional Value": "4440576.00",
+   "Weight": "0.00%"
+  },
+  {
+   "Name": "Ny Harb Ulsd Fut Feb27",
+   "Ticker": "HOG7",
+   "Identifier": "BBG01KBJXC89",
+   "Shares Held": "31",
+   "Asset Category": "Future",
+   "Market Value": "$.00",
+   "Notional Value": "4376282.40",
    "Weight": "0.00%"
   },
   {
@@ -291,27 +301,7 @@
    "Shares Held": "126",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "3940650.00",
-   "Weight": "0.00%"
-  },
-  {
-   "Name": "Natural Gas Futr Mar27",
-   "Ticker": "NGH27",
-   "Identifier": "BBG007LYK2Z1",
-   "Shares Held": "159",
-   "Asset Category": "Future",
-   "Market Value": "$.00",
-   "Notional Value": "3871650.00",
-   "Weight": "0.00%"
-  },
-  {
-   "Name": "Natural Gas Futr Jan27",
-   "Ticker": "NGF27",
-   "Identifier": "BBG007LYK352",
-   "Shares Held": "98",
-   "Asset Category": "Future",
-   "Market Value": "$.00",
-   "Notional Value": "3534860.00",
+   "Notional Value": "3861900.00",
    "Weight": "0.00%"
   },
   {
@@ -321,7 +311,7 @@
    "Shares Held": "27",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "2587950.00",
+   "Notional Value": "2596050.00",
    "Weight": "0.00%"
   },
   {
@@ -331,7 +321,7 @@
    "Shares Held": "37",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "2013170.00",
+   "Notional Value": "1998370.00",
    "Weight": "0.00%"
   },
   {
@@ -341,7 +331,7 @@
    "Shares Held": "6",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "1824469.50",
+   "Notional Value": "1852786.50",
    "Weight": "0.00%"
   },
   {
@@ -351,7 +341,7 @@
    "Shares Held": "21",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "1395345.00",
+   "Notional Value": "1422855.00",
    "Weight": "0.00%"
   },
   {
@@ -361,7 +351,7 @@
    "Shares Held": "2",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "420144.50",
+   "Notional Value": "423616.00",
    "Weight": "0.00%"
   },
   {
@@ -371,18 +361,18 @@
    "Shares Held": "14",
    "Asset Category": "Future",
    "Market Value": "$.00",
-   "Notional Value": "272580.00",
+   "Notional Value": "284970.00",
    "Weight": "0.00%"
   },
   {
    "Name": "",
    "Ticker": "-USD CASH-",
    "Identifier": "",
-   "Shares Held": "37,338,120",
+   "Shares Held": "31,164,058",
    "Asset Category": "Cash Bal",
-   "Market Value": "$37,338,120.15",
+   "Market Value": "$31,164,058.03",
    "Notional Value": "",
-   "Weight": "9.20%"
+   "Weight": "7.66%"
   },
   {
    "Name": "",
@@ -390,7 +380,7 @@
    "Identifier": "",
    "Shares Held": "-77",
    "Asset Category": "Cash Bal",
-   "Market Value": "$-99.71",
+   "Market Value": "$-100.03",
    "Notional Value": "",
    "Weight": "0.00%"
   },
@@ -400,9 +390,9 @@
    "Identifier": "",
    "Shares Held": "",
    "Asset Category": "Cash",
-   "Market Value": "$-29,796,628.94",
+   "Market Value": "$-22,873,970.98",
    "Notional Value": "",
-   "Weight": "-7.34%"
+   "Weight": "-21.88%"
   }
  ]
 }
