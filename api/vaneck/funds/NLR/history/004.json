@@ -2,7 +2,7 @@
  "ticker": "NLR",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 5237,
+ "totalRows": 5238,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 30 2016",
+   "NAV": "50.4623",
+   "Close": "50.03",
+   "Volume": "2,639",
+   "Premium/Discount": "-0.43",
+   "Total Net Assets": "38,686,019.17",
+   "Index Level": "1,098.72"
+  },
   {
    "Date": "Jun 29 2016",
    "NAV": "49.3706",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.04",
    "Total Net Assets": "77,136,845.82",
    "Index Level": "834.24"
-  },
-  {
-   "Date": "Jul 10 2012",
-   "NAV": "42.1041",
-   "Close": "42.06",
-   "Volume": "13,494",
-   "Premium/Discount": "-0.04",
-   "Total Net Assets": "77,190,840.61",
-   "Index Level": "837.07"
   }
  ]
 }

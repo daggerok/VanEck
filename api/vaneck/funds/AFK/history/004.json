@@ -2,7 +2,7 @@
  "ticker": "AFK",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 5008,
+ "totalRows": 5009,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 30 2016",
+   "NAV": "20.2198",
+   "Close": "20.06",
+   "Volume": "20,659",
+   "Premium/Discount": "-0.16",
+   "Total Net Assets": "70,769,467.24",
+   "Index Level": "1,000.28"
+  },
   {
    "Date": "Jun 29 2016",
    "NAV": "19.8868",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.09",
    "Total Net Assets": "78,034,772.75",
    "Index Level": "1,182.05"
-  },
-  {
-   "Date": "Jul 10 2012",
-   "NAV": "27.7097",
-   "Close": "27.43",
-   "Volume": "19,691",
-   "Premium/Discount": "-0.28",
-   "Total Net Assets": "77,587,253.58",
-   "Index Level": "1,180.27"
   }
  ]
 }

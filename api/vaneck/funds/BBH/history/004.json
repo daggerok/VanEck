@@ -2,7 +2,7 @@
  "ticker": "BBH",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4138,
+ "totalRows": 4139,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 30 2016",
+   "NAV": "102.4051",
+   "Close": "102.34",
+   "Volume": "54,484",
+   "Premium/Discount": "-0.07",
+   "Total Net Assets": "506,547,367.43",
+   "Index Level": "2,420.59"
+  },
   {
    "Date": "Jun 29 2016",
    "NAV": "101.3433",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.03",
    "Total Net Assets": "108,439,253.31",
    "Index Level": "1,102.66"
-  },
-  {
-   "Date": "Jul 10 2012",
-   "NAV": "47.6410",
-   "Close": "47.61",
-   "Volume": "",
-   "Premium/Discount": "-0.03",
-   "Total Net Assets": "109,407,675.31",
-   "Index Level": "1,112.50"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "GENZ",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 6896,
+ "totalRows": 6897,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Apr 01 2013",
+   "NAV": "39.7420",
+   "Close": "39.49",
+   "Volume": "14,288",
+   "Premium/Discount": "-0.25",
+   "Total Net Assets": "47,690,382.61",
+   "Index Level": "849.91"
+  },
   {
    "Date": "Mar 31 2013",
    "NAV": "40.0810",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.05",
    "Total Net Assets": "98,944,825.26",
    "Index Level": "453.38"
-  },
-  {
-   "Date": "Jul 06 2010",
-   "NAV": "22.9763",
-   "Close": "22.76",
-   "Volume": "11,578",
-   "Premium/Discount": "-0.22",
-   "Total Net Assets": "96,500,288.01",
-   "Index Level": "446.12"
   }
  ]
 }

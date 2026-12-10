@@ -2,7 +2,7 @@
  "ticker": "HYD",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4864,
+ "totalRows": 4865,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 30 2016",
+   "NAV": "64.5693",
+   "Close": "64.64",
+   "Volume": "431,348",
+   "Premium/Discount": "0.07",
+   "Total Net Assets": "2,104,959,509.03",
+   "Index Level": "148.25"
+  },
   {
    "Date": "Jun 29 2016",
    "NAV": "64.5605",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.10",
    "Total Net Assets": "690,607,647.50",
    "Index Level": "113.54"
-  },
-  {
-   "Date": "Jul 10 2012",
-   "NAV": "64.4004",
-   "Close": "64.46",
-   "Volume": "164,614",
-   "Premium/Discount": "0.06",
-   "Total Net Assets": "679,424,456.78",
-   "Index Level": "113.18"
   }
  ]
 }

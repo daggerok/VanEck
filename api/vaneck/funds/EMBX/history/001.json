@@ -2,7 +2,7 @@
  "ticker": "EMBX",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 3627,
+ "totalRows": 3628,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 09 2026",
+   "NAV": "48.5591",
+   "Close": "48.56",
+   "Volume": "19,652",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "288,584,704.97",
+   "Index Level": "9,543.53"
+  },
   {
    "Date": "Dec 08 2026",
    "NAV": "48.3964",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.00",
    "Total Net Assets": "76,170,119.52",
    "Index Level": "8,031.29"
-  },
-  {
-   "Date": "Mar 14 2024",
-   "NAV": "47.4776",
-   "Close": "47.48",
-   "Volume": "",
-   "Premium/Discount": "0.00",
-   "Total Net Assets": "76,249,179.67",
-   "Index Level": "8,042.97"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "IDX",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4877,
+ "totalRows": 4878,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 30 2016",
+   "NAV": "21.7471",
+   "Close": "21.83",
+   "Volume": "199,240",
+   "Premium/Discount": "0.08",
+   "Total Net Assets": "103,298,588.87",
+   "Index Level": "9,987.92"
+  },
   {
    "Date": "Jun 29 2016",
    "NAV": "21.6578",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.32",
    "Total Net Assets": "364,199,864.95",
    "Index Level": "11,304.27"
-  },
-  {
-   "Date": "Jul 10 2012",
-   "NAV": "27.3596",
-   "Close": "27.00",
-   "Volume": "221,949",
-   "Premium/Discount": "-0.36",
-   "Total Net Assets": "361,146,608.50",
-   "Index Level": "11,265.58"
   }
  ]
 }
