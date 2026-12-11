@@ -9,28 +9,28 @@
  "ter": "0.49%",
  "terValue": 0.49,
  "nav": {
-  "display": "$41.05",
-  "value": 41.05,
-  "asOfDate": "Dec 09 2026"
+  "display": "$39.93",
+  "value": 39.93,
+  "asOfDate": "Dec 10 2026"
  },
- "navValue": 41.05,
+ "navValue": 39.93,
  "aum": {
-  "display": "$288.37M",
-  "value": 288371271.21,
-  "asOfDate": "Dec 09 2026",
+  "display": "$280.54M",
+  "value": 280537957.87,
+  "asOfDate": "Dec 10 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 288371271.21,
- "asOfDate": "Dec 09 2026",
+ "aumValue": 280537957.87,
+ "asOfDate": "Dec 10 2026",
  "inceptionDate": "Oct 04 2022",
  "exchange": "Cboe BZX",
- "closePrice": "$41.05",
- "closePriceValue": 41.05,
+ "closePrice": "$39.92",
+ "closePriceValue": 39.92,
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0
+  "display": "-0.01%",
+  "value": -0.01
  },
- "premiumDiscountValue": 0,
+ "premiumDiscountValue": -0.01,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -66,9 +66,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 09 2026",
-   "ytd": 13.36,
-   "ytdText": "13.36%",
+   "asOfDate": "Dec 10 2026",
+   "ytd": 10.28,
+   "ytdText": "10.28%",
    "yr1": 14.66,
    "yr3": 13.7,
    "yr5": null,
@@ -86,7 +86,7 @@
   }
  },
  "metrics": {
-  "ytd": 13.36,
+  "ytd": 10.28,
   "tr1y": 14.66,
   "tr3y": 46.97,
   "tr5y": null,
@@ -104,7 +104,7 @@
   "secYield": 1.12,
   "secYieldText": "1.12%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-09",
+  "ytdAsOf": "2026-12-10",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -112,7 +112,7 @@
  "providerCategory": "Moat Investing",
  "terGross": "0.49%",
  "terGrossValue": 0.49,
- "netAssetsAsOf": "Dec 09 2026",
+ "netAssetsAsOf": "Dec 10 2026",
  "holdings": {
   "totalRows": 109,
   "pageSize": 250,
@@ -124,9 +124,9 @@
   ]
  },
  "history": {
-  "totalRows": 1425,
+  "totalRows": 1426,
   "pageSize": 1000,
-  "asOfDate": "Dec 09 2026",
+  "asOfDate": "Dec 10 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/morningstar-smid-moat-etf-smot/downloads/fundhistoprices/)",
   "pageCount": 2,
   "pages": [
@@ -134,7 +134,7 @@
    "history/002.json"
   ]
  },
- "totalNetAssets": 288370000,
+ "totalNetAssets": 280540000,
  "categoryPath": "Equity > Moat Investing",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
@@ -171,16 +171,16 @@
   "grossValue": 0.49
  },
  "marketPrice": {
-  "display": "$41.05",
-  "value": 41.05,
-  "asOfDate": "Dec 09 2026"
+  "display": "$39.92",
+  "value": 39.92,
+  "asOfDate": "Dec 10 2026"
  },
  "yields": {
   "dividendYield": 1.29,
   "dividendYieldText": "1.29%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 1.21,
-  "indicatedYieldText": "1.21%",
+  "indicatedYield": 1.25,
+  "indicatedYieldText": "1.25%",
   "distributionYield": 1.29,
   "distributionYieldText": "1.29%",
   "yield12M": 1.42,

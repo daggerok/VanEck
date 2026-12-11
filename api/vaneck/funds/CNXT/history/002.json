@@ -2,7 +2,7 @@
  "ticker": "CNXT",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 3490,
+ "totalRows": 3491,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 15 2024",
+   "NAV": "24.1746",
+   "Close": "24.16",
+   "Volume": "2,954",
+   "Premium/Discount": "-0.02",
+   "Total Net Assets": "15,713,460.58",
+   "Index Level": "1,927.51"
+  },
   {
    "Date": "Mar 14 2024",
    "NAV": "24.1173",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.20",
    "Total Net Assets": "32,949,207.61",
    "Index Level": "2,489.55"
-  },
-  {
-   "Date": "Jun 23 2020",
-   "NAV": "35.0982",
-   "Close": "35.04",
-   "Volume": "26,814",
-   "Premium/Discount": "-0.06",
-   "Total Net Assets": "33,343,308.04",
-   "Index Level": "2,484.93"
   }
  ]
 }

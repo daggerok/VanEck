@@ -2,7 +2,7 @@
  "ticker": "HAP",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 4973,
+ "totalRows": 4974,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 15 2024",
+   "NAV": "49.0835",
+   "Close": "49.02",
+   "Volume": "3,894",
+   "Premium/Discount": "-0.06",
+   "Total Net Assets": "110,437,920.48",
+   "Index Level": "1,871.89"
+  },
   {
    "Date": "Mar 14 2024",
    "NAV": "48.9223",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.13",
    "Total Net Assets": "41,937,710.50",
    "Index Level": "1,021.46"
-  },
-  {
-   "Date": "Jun 23 2020",
-   "NAV": "30.8951",
-   "Close": "30.83",
-   "Volume": "1,488",
-   "Premium/Discount": "-0.06",
-   "Total Net Assets": "43,253,146.42",
-   "Index Level": "1,050.71"
   }
  ]
 }

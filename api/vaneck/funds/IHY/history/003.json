@@ -2,7 +2,7 @@
  "ticker": "IHY",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4069,
+ "totalRows": 4070,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 23 2020",
+   "NAV": "23.8804",
+   "Close": "23.88",
+   "Volume": "40,618",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "95,521,430.94",
+   "Index Level": "453.23"
+  },
   {
    "Date": "Jun 22 2020",
    "NAV": "23.7900",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.09",
    "Total Net Assets": "128,964,817.91",
    "Index Level": "369.35"
-  },
-  {
-   "Date": "Jul 01 2016",
-   "NAV": "23.8919",
-   "Close": "23.90",
-   "Volume": "53,251",
-   "Premium/Discount": "0.01",
-   "Total Net Assets": "129,016,443.51",
-   "Index Level": "369.49"
   }
  ]
 }

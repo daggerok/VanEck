@@ -2,7 +2,7 @@
  "ticker": "RSX",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 5315,
+ "totalRows": 5316,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 23 2020",
+   "NAV": "21.6380",
+   "Close": "21.59",
+   "Volume": "3,766,465",
+   "Premium/Discount": "-0.05",
+   "Total Net Assets": "1,026,724,465.99",
+   "Index Level": "748.19"
+  },
   {
    "Date": "Jun 22 2020",
    "NAV": "21.3778",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.10",
    "Total Net Assets": "1,701,632,553.72",
    "Index Level": "499.30"
-  },
-  {
-   "Date": "Jul 01 2016",
-   "NAV": "17.6068",
-   "Close": "17.68",
-   "Volume": "7,767,735",
-   "Premium/Discount": "0.07",
-   "Total Net Assets": "1,714,024,017.11",
-   "Index Level": "502.56"
   }
  ]
 }

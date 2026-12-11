@@ -9,28 +9,28 @@
  "ter": "0.14%",
  "terValue": 0.14,
  "nav": {
-  "display": "$25.47",
-  "value": 25.47,
-  "asOfDate": "Dec 09 2026"
+  "display": "$25.48",
+  "value": 25.48,
+  "asOfDate": "Dec 10 2026"
  },
- "navValue": 25.47,
+ "navValue": 25.48,
  "aum": {
   "display": "$3.91B",
-  "value": 3907520794.92,
-  "asOfDate": "Dec 09 2026",
+  "value": 3907956431.58,
+  "asOfDate": "Dec 10 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 3907520794.92,
- "asOfDate": "Dec 09 2026",
+ "aumValue": 3907956431.58,
+ "asOfDate": "Dec 10 2026",
  "inceptionDate": "Apr 25 2011",
  "exchange": "NYSE Arca",
- "closePrice": "$25.47",
- "closePriceValue": 25.47,
+ "closePrice": "$25.46",
+ "closePriceValue": 25.46,
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0
+  "display": "-0.02%",
+  "value": -0.02
  },
- "premiumDiscountValue": 0,
+ "premiumDiscountValue": -0.02,
  "distributions": {
   "frequency": "Monthly",
   "paymentsPerYear": 12,
@@ -981,9 +981,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 09 2026",
-   "ytd": 4.07,
-   "ytdText": "4.07%",
+   "asOfDate": "Dec 10 2026",
+   "ytd": 4.08,
+   "ytdText": "4.08%",
    "yr1": 4.84,
    "yr3": 5.76,
    "yr5": 4.89,
@@ -1001,7 +1001,7 @@
   }
  },
  "metrics": {
-  "ytd": 4.07,
+  "ytd": 4.08,
   "tr1y": 4.84,
   "tr3y": 18.28,
   "tr5y": 26.97,
@@ -1016,10 +1016,10 @@
   "distributionYieldText": "4.26%",
   "yield12M": 4.6,
   "yield12MText": "4.60%",
-  "secYield": 4.56,
-  "secYieldText": "4.56%",
+  "secYield": 4.57,
+  "secYieldText": "4.57%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-09",
+  "ytdAsOf": "2026-12-10",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -1027,7 +1027,7 @@
  "providerCategory": "Floating Rate",
  "terGross": "0.14%",
  "terGrossValue": 0.14,
- "netAssetsAsOf": "Dec 09 2026",
+ "netAssetsAsOf": "Dec 10 2026",
  "holdings": {
   "totalRows": 466,
   "pageSize": 250,
@@ -1040,9 +1040,9 @@
   ]
  },
  "history": {
-  "totalRows": 4306,
+  "totalRows": 4307,
   "pageSize": 1000,
-  "asOfDate": "Dec 09 2026",
+  "asOfDate": "Dec 10 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/ig-floating-rate-etf-fltr/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -1054,9 +1054,9 @@
   ]
  },
  "totalNetAssets": 3910000000,
- "secYield": 4.56,
- "secYieldValue": 4.56,
- "secYieldText": "4.56%",
+ "secYield": 4.57,
+ "secYieldValue": 4.57,
+ "secYieldText": "4.57%",
  "indexTicker": "MVFLTR",
  "indexName": "US Investment Grade Floating Rate Index",
  "categoryPath": "Income > Floating Rate",
@@ -1095,23 +1095,23 @@
   "grossValue": 0.14
  },
  "marketPrice": {
-  "display": "$25.47",
-  "value": 25.47,
-  "asOfDate": "Dec 09 2026"
+  "display": "$25.46",
+  "value": 25.46,
+  "asOfDate": "Dec 10 2026"
  },
  "yields": {
   "dividendYield": 4.26,
   "dividendYieldText": "4.26%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 4.48,
-  "indicatedYieldText": "4.48%",
+  "indicatedYield": 4.47,
+  "indicatedYieldText": "4.47%",
   "distributionYield": 4.26,
   "distributionYieldText": "4.26%",
   "yield12M": 4.6,
   "yield12MText": "4.60%",
   "distributionRate": null,
-  "secYield": 4.56,
-  "secYieldText": "4.56%",
+  "secYield": 4.57,
+  "secYieldText": "4.57%",
   "secYieldKind": "official VanEck fund page, server-rendered for this fund"
  }
 }
