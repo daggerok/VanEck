@@ -2,7 +2,7 @@
  "ticker": "MOO",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 5225,
+ "totalRows": 5226,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 16 2024",
+   "NAV": "73.1989",
+   "Close": "73.16",
+   "Volume": "",
+   "Premium/Discount": "-0.04",
+   "Total Net Assets": "808,847,952.09",
+   "Index Level": "3,823.19"
+  },
   {
    "Date": "Mar 15 2024",
    "NAV": "73.1989",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.04",
    "Total Net Assets": "538,373,774.62",
    "Index Level": "2,897.78"
-  },
-  {
-   "Date": "Jun 24 2020",
-   "NAV": "59.8159",
-   "Close": "59.96",
-   "Volume": "259,512",
-   "Premium/Discount": "0.14",
-   "Total Net Assets": "535,352,095.71",
-   "Index Level": "2,892.29"
   }
  ]
 }

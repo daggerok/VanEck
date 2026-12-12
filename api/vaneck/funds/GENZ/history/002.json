@@ -2,7 +2,7 @@
  "ticker": "GENZ",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 6898,
+ "totalRows": 6899,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 16 2024",
+   "NAV": "42.8370",
+   "Close": "42.68",
+   "Volume": "",
+   "Premium/Discount": "-0.16",
+   "Total Net Assets": "43,907,878.98",
+   "Index Level": "1,245.54"
+  },
   {
    "Date": "Mar 15 2024",
    "NAV": "42.8370",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.18",
    "Total Net Assets": "152,764,213.07",
    "Index Level": "1,481.76"
-  },
-  {
-   "Date": "Jun 20 2021",
-   "NAV": "52.8821",
-   "Close": "52.80",
-   "Volume": "",
-   "Premium/Discount": "-0.08",
-   "Total Net Assets": "149,392,048.97",
-   "Index Level": "1,459.03"
   }
  ]
 }

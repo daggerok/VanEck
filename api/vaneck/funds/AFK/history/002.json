@@ -2,7 +2,7 @@
  "ticker": "AFK",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 5010,
+ "totalRows": 5011,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 16 2024",
+   "NAV": "14.3156",
+   "Close": "13.95",
+   "Volume": "",
+   "Premium/Discount": "-0.37",
+   "Total Net Assets": "39,367,955.49",
+   "Index Level": "1,099.70"
+  },
   {
    "Date": "Mar 15 2024",
    "NAV": "14.3156",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.21",
    "Total Net Assets": "39,485,803.85",
    "Index Level": "971.14"
-  },
-  {
-   "Date": "Jun 24 2020",
-   "NAV": "16.4061",
-   "Close": "16.00",
-   "Volume": "9,741",
-   "Premium/Discount": "-0.40",
-   "Total Net Assets": "39,374,633.04",
-   "Index Level": "973.50"
   }
  ]
 }

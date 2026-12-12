@@ -2,7 +2,7 @@
  "ticker": "REMX",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4430,
+ "totalRows": 4431,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 24 2020",
+   "NAV": "33.8213",
+   "Close": "34.51",
+   "Volume": "439,885",
+   "Premium/Discount": "0.69",
+   "Total Net Assets": "95,544,693.22",
+   "Index Level": "246.08"
+  },
   {
    "Date": "Jun 23 2020",
    "NAV": "35.0459",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.38",
    "Total Net Assets": "40,112,432.20",
    "Index Level": "315.92"
-  },
-  {
-   "Date": "Jul 05 2016",
-   "NAV": "51.3635",
-   "Close": "51.30",
-   "Volume": "4,496",
-   "Premium/Discount": "-0.06",
-   "Total Net Assets": "39,806,036.94",
-   "Index Level": "316.31"
   }
  ]
 }

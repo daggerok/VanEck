@@ -2,7 +2,7 @@
  "ticker": "ISRA",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 3762,
+ "totalRows": 3763,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 24 2020",
+   "NAV": "32.9635",
+   "Close": "33.03",
+   "Volume": "1,799",
+   "Premium/Discount": "0.06",
+   "Total Net Assets": "56,037,889.53",
+   "Index Level": "426.01"
+  },
   {
    "Date": "Jun 23 2020",
    "NAV": "33.7524",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.03",
    "Total Net Assets": "38,413,856.99",
    "Index Level": "317.78"
-  },
-  {
-   "Date": "Jul 05 2016",
-   "NAV": "26.4106",
-   "Close": "26.38",
-   "Volume": "12,111",
-   "Premium/Discount": "-0.03",
-   "Total Net Assets": "38,295,303.27",
-   "Index Level": "317.53"
   }
  ]
 }

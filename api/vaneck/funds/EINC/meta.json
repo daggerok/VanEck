@@ -9,28 +9,28 @@
  "ter": "0.46%",
  "terValue": 0.46,
  "nav": {
-  "display": "$118.44",
-  "value": 118.44,
-  "asOfDate": "Dec 10 2026"
+  "display": "$114.59",
+  "value": 114.59,
+  "asOfDate": "Dec 11 2026"
  },
- "navValue": 118.44,
+ "navValue": 114.59,
  "aum": {
-  "display": "$87.61M",
-  "value": 87614930.43,
-  "asOfDate": "Dec 10 2026",
+  "display": "$84.77M",
+  "value": 84767168.8,
+  "asOfDate": "Dec 11 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 87614930.43,
- "asOfDate": "Dec 10 2026",
+ "aumValue": 84767168.8,
+ "asOfDate": "Dec 11 2026",
  "inceptionDate": "Mar 12 2012",
  "exchange": "NYSE Arca",
- "closePrice": "$118.52",
- "closePriceValue": 118.52,
+ "closePrice": "$114.65",
+ "closePriceValue": 114.65,
  "premiumDiscount": {
-  "display": "0.08%",
-  "value": 0.08
+  "display": "0.05%",
+  "value": 0.05
  },
- "premiumDiscountValue": 0.08,
+ "premiumDiscountValue": 0.05,
  "distributions": {
   "frequency": "Quarterly",
   "paymentsPerYear": 4,
@@ -341,9 +341,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 10 2026",
-   "ytd": 27.9,
-   "ytdText": "27.90%",
+   "asOfDate": "Dec 11 2026",
+   "ytd": 23.74,
+   "ytdText": "23.74%",
    "yr1": 24.24,
    "yr3": 23.57,
    "yr5": 21.62,
@@ -361,7 +361,7 @@
   }
  },
  "metrics": {
-  "ytd": 27.9,
+  "ytd": 23.74,
   "tr1y": 24.24,
   "tr3y": 88.7,
   "tr5y": 166.09,
@@ -376,10 +376,10 @@
   "distributionYieldText": "6.76%",
   "yield12M": 5.78,
   "yield12MText": "5.78%",
-  "secYield": 3.54,
-  "secYieldText": "3.54%",
+  "secYield": 3.58,
+  "secYieldText": "3.58%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-10",
+  "ytdAsOf": "2026-12-11",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -387,7 +387,7 @@
  "providerCategory": "Equity Income",
  "terGross": "0.46%",
  "terGrossValue": 0.46,
- "netAssetsAsOf": "Dec 10 2026",
+ "netAssetsAsOf": "Dec 11 2026",
  "holdings": {
   "totalRows": 33,
   "pageSize": 250,
@@ -399,9 +399,9 @@
   ]
  },
  "history": {
-  "totalRows": 4526,
+  "totalRows": 4527,
   "pageSize": 1000,
-  "asOfDate": "Dec 10 2026",
+  "asOfDate": "Dec 11 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/energy-income-etf-einc/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -412,10 +412,10 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 87610000,
- "secYield": 3.54,
- "secYieldValue": 3.54,
- "secYieldText": "3.54%",
+ "totalNetAssets": 84770000,
+ "secYield": 3.58,
+ "secYieldValue": 3.58,
+ "secYieldText": "3.58%",
  "indexTicker": "MVEINCTG",
  "indexName": "North America Energy Infrastructure Index",
  "categoryPath": "Income > Equity Income",
@@ -454,23 +454,23 @@
   "grossValue": 0.46
  },
  "marketPrice": {
-  "display": "$118.52",
-  "value": 118.52,
-  "asOfDate": "Dec 10 2026"
+  "display": "$114.65",
+  "value": 114.65,
+  "asOfDate": "Dec 11 2026"
  },
  "yields": {
   "dividendYield": 6.76,
   "dividendYieldText": "6.76%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 3.52,
-  "indicatedYieldText": "3.52%",
+  "indicatedYield": 3.64,
+  "indicatedYieldText": "3.64%",
   "distributionYield": 6.76,
   "distributionYieldText": "6.76%",
   "yield12M": 5.78,
   "yield12MText": "5.78%",
   "distributionRate": null,
-  "secYield": 3.54,
-  "secYieldText": "3.54%",
+  "secYield": 3.58,
+  "secYieldText": "3.58%",
   "secYieldKind": "official VanEck fund page, server-rendered for this fund"
  }
 }

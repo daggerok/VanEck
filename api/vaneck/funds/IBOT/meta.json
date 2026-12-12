@@ -9,28 +9,28 @@
  "ter": "0.47%",
  "terValue": 0.47,
  "nav": {
-  "display": "$55.01",
-  "value": 55.01,
-  "asOfDate": "Dec 10 2026"
+  "display": "$55.70",
+  "value": 55.7,
+  "asOfDate": "Dec 11 2026"
  },
- "navValue": 55.01,
+ "navValue": 55.7,
  "aum": {
-  "display": "$99.03M",
-  "value": 99025811.79,
-  "asOfDate": "Dec 10 2026",
+  "display": "$100.27M",
+  "value": 100267089.98,
+  "asOfDate": "Dec 11 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 99025811.79,
- "asOfDate": "Dec 10 2026",
+ "aumValue": 100267089.98,
+ "asOfDate": "Dec 11 2026",
  "inceptionDate": "Apr 05 2023",
  "exchange": "NASDAQ",
- "closePrice": "$55.07",
- "closePriceValue": 55.07,
+ "closePrice": "$55.70",
+ "closePriceValue": 55.7,
  "premiumDiscount": {
-  "display": "0.06%",
-  "value": 0.06
+  "display": "-0.01%",
+  "value": -0.01
  },
- "premiumDiscountValue": 0.06,
+ "premiumDiscountValue": -0.01,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -61,9 +61,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 10 2026",
-   "ytd": 4.82,
-   "ytdText": "4.82%",
+   "asOfDate": "Dec 11 2026",
+   "ytd": 6.14,
+   "ytdText": "6.14%",
    "yr1": 12.22,
    "yr3": 17.69,
    "yr5": null,
@@ -81,7 +81,7 @@
   }
  },
  "metrics": {
-  "ytd": 4.82,
+  "ytd": 6.14,
   "tr1y": 12.22,
   "tr3y": 63.02,
   "tr5y": null,
@@ -99,7 +99,7 @@
   "secYield": 0.63,
   "secYieldText": "0.63%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-10",
+  "ytdAsOf": "2026-12-11",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -107,7 +107,7 @@
  "providerCategory": "Equity Thematic",
  "terGross": "0.47%",
  "terGrossValue": 0.47,
- "netAssetsAsOf": "Dec 10 2026",
+ "netAssetsAsOf": "Dec 11 2026",
  "holdings": {
   "totalRows": 70,
   "pageSize": 250,
@@ -119,9 +119,9 @@
   ]
  },
  "history": {
-  "totalRows": 1300,
+  "totalRows": 1301,
   "pageSize": 1000,
-  "asOfDate": "Dec 10 2026",
+  "asOfDate": "Dec 11 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/robotics-etf-ibot/downloads/fundhistoprices/)",
   "pageCount": 2,
   "pages": [
@@ -129,7 +129,7 @@
    "history/002.json"
   ]
  },
- "totalNetAssets": 99030000,
+ "totalNetAssets": 100270000,
  "categoryPath": "Equity > Equity Thematic",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
@@ -166,9 +166,9 @@
   "grossValue": 0.47
  },
  "marketPrice": {
-  "display": "$55.07",
-  "value": 55.07,
-  "asOfDate": "Dec 10 2026"
+  "display": "$55.70",
+  "value": 55.7,
+  "asOfDate": "Dec 11 2026"
  },
  "yields": {
   "dividendYield": 0.32,

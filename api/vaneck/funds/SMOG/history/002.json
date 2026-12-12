@@ -2,7 +2,7 @@
  "ticker": "SMOG",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 5309,
+ "totalRows": 5310,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 16 2024",
+   "NAV": "96.8734",
+   "Close": "96.54",
+   "Volume": "",
+   "Premium/Discount": "-0.34",
+   "Total Net Assets": "138,848,374.26",
+   "Index Level": "2,276.31"
+  },
   {
    "Date": "Mar 15 2024",
    "NAV": "96.8734",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.11",
    "Total Net Assets": "110,120,058.34",
    "Index Level": "1,775.60"
-  },
-  {
-   "Date": "Jun 24 2020",
-   "NAV": "78.6874",
-   "Close": "78.70",
-   "Volume": "3,420",
-   "Premium/Discount": "0.01",
-   "Total Net Assets": "108,848,166.27",
-   "Index Level": "1,760.11"
   }
  ]
 }

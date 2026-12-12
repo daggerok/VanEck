@@ -2,7 +2,7 @@
  "ticker": "MOO",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 5225,
+ "totalRows": 5226,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 05 2016",
+   "NAV": "47.1984",
+   "Close": "47.19",
+   "Volume": "56,588",
+   "Premium/Discount": "-0.01",
+   "Total Net Assets": "840,131,187.35",
+   "Index Level": "2,138.93"
+  },
   {
    "Date": "Jul 01 2016",
    "NAV": "47.9791",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.11",
    "Total Net Assets": "5,335,802,792.32",
    "Index Level": "2,004.20"
-  },
-  {
-   "Date": "Jul 12 2012",
-   "NAV": "48.6668",
-   "Close": "48.83",
-   "Volume": "894,551",
-   "Premium/Discount": "0.16",
-   "Total Net Assets": "5,282,777,750.91",
-   "Index Level": "1,988.67"
   }
  ]
 }

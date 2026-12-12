@@ -2,7 +2,7 @@
  "ticker": "HYD",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4866,
+ "totalRows": 4867,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 24 2020",
+   "NAV": "58.9636",
+   "Close": "58.95",
+   "Volume": "245,940",
+   "Premium/Discount": "-0.01",
+   "Total Net Assets": "2,747,489,920.31",
+   "Index Level": "173.30"
+  },
   {
    "Date": "Jun 23 2020",
    "NAV": "58.9871",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.06",
    "Total Net Assets": "2,136,329,391.86",
    "Index Level": "148.76"
-  },
-  {
-   "Date": "Jul 05 2016",
-   "NAV": "64.4678",
-   "Close": "64.44",
-   "Volume": "264,071",
-   "Premium/Discount": "-0.03",
-   "Total Net Assets": "2,127,438,807.12",
-   "Index Level": "148.59"
   }
  ]
 }
