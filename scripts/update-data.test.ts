@@ -714,13 +714,13 @@ describe("pipeline", () => {
     const box = sandbox();
     const lines: string[] = [];
     expect(await box.run({ TICKERS: "GDX SMH" }, { lines })).toBeNull();
-    expect(lines.filter((line) => line.startsWith("[ catalog  ] "))).toEqual(["[ catalog  ] 91 VanEck ETFs (official VanEck ETF Guide, AUM as of 06/30/2026)"]);
+    expect(lines.filter((line) => line.startsWith("[ catalog   ] "))).toEqual(["[ catalog   ] 91 VanEck ETFs (official VanEck ETF Guide, AUM as of 06/30/2026)"]);
     expect(lines.some((line) => line === "")).toBe(false);
     const funds = lines.filter((line) => /^\[ +\d+\/2 +\] /.test(line));
     expect(funds).toHaveLength(2);
     for (const line of funds) expect(line).not.toMatch(/(?:div|sec)=-?\d+\.\d{3,}|(?:div|sec)=[^ ]*%/);
-    expect(lines.at(-2)).toMatch(/^\[ done {5}\] 2 funds: 2 updated, 0 unchanged, 0 kept, 0 skipped, 0 failed in \d+\.\ds$/);
-    expect(lines.at(-1)).toMatch(/^\[ done {5}\] counts: 91 funds \/ \d[\d,]* holdings rows \/ \d[\d,]* history rows$/);
+    expect(lines.at(-2)).toMatch(/^\[ done {6}\] 2 funds: 2 updated, 0 unchanged, 0 kept, 0 skipped, 0 failed in \d+\.\ds$/);
+    expect(lines.at(-1)).toMatch(/^\[ done {6}\] counts: 91 funds \/ \d[\d,]* holdings rows \/ \d[\d,]* history rows$/);
   });
 
   test("a young fund keeps null horizons; the page's cumulative since-inception of a days-old fund is no siAnn", async () => {

@@ -12,6 +12,19 @@ const outputClean = (value: unknown): string => String(value ?? 'null').replace(
 /** Presentation only: per-fund retry and fallback notices are printed when VERBOSE is enabled. */
 const outputVerbose = (): boolean => /^(1|true|yes|on)$/i.test((globalThis as any).process?.env?.VERBOSE ?? '');
 function outputNote(message: string): void { if (outputVerbose()) console.warn(message); }
+/** Presentation only: run as the main script (not for --help), every console line starts with the repo column `[<repo>] `,
+ *  so a repo run alone prints the same columns as the workspace runs, where only `[hub]` comes in front (owner 2026-12-14).
+ *  OUTPUT_REPO_WIDTH is the longest repo name of the hub updaters (Northern-Trust), etf-std blocks.test.ts keeps it so. */
+const OUTPUT_REPO_WIDTH = 14;
+function outputPrefixConsole(repo: string): void {
+  const column = `[${repo.padEnd(OUTPUT_REPO_WIDTH)}] `;
+  const format: (...args: any[]) => string = require('node:util').format;
+  (['log', 'info', 'warn', 'error'] as const).forEach((level) => {
+    const write = console[level].bind(console);
+    console[level] = (...args: any[]) => write(format(...args).split('\n').map((line) => (line ? column + line : column.trimEnd())).join('\n'));
+  });
+}
+if (typeof require !== 'undefined' && require.main === module && !process.argv.slice(2).some((arg) => ['-h', '--help', 'help'].includes(arg))) outputPrefixConsole(String(__dirname).split(/[\\/]/).slice(-2, -1)[0] ?? '');
 /** Names are the canonical environment knobs, not internal parser properties. */
 function outputConfigEntries(config: Record<string, any>): [string, string][] {
   const values = new Map<string, string>();
@@ -48,7 +61,7 @@ function outputConfigValue(key: string, value: string): string {
 }
 function outputPrintConfig(brand: string, config: Record<string, any>): void {
   const entries: [string, string][] = [...outputConfigEntries(config), ['VERBOSE', String(outputVerbose())]];
-  console.log(`[ config   ] ${brand} updater:\n${entries.map(([key, value]) => `              ${key}=${outputConfigValue(key, value)}`).join('\n')}`);
+  console.log(`[ config    ] ${brand} updater:\n${entries.map(([key, value]) => `               ${key}=${outputConfigValue(key, value)}`).join('\n')}`);
 }
 function outputHasOutputFilters(config: Record<string, any>): boolean {
   return outputConfigEntries(config).some(([name, value]) =>
@@ -56,7 +69,7 @@ function outputHasOutputFilters(config: Record<string, any>): boolean {
     !['', ':', 'null', 'all'].includes(value));
 }
 function outputPrintFilter(selected: number, total: number, deferred = false): void {
-  console.log(`[ filter   ] ${selected} of ${total} funds ${deferred ? 'selected for evaluation (data-dependent filters applied per fund)' : 'pass filters'}`);
+  console.log(`[ filter    ] ${selected} of ${total} funds ${deferred ? 'selected for evaluation (data-dependent filters applied per fund)' : 'pass filters'}`);
 }
 function outputStable(value: any): any {
   if (Array.isArray(value)) return value.map(outputStable);
@@ -131,7 +144,7 @@ function outputFundLine(index: number, total: number, ticker: string, status: st
     field('sec', outputPercent(data.secYield ?? data.yields?.secYield ?? metrics.secYield)),
     field('wp', data.workplaceRaw),
   ].filter(part => part !== '').join(' ');
-  return `[ ${`${String(index).padStart(width)}/${total}`.padEnd(8)} ] ${outputClean(ticker).padEnd(5)} ${status.padEnd(9)}${detail ? ` ${detail}` : ''}${reason ? ` reason=${outputClean(reason)}` : ''}`;
+  return `[ ${`${String(index).padStart(width)}/${total}`.padEnd(9)} ] ${outputClean(ticker).padEnd(6)} ${status.padEnd(9)}${detail ? ` ${detail}` : ''}${reason ? ` reason=${outputClean(reason)}` : ''}`;
 }
 function outputCreateReporter(root: URL | string, total: number) {
   let completed = 0;
@@ -148,13 +161,13 @@ function outputCreateReporter(root: URL | string, total: number) {
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
       const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
-      return `[ done     ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
+      return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
 }
 /** Second [ done ] line: published totals. */
 function outputCounts(funds: number, holdings: number, history: number): string {
-  return `[ done     ] counts: ${funds.toLocaleString('en-US')} funds / ${holdings.toLocaleString('en-US')} holdings rows / ${history.toLocaleString('en-US')} history rows`;
+  return `[ done      ] counts: ${funds.toLocaleString('en-US')} funds / ${holdings.toLocaleString('en-US')} holdings rows / ${history.toLocaleString('en-US')} history rows`;
 }
 
 /**
@@ -1216,7 +1229,7 @@ export function installSystemCa(mode: string, reexec: () => never = reexecWithSy
     try { return await realFetch(...args); }
     catch (error) {
       if (!isCertError(error)) throw error;
-      console.error('[ notice   ] TLS certificate not trusted; restarting once with --use-system-ca');
+      console.error('[ notice    ] TLS certificate not trusted; restarting once with --use-system-ca');
       return reexec();
     }
   }) as typeof fetch;
@@ -1479,13 +1492,13 @@ export async function fetchWithRetry(
       // retried like a 429 (bounded) rather than treated as "not found".
       if (response.ok || (!RETRY_STATUS.has(response.status) && response.status !== 403)) return response;
       if (attempt >= config.maxRetries) return response;
-      outputNote(`[ ${'retry'.padEnd(8)} ] ${label}: HTTP ${response.status} (retry ${attempt + 1}/${config.maxRetries})`);
+      outputNote(`[ ${'retry'.padEnd(9)} ] ${label}: HTTP ${response.status} (retry ${attempt + 1}/${config.maxRetries})`);
     } catch (error) {
       const msg = errorMessage(error);
       const isRedirectLoop = /redirect(ed)? too many times/i.test(msg);
       const isNetwork = isRedirectLoop || isTimeoutError(error) || /fetch failed|network|ECONNRESET|ETIMEDOUT|Client network socket disconnected/i.test(msg);
       if (attempt >= config.maxRetries || (!isNetwork && !isRedirectLoop)) throw error;
-      outputNote(`[ ${'retry'.padEnd(8)} ] ${label}: ${msg} (retry ${attempt + 1}/${config.maxRetries})`);
+      outputNote(`[ ${'retry'.padEnd(9)} ] ${label}: ${msg} (retry ${attempt + 1}/${config.maxRetries})`);
       if (isRedirectLoop && isVanEck && attempt < config.maxRetries) {
         // For VanEck a loop is usually a transient WAF hiccup; back off and retry the whole jar
         await sleep(8000 * (attempt + 1));
@@ -1531,7 +1544,7 @@ async function fetchBody<T>(
       return await read(response);
     } catch (error) {
       if (!isTimeoutError(error) || attempt >= config.maxRetries) throw error;
-      outputNote(`[ ${'retry'.padEnd(8)} ] ${label}: body timed out (retry ${attempt + 1}/${config.maxRetries})`);
+      outputNote(`[ ${'retry'.padEnd(9)} ] ${label}: body timed out (retry ${attempt + 1}/${config.maxRetries})`);
     }
   }
 }
@@ -1585,7 +1598,7 @@ async function fetchYahooChartJson(ticker: string, config: UpdaterConfig): Promi
     if (full && Array.isArray(bars) && bars.length) fundChartTexts.set(ticker, text);
     return json;
   } catch (error) {
-    outputNote(`[ ${'chart'.padEnd(8)} ] ${ticker}: Yahoo chart unavailable (${errorMessage(error)})`);
+    outputNote(`[ ${'chart'.padEnd(9)} ] ${ticker}: Yahoo chart unavailable (${errorMessage(error)})`);
     return null;
   }
 }
@@ -1683,7 +1696,7 @@ async function fetchNasdaqExchanges(config: UpdaterConfig): Promise<Map<string, 
     // authoritative over the consolidated tape's duplicate row.
     return nasdaqExchangeCache;
   } catch (error) {
-    outputNote(`[ ${'exchange'.padEnd(8)} ] Nasdaq symbol directory unavailable (${errorMessage(error)}); exchange falls back to Yahoo`);
+    outputNote(`[ ${'exchange'.padEnd(9)} ] Nasdaq symbol directory unavailable (${errorMessage(error)}); exchange falls back to Yahoo`);
     return null;
   }
 }
@@ -1808,7 +1821,7 @@ async function fetchVanEckPerformance(
     const json = JSON.parse(await fetchText(url, { ...browserHeaders(), Accept: 'application/json' }, config, `${ticker} performance`));
     return parseVanEckPerformance(json);
   } catch (error) {
-    outputNote(`[ ${'perf'.padEnd(8)} ] ${ticker}: performance history unavailable (${errorMessage(error)})`);
+    outputNote(`[ ${'perf'.padEnd(9)} ] ${ticker}: performance history unavailable (${errorMessage(error)})`);
     throw error;
   }
 }
@@ -1846,7 +1859,7 @@ async function fetchVanEckDistributions(
     const json = JSON.parse(await fetchText(url, { ...browserHeaders(), Accept: 'application/json' }, config, `${ticker} distributions`));
     return parseVanEckDistributions(json);
   } catch (error) {
-    outputNote(`[ ${'distrib'.padEnd(8)} ] ${ticker}: VanEck distributions unavailable (${errorMessage(error)})`);
+    outputNote(`[ ${'distrib'.padEnd(9)} ] ${ticker}: VanEck distributions unavailable (${errorMessage(error)})`);
     return null;
   }
 }
@@ -2967,7 +2980,7 @@ async function fetchNportHoldings(ticker: string, config: UpdaterConfig): Promis
   try {
     const ref = (await loadFundTickerTable(config)).get(ticker);
     if (!ref) {
-      outputNote(`[ ${'edgar'.padEnd(8)} ] ${ticker}: not in the SEC fund ticker table`);
+      outputNote(`[ ${'edgar'.padEnd(9)} ] ${ticker}: not in the SEC fund ticker table`);
       return null;
     }
     const published = await publishedHoldings(ticker);
@@ -2976,18 +2989,18 @@ async function fetchNportHoldings(ticker: string, config: UpdaterConfig): Promis
     const fromNport = /^SEC EDGAR Form N-PORT-P /.test(String(published?.source ?? ''));
     const read = await readNportHoldings({ ticker, cik: ref.cik, seriesId: ref.seriesId }, fromNport ? { rows: 0 } : { asOf: publishedAsOf, rows: publishedRows }, (url, label) => secText(url, config, label), { cache: secState.reader });
     if ('problem' in read) {
-      outputNote(`[ ${'edgar'.padEnd(8)} ] ${read.problem}`);
+      outputNote(`[ ${'edgar'.padEnd(9)} ] ${read.problem}`);
       return null;
     }
     const source = `SEC EDGAR Form N-PORT-P (accession ${read.candidate.accession}, report period ${read.filing.repPdDate})`;
     if (fromNport && source !== published?.source && !nportIsFresh(read.filing.repPdDate, publishedAsOf, publishedRows)) {
-      outputNote(`[ ${'edgar'.padEnd(8)} ] ${ticker}: N-PORT ${read.filing.repPdDate || 'undated'} is not newer than the published holdings (${String(published?.asOfDate ?? '—')}); not used`);
+      outputNote(`[ ${'edgar'.padEnd(9)} ] ${ticker}: N-PORT ${read.filing.repPdDate || 'undated'} is not newer than the published holdings (${String(published?.asOfDate ?? '—')}); not used`);
       return null;
     }
     const rows = nportHoldingRows(read.filing, nportTickers(read.filing.positions, await loadCompanyNames(config), await loadUsListings((url, label) => fetchText(url, secHeaders(config), config, label))));
     return { asOfDate: isoToVanEckDate(read.filing.repPdDate), rows, source };
   } catch (error) {
-    outputNote(`[ ${'edgar'.padEnd(8)} ] ${ticker}: N-PORT fallback unavailable (${errorMessage(error)})`);
+    outputNote(`[ ${'edgar'.padEnd(9)} ] ${ticker}: N-PORT fallback unavailable (${errorMessage(error)})`);
     return null;
   }
 }
@@ -3061,7 +3074,7 @@ export async function updateFund(
       const html = await fetchText(vaneckFundPageUrl(ticker), browserHeaders(), config, `${ticker} fund page`);
       parsedPage = parseVanEckFundPage(html, vaneckFundPageUrl(ticker));
     } catch (error) {
-      outputNote(`[ ${'product'.padEnd(8)} ] ${ticker}: fund page unavailable (${errorMessage(error)})`);
+      outputNote(`[ ${'product'.padEnd(9)} ] ${ticker}: fund page unavailable (${errorMessage(error)})`);
       failedSources.push('fund page');
     }
   }
@@ -3089,7 +3102,7 @@ export async function updateFund(
         holdings = parseVanEckHoldingsXlsx(await fetchBytes(legacyUrl, browserHeaders(), config, `${ticker} holdings (legacy)`));
         source.holdingsDownload = legacyUrl;
       } catch (legacyError) {
-        outputNote(`[ ${'holdings'.padEnd(8)} ] ${ticker}: holdings unavailable (${errorMessage(error)}; legacy: ${errorMessage(legacyError)})`);
+        outputNote(`[ ${'holdings'.padEnd(9)} ] ${ticker}: holdings unavailable (${errorMessage(error)}; legacy: ${errorMessage(legacyError)})`);
         // A physical metal trust (OUNZ) holds bullion, not securities: its
         // holdings download answers an empty 200. That is an honest absence
         // only while the fund never published holdings; otherwise the
@@ -3141,10 +3154,10 @@ export async function updateFund(
       if (published) throw new Error(`${ticker} NAV history: no rows in the download (${published} published)`);
       history = parsed;
     } catch (error) {
-      outputNote(`[ ${'history'.padEnd(8)} ] ${ticker}: NAV history unavailable (${errorMessage(error)})`);
+      outputNote(`[ ${'history'.padEnd(9)} ] ${ticker}: NAV history unavailable (${errorMessage(error)})`);
       if (!isNotFound(error)) {
         if (tooNewForHistory(entry.inceptionDate, new Date().toISOString().slice(0, 10), await publishedRowCount(ticker, 'history'))) {
-          outputNote(`[ ${'history'.padEnd(8)} ] ${ticker}: launched ${entry.inceptionDate}, no NAV history at VanEck yet - published without it`);
+          outputNote(`[ ${'history'.padEnd(9)} ] ${ticker}: launched ${entry.inceptionDate}, no NAV history at VanEck yet - published without it`);
         } else failedSources.push('NAV history');
       }
     }
@@ -3264,7 +3277,7 @@ export async function updateFund(
   if (liveVanEck && parsedPage && !performance && !failedSources.includes('performance')
     && ['tr1y', 'cagr3y', 'cagr5y', 'cagr10y', 'siAnn'].every((key) => metrics[key] === null || metrics[key] === undefined)
     && publishedHasTenors(await publishedMeta(ticker))) {
-    outputNote(`[ ${'perf'.padEnd(8)} ] ${ticker}: ${parsedPage.pageId && parsedPage.performanceBlockId ? 'performance block has no NAV row' : 'fund page has no performance block id'}; published returns kept`);
+    outputNote(`[ ${'perf'.padEnd(9)} ] ${ticker}: ${parsedPage.pageId && parsedPage.performanceBlockId ? 'performance block has no NAV row' : 'fund page has no performance block id'}; published returns kept`);
     failedSources.push('performance');
   }
   // 30-Day SEC Yield: the server-rendered fund-page stat wins when present;
@@ -3470,7 +3483,7 @@ export async function main(argv: string[] = process.argv.slice(2), env: Record<s
   const scope = filterScope(config);
   const cursor = config.maxFetches > 0 ? await readCursor(scope) : null;
   const candidates = selectCandidates(VAN_ECK_SEED, config, cursor);
-  console.log(`[ catalog  ] ${VAN_ECK_SEED.length} VanEck ETFs (official VanEck ETF Guide, AUM as of ${AUM_AS_OF_GUIDE})`);
+  console.log(`[ catalog   ] ${VAN_ECK_SEED.length} VanEck ETFs (official VanEck ETF Guide, AUM as of ${AUM_AS_OF_GUIDE})`);
   outputPrintFilter(candidates.length, VAN_ECK_SEED.length, outputHasOutputFilters(config));
   const output = outputCreateReporter(API_ROOT, candidates.length);
   if (cursor) console.log(`Resuming after cursor ${cursor}.`);
@@ -3527,7 +3540,7 @@ export async function main(argv: string[] = process.argv.slice(2), env: Record<s
     fundChartTexts.delete(ticker);
     return seen !== undefined ? Promise.resolve(seen) : fetchText(url, yahooHeaders(), config, `${ticker} Yahoo swing chart`);
   };
-  const benchmarks = config.skipYahoo || pastDeadline ? {} : await benchmarkLoad(chartFetch, (ticker, error) => outputNote(`[ bench    ] ${ticker}: ${errorMessage(error)}; published ${ticker} benchmark metrics kept`));
+  const benchmarks = config.skipYahoo || pastDeadline ? {} : await benchmarkLoad(chartFetch, (ticker, error) => outputNote(`[ bench     ] ${ticker}: ${errorMessage(error)}; published ${ticker} benchmark metrics kept`));
   const candleRows = candlesTap(chartFetch);
   const rangeRows = priceRangesTap(candleRows.fetchChart);
   const dividendCharts = dividendsTap(rangeRows.fetchChart);
@@ -3535,13 +3548,13 @@ export async function main(argv: string[] = process.argv.slice(2), env: Record<s
   const funds = await withBenchmark(API_ROOT, await withDividends(API_ROOT, await withSwing(API_ROOT, await withRange52w(API_ROOT, markClosedFunds(Object.values(previous).map(withReturnsMeta).map(withDataFile).sort((a, b) => String(a.ticker).localeCompare(String(b.ticker))), CLOSED_FUNDS)), {
     fetchChart: benchRows.fetchChart,
     tickers: config.skipYahoo || pastDeadline ? [] : Array.from(byTicker.keys()), previous: previousRows, concurrency: config.concurrency,
-    onError: (ticker, error) => outputNote(`[ swing    ] ${ticker}: ${errorMessage(error)}; published swing metrics kept`),
+    onError: (ticker, error) => outputNote(`[ swing     ] ${ticker}: ${errorMessage(error)}; published swing metrics kept`),
   }), {
     charts: dividendCharts.seen, previous: previousRows,
-    onError: (ticker, error) => outputNote(`[ dividend ] ${ticker}: ${errorMessage(error)}; published dividend metrics kept`),
+    onError: (ticker, error) => outputNote(`[ dividend  ] ${ticker}: ${errorMessage(error)}; published dividend metrics kept`),
   }), {
     rows: config.skipYahoo || pastDeadline ? {} : benchRows.seen, previous: previousRows,
-    onError: (ticker, error) => outputNote(`[ bench    ] ${ticker}: ${errorMessage(error)}; published benchmark metrics kept`),
+    onError: (ticker, error) => outputNote(`[ bench     ] ${ticker}: ${errorMessage(error)}; published benchmark metrics kept`),
   });
   const counts = {
     funds: funds.length,
@@ -3577,8 +3590,8 @@ export async function main(argv: string[] = process.argv.slice(2), env: Record<s
   if (!indexUnchanged) {
     await writeFileAtomic(indexFile, serialize({ ...index, generatedAt: new Date().toISOString().replace(/\.\d{3}Z$/, 'Z') }));
   }
-  await writePriceRanges(API_ROOT, funds, { rows: config.skipYahoo || pastDeadline ? {} : rangeRows.seen, onError: (ticker, error) => outputNote(`[ ranges   ] ${ticker}: ${errorMessage(error)}; published price ranges kept`) });
-  await writeCandles(API_ROOT, funds, { rows: config.skipYahoo || pastDeadline ? {} : candleRows.seen, onError: (ticker, error) => outputNote(`[ candles  ] ${ticker}: ${errorMessage(error)}; published candles kept`) });
+  await writePriceRanges(API_ROOT, funds, { rows: config.skipYahoo || pastDeadline ? {} : rangeRows.seen, onError: (ticker, error) => outputNote(`[ ranges    ] ${ticker}: ${errorMessage(error)}; published price ranges kept`) });
+  await writeCandles(API_ROOT, funds, { rows: config.skipYahoo || pastDeadline ? {} : candleRows.seen, onError: (ticker, error) => outputNote(`[ candles   ] ${ticker}: ${errorMessage(error)}; published candles kept`) });
   // Q28: a fund is announced on its first successful publish (a catalog-only row is not published), new catalog-only rows as pending
   const newFunds = newFundsLines(newFundsReport(previousRows, funds));
   for (const line of newFunds) console.log(line);
@@ -3713,7 +3726,7 @@ export function withoutClosedFunds<T>(queue: ReadonlyArray<T>, tickerOf: (item: 
     if (closedFund(list, tickerOf(queue[i]))) closed.push(tickerOf(queue[i]));
     else open.push(queue[i]);
   }
-  if (closed.length) console.log(`[ closed   ] ${closed.join(', ')}: closed by the issuer, published data kept`);
+  if (closed.length) console.log(`[ closed    ] ${closed.join(', ')}: closed by the issuer, published data kept`);
   return open;
 }
 // </holdings-guard>
@@ -5524,7 +5537,7 @@ export type DividendsOptions = {
  * - Tap mode (`charts`): a fund with a complete chart gets fresh keys, an incomplete chart is reported and keeps the published keys
  * - Own-request mode (`fetchChart`): one swingChartUrl request per fund of `tickers`, oldest refresh first (dividendQueueOrder over
  *   the published ranges.json and candles.json of `feedRoot`), until the soft deadline (`deadlineAt`, at least dividendMinBudgetMs());
- *   funds left unread keep their published keys and are named in one `[ dividend ]` budget line through `log`
+ *   funds left unread keep their published keys and are named in one `[ dividend  ]` budget line through `log`
  * - A failed source never changes a published fund (`previous`, else the row's own keys); a row without `dataFile` gets
  *   dividendsEmpty(); a row without a `metrics` object is left as it is
  */
@@ -5595,7 +5608,7 @@ export async function withDividends<T>(feedRoot: URL | string, funds: T[], optio
     await Promise.all(workers);
     if (spent) {
       const left = queue.slice(next).map((i) => tickerOf(rows[i]));
-      const line = `[ ${'dividend'.padEnd(8)} ] budget of ${Math.round(budget / 1000)} s reached: ${left.length} of ${queue.length} funds not read this run (oldest refresh first next run), their published dividend metrics and chart data kept: ${left.slice(0, 10).join(', ')}${left.length > 10 ? ` and ${left.length - 10} more` : ''}`;
+      const line = `[ ${'dividend'.padEnd(9)} ] budget of ${Math.round(budget / 1000)} s reached: ${left.length} of ${queue.length} funds not read this run (oldest refresh first next run), their published dividend metrics and chart data kept: ${left.slice(0, 10).join(', ')}${left.length > 10 ? ` and ${left.length - 10} more` : ''}`;
       (opts.log || ((text: string) => console.warn(text)))(line);
     }
   }
@@ -6510,7 +6523,7 @@ export function guardSecContact(fetchImpl: typeof fetch, log: (line: string) => 
     if (agent !== null ? agent.trim() : !sec) return fetchImpl(input, init);
     if (local === null) local = fallback().trim();
     if (sec && !local) {
-      if (!noticed) { noticed = true; log(`[ notice   ] ${secContactMissingText()}`); }
+      if (!noticed) { noticed = true; log(`[ notice    ] ${secContactMissingText()}`); }
       throw new Error(secContactMissingText());
     }
     headers.set('User-Agent', local || secContactGenericUaText());
