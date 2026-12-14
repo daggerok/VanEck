@@ -2,7 +2,7 @@
  "ticker": "SMB",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 5104,
+ "totalRows": 5107,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 24 2020",
+   "NAV": "17.9860",
+   "Close": "17.98",
+   "Volume": "41,852",
+   "Premium/Discount": "-0.01",
+   "Total Net Assets": "208,637,390.92",
+   "Index Level": "121.35"
+  },
+  {
+   "Date": "Jun 23 2020",
+   "NAV": "17.9837",
+   "Close": "18.01",
+   "Volume": "63,891",
+   "Premium/Discount": "0.03",
+   "Total Net Assets": "208,610,974.64",
+   "Index Level": "121.34"
+  },
+  {
+   "Date": "Jun 22 2020",
+   "NAV": "17.9817",
+   "Close": "17.92",
+   "Volume": "127,821",
+   "Premium/Discount": "-0.06",
+   "Total Net Assets": "208,587,965.69",
+   "Index Level": "121.30"
+  },
   {
    "Date": "Jun 19 2020",
    "NAV": "17.9779",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.03",
    "Total Net Assets": "264,763,126.95",
    "Index Level": "111.85"
-  },
-  {
-   "Date": "Jul 05 2016",
-   "NAV": "17.7106",
-   "Close": "17.74",
-   "Volume": "28,169",
-   "Premium/Discount": "0.03",
-   "Total Net Assets": "264,773,103.44",
-   "Index Level": "111.84"
-  },
-  {
-   "Date": "Jul 01 2016",
-   "NAV": "17.7003",
-   "Close": "17.74",
-   "Volume": "42,224",
-   "Premium/Discount": "0.04",
-   "Total Net Assets": "264,619,848.86",
-   "Index Level": "111.75"
-  },
-  {
-   "Date": "Jun 30 2016",
-   "NAV": "17.7137",
-   "Close": "17.73",
-   "Volume": "61,517",
-   "Premium/Discount": "0.02",
-   "Total Net Assets": "264,819,131.19",
-   "Index Level": "111.72"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "REMX",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4428,
+ "totalRows": 4431,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 24 2020",
+   "NAV": "33.8213",
+   "Close": "34.51",
+   "Volume": "439,885",
+   "Premium/Discount": "0.69",
+   "Total Net Assets": "95,544,693.22",
+   "Index Level": "246.08"
+  },
+  {
+   "Date": "Jun 23 2020",
+   "NAV": "35.0459",
+   "Close": "34.62",
+   "Volume": "35,673",
+   "Premium/Discount": "-0.43",
+   "Total Net Assets": "99,004,297.37",
+   "Index Level": "251.60"
+  },
+  {
+   "Date": "Jun 22 2020",
+   "NAV": "35.0884",
+   "Close": "34.74",
+   "Volume": "25,746",
+   "Premium/Discount": "-0.35",
+   "Total Net Assets": "99,124,313.37",
+   "Index Level": "250.74"
+  },
   {
    "Date": "Jun 19 2020",
    "NAV": "34.7320",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.38",
    "Total Net Assets": "40,112,432.20",
    "Index Level": "315.92"
-  },
-  {
-   "Date": "Jul 05 2016",
-   "NAV": "51.3635",
-   "Close": "51.30",
-   "Volume": "4,496",
-   "Premium/Discount": "-0.06",
-   "Total Net Assets": "39,806,036.94",
-   "Index Level": "316.31"
-  },
-  {
-   "Date": "Jul 01 2016",
-   "NAV": "50.0437",
-   "Close": "49.95",
-   "Volume": "9,328",
-   "Premium/Discount": "-0.09",
-   "Total Net Assets": "38,783,211.73",
-   "Index Level": "305.98"
-  },
-  {
-   "Date": "Jun 30 2016",
-   "NAV": "49.6222",
-   "Close": "49.68",
-   "Volume": "1,880",
-   "Premium/Discount": "0.06",
-   "Total Net Assets": "38,456,594.69",
-   "Index Level": "302.13"
   }
  ]
 }

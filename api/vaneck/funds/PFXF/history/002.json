@@ -2,7 +2,7 @@
  "ticker": "PFXF",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 3996,
+ "totalRows": 3999,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 16 2024",
+   "NAV": "17.7155",
+   "Close": "17.75",
+   "Volume": "",
+   "Premium/Discount": "0.03",
+   "Total Net Assets": "1,568,704,480.59",
+   "Index Level": "94.00"
+  },
+  {
+   "Date": "Mar 15 2024",
+   "NAV": "17.7155",
+   "Close": "17.75",
+   "Volume": "388,775",
+   "Premium/Discount": "0.03",
+   "Total Net Assets": "1,568,704,480.59",
+   "Index Level": "94.00"
+  },
+  {
+   "Date": "Mar 14 2024",
+   "NAV": "17.7296",
+   "Close": "17.74",
+   "Volume": "977,997",
+   "Premium/Discount": "0.01",
+   "Total Net Assets": "1,562,860,695.93",
+   "Index Level": "94.00"
+  },
   {
    "Date": "Mar 13 2024",
    "NAV": "17.7893",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.01",
    "Total Net Assets": "684,802,698.28",
    "Index Level": "75.73"
-  },
-  {
-   "Date": "Jun 24 2020",
-   "NAV": "18.3743",
-   "Close": "18.42",
-   "Volume": "176,473",
-   "Premium/Discount": "0.05",
-   "Total Net Assets": "688,117,211.57",
-   "Index Level": "76.10"
-  },
-  {
-   "Date": "Jun 23 2020",
-   "NAV": "18.4682",
-   "Close": "18.48",
-   "Volume": "133,578",
-   "Premium/Discount": "0.01",
-   "Total Net Assets": "691,634,506.80",
-   "Index Level": "76.49"
-  },
-  {
-   "Date": "Jun 22 2020",
-   "NAV": "18.4488",
-   "Close": "18.45",
-   "Volume": "197,014",
-   "Premium/Discount": "0.00",
-   "Total Net Assets": "690,906,332.18",
-   "Index Level": "76.41"
   }
  ]
 }

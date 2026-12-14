@@ -2,7 +2,7 @@
  "ticker": "IHY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 4068,
+ "totalRows": 4071,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 11 2026",
+   "NAV": "20.1719",
+   "Close": "20.16",
+   "Volume": "9,694",
+   "Premium/Discount": "-0.01",
+   "Total Net Assets": "36,309,388.79",
+   "Index Level": "n.a."
+  },
+  {
+   "Date": "Dec 10 2026",
+   "NAV": "20.1839",
+   "Close": "20.14",
+   "Volume": "33,632",
+   "Premium/Discount": "-0.05",
+   "Total Net Assets": "36,331,066.38",
+   "Index Level": "554.00"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "NAV": "20.2755",
+   "Close": "20.25",
+   "Volume": "33,581",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "36,495,960.49",
+   "Index Level": "556.52"
+  },
   {
    "Date": "Dec 08 2026",
    "NAV": "20.2616",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.01",
    "Total Net Assets": "31,218,452.11",
    "Index Level": "484.50"
-  },
-  {
-   "Date": "Mar 16 2024",
-   "NAV": "20.8123",
-   "Close": "20.82",
-   "Volume": "",
-   "Premium/Discount": "0.01",
-   "Total Net Assets": "31,218,452.11",
-   "Index Level": "484.50"
-  },
-  {
-   "Date": "Mar 15 2024",
-   "NAV": "20.8123",
-   "Close": "20.82",
-   "Volume": "2,615",
-   "Premium/Discount": "0.01",
-   "Total Net Assets": "31,218,452.11",
-   "Index Level": "484.50"
-  },
-  {
-   "Date": "Mar 14 2024",
-   "NAV": "20.8134",
-   "Close": "20.76",
-   "Volume": "5,204",
-   "Premium/Discount": "-0.05",
-   "Total Net Assets": "31,220,133.97",
-   "Index Level": "484.61"
   }
  ]
 }

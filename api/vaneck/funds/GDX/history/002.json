@@ -2,7 +2,7 @@
  "ticker": "GDX",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 7512,
+ "totalRows": 7515,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 16 2024",
+   "NAV": "29.9508",
+   "Close": "29.89",
+   "Volume": "",
+   "Premium/Discount": "-0.06",
+   "Total Net Assets": "12,769,582,104.21",
+   "Index Level": "1,033.28"
+  },
+  {
+   "Date": "Mar 15 2024",
+   "NAV": "29.9508",
+   "Close": "29.89",
+   "Volume": "22,343,755",
+   "Premium/Discount": "-0.06",
+   "Total Net Assets": "12,769,582,104.21",
+   "Index Level": "1,033.28"
+  },
+  {
+   "Date": "Mar 14 2024",
+   "NAV": "29.8889",
+   "Close": "29.89",
+   "Volume": "22,267,826",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "12,732,744,372.82",
+   "Index Level": "1,033.19"
+  },
   {
    "Date": "Mar 13 2024",
    "NAV": "30.1732",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "-0.01",
    "Total Net Assets": "14,790,609,676.96",
    "Index Level": "1,133.02"
-  },
-  {
-   "Date": "Jun 20 2021",
-   "NAV": "34.1873",
-   "Close": "34.19",
-   "Volume": "",
-   "Premium/Discount": "0.00",
-   "Total Net Assets": "14,538,222,676.16",
-   "Index Level": "1,118.00"
-  },
-  {
-   "Date": "Jun 19 2021",
-   "NAV": "34.1873",
-   "Close": "34.19",
-   "Volume": "",
-   "Premium/Discount": "0.00",
-   "Total Net Assets": "14,538,222,676.16",
-   "Index Level": "1,118.00"
-  },
-  {
-   "Date": "Jun 18 2021",
-   "NAV": "34.1873",
-   "Close": "34.13",
-   "Volume": "34,055,805",
-   "Premium/Discount": "-0.06",
-   "Total Net Assets": "14,538,222,676.16",
-   "Index Level": "1,118.00"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "BRF",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4797,
+ "totalRows": 4800,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 24 2020",
+   "NAV": "16.8688",
+   "Close": "16.82",
+   "Volume": "11,288",
+   "Premium/Discount": "-0.05",
+   "Total Net Assets": "48,919,391.42",
+   "Index Level": "1,839.49"
+  },
+  {
+   "Date": "Jun 23 2020",
+   "NAV": "17.7577",
+   "Close": "17.70",
+   "Volume": "10,564",
+   "Premium/Discount": "-0.06",
+   "Total Net Assets": "51,497,336.33",
+   "Index Level": "1,911.62"
+  },
+  {
+   "Date": "Jun 22 2020",
+   "NAV": "17.2802",
+   "Close": "17.23",
+   "Volume": "6,411",
+   "Premium/Discount": "-0.05",
+   "Total Net Assets": "50,112,424.62",
+   "Index Level": "1,875.28"
+  },
   {
    "Date": "Jun 19 2020",
    "NAV": "17.1560",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "-0.09",
    "Total Net Assets": "90,546,259.67",
    "Index Level": "1,339.80"
-  },
-  {
-   "Date": "Jul 05 2016",
-   "NAV": "14.9043",
-   "Close": "14.84",
-   "Volume": "49,040",
-   "Premium/Discount": "-0.06",
-   "Total Net Assets": "91,661,501.36",
-   "Index Level": "1,359.59"
-  },
-  {
-   "Date": "Jul 01 2016",
-   "NAV": "15.0638",
-   "Close": "15.08",
-   "Volume": "35,345",
-   "Premium/Discount": "0.02",
-   "Total Net Assets": "92,642,615.48",
-   "Index Level": "1,366.92"
-  },
-  {
-   "Date": "Jun 30 2016",
-   "NAV": "15.1251",
-   "Close": "15.00",
-   "Volume": "103,254",
-   "Premium/Discount": "-0.13",
-   "Total Net Assets": "93,019,213.56",
-   "Index Level": "1,379.58"
   }
  ]
 }

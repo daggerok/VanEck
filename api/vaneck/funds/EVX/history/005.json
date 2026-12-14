@@ -2,7 +2,7 @@
  "ticker": "EVX",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 7365,
+ "totalRows": 7368,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 29 2015",
+   "NAV": "11.9120",
+   "Close": "11.89",
+   "Volume": "5,445",
+   "Premium/Discount": "-0.02",
+   "Total Net Assets": "14,889,951.18",
+   "Index Level": "486.95"
+  },
+  {
+   "Date": "Dec 28 2015",
+   "NAV": "11.8035",
+   "Close": "11.76",
+   "Volume": "3,160",
+   "Premium/Discount": "-0.04",
+   "Total Net Assets": "14,754,326.57",
+   "Index Level": "482.50"
+  },
+  {
+   "Date": "Dec 27 2015",
+   "NAV": "11.7947",
+   "Close": "11.74",
+   "Volume": "11,465",
+   "Premium/Discount": "-0.05",
+   "Total Net Assets": "14,743,376.78",
+   "Index Level": "482.12"
+  },
   {
    "Date": "Dec 26 2015",
    "NAV": "11.7947",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "-0.06",
    "Total Net Assets": "19,058,808.15",
    "Index Level": "423.30"
-  },
-  {
-   "Date": "Apr 03 2013",
-   "NAV": "10.8534",
-   "Close": "11.03",
-   "Volume": "5,245",
-   "Premium/Discount": "0.17",
-   "Total Net Assets": "18,993,389.17",
-   "Index Level": "421.85"
-  },
-  {
-   "Date": "Apr 02 2013",
-   "NAV": "10.9950",
-   "Close": "11.03",
-   "Volume": "5,245",
-   "Premium/Discount": "0.03",
-   "Total Net Assets": "19,241,211.93",
-   "Index Level": "427.34"
-  },
-  {
-   "Date": "Apr 01 2013",
-   "NAV": "11.0574",
-   "Close": "11.03",
-   "Volume": "5,245",
-   "Premium/Discount": "-0.03",
-   "Total Net Assets": "19,350,510.07",
-   "Index Level": "429.77"
   }
  ]
 }
