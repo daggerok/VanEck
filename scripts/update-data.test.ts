@@ -17,6 +17,7 @@ import {
   selectCandidates, setNetworkTimings, toIsoDate, tooNewForHistory, vaneckEdgarFilingsUrl, vaneckFactSheetUrl, vaneckFundDocuments,
   vaneckFundPageUrl, vaneckHistoryUrl, vaneckHoldingsUrl, vaneckLegacyHoldingsUrl, withReturnsMeta, withoutTooYoungTenors, yahooChartProvenanceUrl,
   yahooChartUrl,
+  cliFlags, CLI_FLAGS_HELP,
 } from "./update-data";
 
 // ---------------------------------------------------------------------------
@@ -224,6 +225,7 @@ describe("controls", () => {
     const c = readConfig({ EDGAR_FALLBACK: "", CONCURRENCY: "", REQUEST_SLEEP: "" });
     expect([c.edgarFallback, c.concurrency, c.requestSleep]).toEqual([true, Number(configFile().CONCURRENCY), Number(configFile().REQUEST_SLEEP)]);
   });
+  test("cli flags set their env vars", () => { expect(cliFlags(["-l", "3", "-p", "2"]).env).toEqual({ MAX_FETCHES: "3", CONCURRENCY: "2" }); expect(CLI_FLAGS_HELP).toContain("--limit"); expect(CLI_FLAGS_HELP).toContain("for tests"); });
 });
 
 describe("controls 2", () => {
