@@ -2,7 +2,7 @@
  "ticker": "SHYD",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 3624,
+ "totalRows": 3627,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 14 2026",
+   "NAV": "22.1711",
+   "Close": "22.14",
+   "Volume": "451,978",
+   "Premium/Discount": "-0.04",
+   "Total Net Assets": "543,191,269.72",
+   "Index Level": "n.a."
+  },
+  {
+   "Date": "Dec 13 2026",
+   "NAV": "22.1791",
+   "Close": "22.12",
+   "Volume": "",
+   "Premium/Discount": "-0.06",
+   "Total Net Assets": "543,388,137.74",
+   "Index Level": "183.35"
+  },
+  {
+   "Date": "Dec 12 2026",
+   "NAV": "22.1791",
+   "Close": "22.12",
+   "Volume": "",
+   "Premium/Discount": "-0.06",
+   "Total Net Assets": "543,388,137.74",
+   "Index Level": "183.35"
+  },
   {
    "Date": "Dec 11 2026",
    "NAV": "22.1791",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "-0.06",
    "Total Net Assets": "328,246,594.26",
    "Index Level": "168.04"
-  },
-  {
-   "Date": "Mar 19 2024",
-   "NAV": "22.4100",
-   "Close": "22.30",
-   "Volume": "55,494",
-   "Premium/Discount": "-0.11",
-   "Total Net Assets": "328,306,986.74",
-   "Index Level": "168.07"
-  },
-  {
-   "Date": "Mar 18 2024",
-   "NAV": "22.4042",
-   "Close": "22.33",
-   "Volume": "94,190",
-   "Premium/Discount": "-0.07",
-   "Total Net Assets": "328,221,248.10",
-   "Index Level": "168.03"
-  },
-  {
-   "Date": "Mar 17 2024",
-   "NAV": "22.4023",
-   "Close": "22.36",
-   "Volume": "",
-   "Premium/Discount": "-0.04",
-   "Total Net Assets": "328,193,840.77",
-   "Index Level": "168.00"
   }
  ]
 }

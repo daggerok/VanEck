@@ -2,7 +2,7 @@
  "ticker": "BIZD",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 3856,
+ "totalRows": 3859,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 14 2026",
+   "NAV": "11.9178",
+   "Close": "11.92",
+   "Volume": "3,211,359",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "1,436,984,949.49",
+   "Index Level": "n.a."
+  },
+  {
+   "Date": "Dec 13 2026",
+   "NAV": "11.7773",
+   "Close": "11.81",
+   "Volume": "",
+   "Premium/Discount": "0.03",
+   "Total Net Assets": "1,420,041,393.85",
+   "Index Level": "2,556.86"
+  },
+  {
+   "Date": "Dec 12 2026",
+   "NAV": "11.7773",
+   "Close": "11.81",
+   "Volume": "",
+   "Premium/Discount": "0.03",
+   "Total Net Assets": "1,420,041,393.85",
+   "Index Level": "2,556.86"
+  },
   {
    "Date": "Dec 11 2026",
    "NAV": "11.7773",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.02",
    "Total Net Assets": "979,495,920.84",
    "Index Level": "2,598.58"
-  },
-  {
-   "Date": "Mar 19 2024",
-   "NAV": "16.3330",
-   "Close": "16.35",
-   "Volume": "532,931",
-   "Premium/Discount": "0.02",
-   "Total Net Assets": "970,180,803.41",
-   "Index Level": "2,586.85"
-  },
-  {
-   "Date": "Mar 18 2024",
-   "NAV": "16.3337",
-   "Close": "16.35",
-   "Volume": "413,069",
-   "Premium/Discount": "0.02",
-   "Total Net Assets": "967,361,035.18",
-   "Index Level": "2,586.98"
-  },
-  {
-   "Date": "Mar 17 2024",
-   "NAV": "16.4061",
-   "Close": "16.41",
-   "Volume": "",
-   "Premium/Discount": "0.00",
-   "Total Net Assets": "984,364,617.23",
-   "Index Level": "2,598.38"
   }
  ]
 }

@@ -9,28 +9,28 @@
  "ter": "0.76%",
  "terValue": 0.76,
  "nav": {
-  "display": "$27.95",
-  "value": 27.95,
-  "asOfDate": "Dec 11 2026"
+  "display": "$27.49",
+  "value": 27.49,
+  "asOfDate": "Dec 14 2026"
  },
- "navValue": 27.95,
+ "navValue": 27.49,
  "aum": {
-  "display": "$71.98M",
-  "value": 71975551.58,
-  "asOfDate": "Dec 11 2026",
+  "display": "$70.79M",
+  "value": 70790442.94,
+  "asOfDate": "Dec 14 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 71975551.58,
- "asOfDate": "Dec 11 2026",
+ "aumValue": 70790442.94,
+ "asOfDate": "Dec 14 2026",
  "inceptionDate": "Mar 02 2021",
  "exchange": "NYSE Arca",
- "closePrice": "$27.93",
- "closePriceValue": 27.93,
+ "closePrice": "$27.51",
+ "closePriceValue": 27.51,
  "premiumDiscount": {
-  "display": "-0.02%",
-  "value": -0.02
+  "display": "0.02%",
+  "value": 0.02
  },
- "premiumDiscountValue": -0.02,
+ "premiumDiscountValue": 0.02,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -61,9 +61,7 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 11 2026",
-   "ytd": -13.91,
-   "ytdText": "-13.91%",
+   "asOfDate": "Nov 30 2026",
    "yr1": -10.64,
    "yr3": 21.51,
    "yr5": 3.71,
@@ -81,7 +79,7 @@
   }
  },
  "metrics": {
-  "ytd": -13.91,
+  "ytd": null,
   "tr1y": -10.64,
   "tr3y": 79.43,
   "tr5y": 19.99,
@@ -99,7 +97,7 @@
   "secYield": -0.46,
   "secYieldText": "-0.46%",
   "dividendYieldBasis": null,
-  "ytdAsOf": "2026-12-11",
+  "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -107,7 +105,7 @@
  "providerCategory": "U.S. Equity",
  "terGross": "0.76%",
  "terGrossValue": 0.76,
- "netAssetsAsOf": "Dec 11 2026",
+ "netAssetsAsOf": "Dec 14 2026",
  "holdings": {
   "totalRows": 78,
   "pageSize": 250,
@@ -119,9 +117,9 @@
   ]
  },
  "history": {
-  "totalRows": 1829,
+  "totalRows": 1832,
   "pageSize": 1000,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/social-sentiment-etf-buzz/downloads/fundhistoprices/)",
   "pageCount": 2,
   "pages": [
@@ -129,7 +127,7 @@
    "history/002.json"
   ]
  },
- "totalNetAssets": 71980000,
+ "totalNetAssets": 70790000,
  "indexTicker": "BUZZTR",
  "indexName": "BUZZ NextGen AI US Sentiment Leaders Index",
  "categoryPath": "Equity > U.S. Equity",
@@ -168,9 +166,9 @@
   "grossValue": 0.76
  },
  "marketPrice": {
-  "display": "$27.93",
-  "value": 27.93,
-  "asOfDate": "Dec 11 2026"
+  "display": "$27.51",
+  "value": 27.51,
+  "asOfDate": "Dec 14 2026"
  },
  "yields": {
   "dividendYield": null,

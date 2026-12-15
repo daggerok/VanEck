@@ -9,28 +9,28 @@
  "ter": "0.66%",
  "terValue": 0.66,
  "nav": {
-  "display": "$16.07",
-  "value": 16.07,
-  "asOfDate": "Dec 11 2026"
+  "display": "$16.04",
+  "value": 16.04,
+  "asOfDate": "Dec 14 2026"
  },
- "navValue": 16.07,
+ "navValue": 16.04,
  "aum": {
-  "display": "$408.93M",
-  "value": 408930369.18,
-  "asOfDate": "Dec 11 2026",
+  "display": "$408.11M",
+  "value": 408107385.77,
+  "asOfDate": "Dec 14 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 408930369.18,
- "asOfDate": "Dec 11 2026",
+ "aumValue": 408107385.77,
+ "asOfDate": "Dec 14 2026",
  "inceptionDate": "Aug 11 2009",
  "exchange": "Cboe BZX",
- "closePrice": "$15.89",
- "closePriceValue": 15.89,
+ "closePrice": "$15.93",
+ "closePriceValue": 15.93,
  "premiumDiscount": {
-  "display": "-0.18%",
-  "value": -0.18
+  "display": "-0.11%",
+  "value": -0.11
  },
- "premiumDiscountValue": -0.18,
+ "premiumDiscountValue": -0.11,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -146,9 +146,7 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 11 2026",
-   "ytd": -14.69,
-   "ytdText": "-14.69%",
+   "asOfDate": "Nov 30 2026",
    "yr1": -10.35,
    "yr3": 9.1,
    "yr5": -3.49,
@@ -166,7 +164,7 @@
   }
  },
  "metrics": {
-  "ytd": -14.69,
+  "ytd": null,
   "tr1y": -10.35,
   "tr3y": 29.87,
   "tr5y": -16.29,
@@ -184,7 +182,7 @@
   "secYield": 1.29,
   "secYieldText": "1.29%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-11",
+  "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -192,7 +190,7 @@
  "providerCategory": "Country/Regional",
  "terGross": "0.66%",
  "terGrossValue": 0.66,
- "netAssetsAsOf": "Dec 11 2026",
+ "netAssetsAsOf": "Dec 14 2026",
  "holdings": {
   "totalRows": 62,
   "pageSize": 250,
@@ -204,9 +202,9 @@
   ]
  },
  "history": {
-  "totalRows": 4737,
+  "totalRows": 4740,
   "pageSize": 1000,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/vietnam-etf-vnm/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -217,7 +215,7 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 408930000,
+ "totalNetAssets": 408110000,
  "indexTicker": "MVVNMLTR",
  "indexName": "Vietnam Local Index",
  "categoryPath": "Equity > Country/Regional",
@@ -256,9 +254,9 @@
   "grossValue": 0.66
  },
  "marketPrice": {
-  "display": "$15.89",
-  "value": 15.89,
-  "asOfDate": "Dec 11 2026"
+  "display": "$15.93",
+  "value": 15.93,
+  "asOfDate": "Dec 14 2026"
  },
  "yields": {
   "dividendYield": 0.21,

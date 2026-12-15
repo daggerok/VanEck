@@ -2,7 +2,7 @@
  "ticker": "EMET",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1859,
+ "totalRows": 1862,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 14 2026",
+   "NAV": "30.1888",
+   "Close": "30.24",
+   "Volume": "1,292",
+   "Premium/Discount": "0.05",
+   "Total Net Assets": "25,660,464.60",
+   "Index Level": "n.a."
+  },
+  {
+   "Date": "Dec 13 2026",
+   "NAV": "31.3471",
+   "Close": "31.23",
+   "Volume": "",
+   "Premium/Discount": "-0.11",
+   "Total Net Assets": "26,645,010.10",
+   "Index Level": "3,534.34"
+  },
+  {
+   "Date": "Dec 12 2026",
+   "NAV": "31.3471",
+   "Close": "31.23",
+   "Volume": "",
+   "Premium/Discount": "-0.11",
+   "Total Net Assets": "26,645,010.10",
+   "Index Level": "3,534.34"
+  },
   {
    "Date": "Dec 11 2026",
    "NAV": "31.3471",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.05",
    "Total Net Assets": "26,240,288.51",
    "Index Level": "2,556.04"
-  },
-  {
-   "Date": "Mar 19 2024",
-   "NAV": "23.3432",
-   "Close": "23.25",
-   "Volume": "2,542",
-   "Premium/Discount": "-0.10",
-   "Total Net Assets": "25,677,468.97",
-   "Index Level": "2,513.49"
-  },
-  {
-   "Date": "Mar 18 2024",
-   "NAV": "23.6678",
-   "Close": "23.54",
-   "Volume": "8,091",
-   "Premium/Discount": "-0.13",
-   "Total Net Assets": "26,034,618.96",
-   "Index Level": "2,550.01"
-  },
-  {
-   "Date": "Mar 17 2024",
-   "NAV": "23.8501",
-   "Close": "23.73",
-   "Volume": "",
-   "Premium/Discount": "-0.12",
-   "Total Net Assets": "26,235,073.33",
-   "Index Level": "2,568.28"
   }
  ]
 }

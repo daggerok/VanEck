@@ -2,7 +2,7 @@
  "ticker": "NLR",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 5240,
+ "totalRows": 5243,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,33 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 19 2024",
+   "NAV": "73.5242",
+   "Close": "73.31",
+   "Volume": "12,724",
+   "Premium/Discount": "-0.21",
+   "Total Net Assets": "142,756,980.02",
+   "Index Level": "2,036.95"
+  },
+  {
+   "Date": "Mar 18 2024",
+   "NAV": "73.6768",
+   "Close": "73.62",
+   "Volume": "19,142",
+   "Premium/Discount": "-0.06",
+   "Total Net Assets": "143,053,207.59",
+   "Index Level": "2,042.49"
+  },
+  {
+   "Date": "Mar 17 2024",
+   "NAV": "73.0968",
+   "Close": "73.47",
+   "Volume": "",
+   "Premium/Discount": "0.37",
+   "Total Net Assets": "141,927,159.94",
+   "Index Level": "2,027.05"
+  },
   {
    "Date": "Mar 16 2024",
    "NAV": "73.0968",
@@ -8985,33 +9012,6 @@
    "Premium/Discount": "0.04",
    "Total Net Assets": "17,696,733.91",
    "Index Level": "1,057.25"
-  },
-  {
-   "Date": "Jun 29 2020",
-   "NAV": "42.3516",
-   "Close": "42.32",
-   "Volume": "97",
-   "Premium/Discount": "-0.03",
-   "Total Net Assets": "17,645,047.01",
-   "Index Level": "1,053.47"
-  },
-  {
-   "Date": "Jun 26 2020",
-   "NAV": "41.6043",
-   "Close": "41.66",
-   "Volume": "88",
-   "Premium/Discount": "0.05",
-   "Total Net Assets": "17,333,675.22",
-   "Index Level": "1,039.19"
-  },
-  {
-   "Date": "Jun 25 2020",
-   "NAV": "42.0772",
-   "Close": "42.14",
-   "Volume": "1,062",
-   "Premium/Discount": "0.06",
-   "Total Net Assets": "17,530,718.61",
-   "Index Level": "1,046.89"
   }
  ]
 }

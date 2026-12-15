@@ -9,28 +9,28 @@
  "ter": "0.29%",
  "terValue": 0.29,
  "nav": {
-  "display": "$52.84",
-  "value": 52.84,
-  "asOfDate": "Dec 11 2026"
+  "display": "$52.86",
+  "value": 52.86,
+  "asOfDate": "Dec 14 2026"
  },
- "navValue": 52.84,
+ "navValue": 52.86,
  "aum": {
-  "display": "$2.02B",
-  "value": 2023621355.76,
-  "asOfDate": "Dec 11 2026",
+  "display": "$2.03B",
+  "value": 2029666587.4,
+  "asOfDate": "Dec 14 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 2023621355.76,
- "asOfDate": "Dec 11 2026",
+ "aumValue": 2029666587.4,
+ "asOfDate": "Dec 14 2026",
  "inceptionDate": "Jun 21 2022",
  "exchange": "NYSE Arca",
- "closePrice": "$52.84",
- "closePriceValue": 52.84,
+ "closePrice": "$52.88",
+ "closePriceValue": 52.88,
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0
+  "display": "0.02%",
+  "value": 0.02
  },
- "premiumDiscountValue": 0,
+ "premiumDiscountValue": 0.02,
  "distributions": {
   "frequency": "Monthly",
   "paymentsPerYear": 12,
@@ -311,9 +311,7 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 11 2026",
-   "ytd": 4.74,
-   "ytdText": "4.74%",
+   "asOfDate": "Nov 30 2026",
    "yr1": 5.51,
    "yr3": 6.43,
    "yr5": null,
@@ -331,7 +329,7 @@
   }
  },
  "metrics": {
-  "ytd": 4.74,
+  "ytd": null,
   "tr1y": 5.51,
   "tr3y": 20.56,
   "tr5y": null,
@@ -349,7 +347,7 @@
   "secYield": 5.2,
   "secYieldText": "5.20%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-11",
+  "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -357,7 +355,7 @@
  "providerCategory": "Floating Rate",
  "terGross": "0.36%",
  "terGrossValue": 0.36,
- "netAssetsAsOf": "Dec 11 2026",
+ "netAssetsAsOf": "Dec 14 2026",
  "holdings": {
   "totalRows": 204,
   "pageSize": 250,
@@ -369,9 +367,9 @@
   ]
  },
  "history": {
-  "totalRows": 1500,
+  "totalRows": 1503,
   "pageSize": 1000,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/clo-etf-cloi/downloads/fundhistoprices/)",
   "pageCount": 2,
   "pages": [
@@ -379,7 +377,7 @@
    "history/002.json"
   ]
  },
- "totalNetAssets": 2020000000,
+ "totalNetAssets": 2030000000,
  "secYield": 5.2,
  "secYieldValue": 5.2,
  "secYieldText": "5.20%",
@@ -419,9 +417,9 @@
   "grossValue": 0.36
  },
  "marketPrice": {
-  "display": "$52.84",
-  "value": 52.84,
-  "asOfDate": "Dec 11 2026"
+  "display": "$52.88",
+  "value": 52.88,
+  "asOfDate": "Dec 14 2026"
  },
  "yields": {
   "dividendYield": 5.1,

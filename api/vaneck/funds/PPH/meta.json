@@ -9,28 +9,28 @@
  "ter": "0.36%",
  "terValue": 0.36,
  "nav": {
-  "display": "$118.34",
-  "value": 118.34,
-  "asOfDate": "Dec 11 2026"
+  "display": "$117.36",
+  "value": 117.36,
+  "asOfDate": "Dec 14 2026"
  },
- "navValue": 118.34,
+ "navValue": 117.36,
  "aum": {
-  "display": "$886.17M",
-  "value": 886173650.19,
-  "asOfDate": "Dec 11 2026",
+  "display": "$896.44M",
+  "value": 896437166.93,
+  "asOfDate": "Dec 14 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 886173650.19,
- "asOfDate": "Dec 11 2026",
+ "aumValue": 896437166.93,
+ "asOfDate": "Dec 14 2026",
  "inceptionDate": "Dec 20 2011",
  "exchange": "NASDAQ",
- "closePrice": "$118.37",
- "closePriceValue": 118.37,
+ "closePrice": "$117.32",
+ "closePriceValue": 117.32,
  "premiumDiscount": {
-  "display": "0.03%",
-  "value": 0.03
+  "display": "-0.04%",
+  "value": -0.04
  },
- "premiumDiscountValue": 0.03,
+ "premiumDiscountValue": -0.04,
  "distributions": {
   "frequency": "Quarterly",
   "paymentsPerYear": 4,
@@ -326,9 +326,7 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 11 2026",
-   "ytd": 16.74,
-   "ytdText": "16.74%",
+   "asOfDate": "Nov 30 2026",
    "yr1": 19.41,
    "yr3": 17.52,
    "yr5": 13.1,
@@ -346,7 +344,7 @@
   }
  },
  "metrics": {
-  "ytd": 16.74,
+  "ytd": null,
   "tr1y": 19.41,
   "tr3y": 62.29,
   "tr5y": 85.08,
@@ -364,7 +362,7 @@
   "secYield": 1.87,
   "secYieldText": "1.87%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-11",
+  "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -372,7 +370,7 @@
  "providerCategory": "Equity Thematic",
  "terGross": "0.36%",
  "terGrossValue": 0.36,
- "netAssetsAsOf": "Dec 11 2026",
+ "netAssetsAsOf": "Dec 14 2026",
  "holdings": {
   "totalRows": 27,
   "pageSize": 250,
@@ -384,9 +382,9 @@
   ]
  },
  "history": {
-  "totalRows": 4141,
+  "totalRows": 4144,
   "pageSize": 1000,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/pharmaceutical-etf-pph/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -397,7 +395,7 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 886170000,
+ "totalNetAssets": 896440000,
  "indexTicker": "MVPPHTR",
  "indexName": "US Listed Pharmaceutical 25 Index",
  "categoryPath": "Equity > Equity Thematic",
@@ -436,16 +434,16 @@
   "grossValue": 0.36
  },
  "marketPrice": {
-  "display": "$118.37",
-  "value": 118.37,
-  "asOfDate": "Dec 11 2026"
+  "display": "$117.32",
+  "value": 117.32,
+  "asOfDate": "Dec 14 2026"
  },
  "yields": {
   "dividendYield": 2.25,
   "dividendYieldText": "2.25%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 1.22,
-  "indicatedYieldText": "1.22%",
+  "indicatedYield": 1.23,
+  "indicatedYieldText": "1.23%",
   "distributionYield": 2.25,
   "distributionYieldText": "2.25%",
   "yield12M": 2.65,
