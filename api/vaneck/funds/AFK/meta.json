@@ -131,7 +131,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 14 2026",
+   "ytd": -8.58,
+   "ytdText": "-8.58%",
    "yr1": 0.43,
    "yr3": 20.97,
    "yr5": 6.35,
@@ -149,7 +151,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -8.58,
   "tr1y": 0.43,
   "tr3y": 77,
   "tr5y": 36.05,
@@ -167,7 +169,7 @@
   "secYield": 1.68,
   "secYieldText": "1.68%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-14",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -177,9 +179,9 @@
  "terGrossValue": 0.76,
  "netAssetsAsOf": "Dec 14 2026",
  "holdings": {
-  "totalRows": 83,
+  "totalRows": 84,
   "pageSize": 250,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/africa-index-etf-afk/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

@@ -171,7 +171,9 @@
  "returns": {
   "derivedFrom": "official VanEck Investment Finder month-end returns (NAV, as of Aug 31 2026); fund in liquidation — cumulative tenors not published",
   "monthEnd": {
-   "asOfDate": "Aug 31 2026",
+   "asOfDate": "Dec 14 2026",
+   "ytd": 3.02,
+   "ytdText": "3.02%",
    "yr1": 3.04,
    "yr3": 119.73,
    "yr5": -21.91,
@@ -184,7 +186,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 3.02,
   "tr1y": 3.04,
   "tr3y": null,
   "tr5y": null,
@@ -202,7 +204,7 @@
   "secYield": null,
   "secYieldText": "—",
   "dividendYieldBasis": "indicated",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-14",
   "returnsBasis": "official VanEck Investment Finder month-end returns (NAV, as of Aug 31 2026); fund in liquidation — cumulative tenors not published",
   "performanceAsOf": "2026-08-31"
  },
@@ -214,7 +216,7 @@
  "holdings": {
   "totalRows": 29,
   "pageSize": 250,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/russia-etf-rsx/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

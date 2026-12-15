@@ -116,7 +116,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 14 2026",
+   "ytd": 0.64,
+   "ytdText": "0.64%",
    "yr1": 2.32,
    "yr3": 8.72,
    "yr5": 4.98,
@@ -134,7 +136,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 0.64,
   "tr1y": 2.32,
   "tr3y": 28.52,
   "tr5y": 27.51,
@@ -152,7 +154,7 @@
   "secYield": 6.37,
   "secYieldText": "6.37%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-14",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -162,9 +164,9 @@
  "terGrossValue": 0.76,
  "netAssetsAsOf": "Dec 14 2026",
  "holdings": {
-  "totalRows": 142,
+  "totalRows": 143,
   "pageSize": 250,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/emerging-markets-bond-etf-embx/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

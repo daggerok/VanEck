@@ -111,7 +111,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 14 2026",
+   "ytd": 36.73,
+   "ytdText": "36.73%",
    "yr1": 31.91,
    "yr3": 20.26,
    "yr5": 6.32,
@@ -129,7 +131,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 36.73,
   "tr1y": 31.91,
   "tr3y": 73.91,
   "tr5y": 35.84,
@@ -147,7 +149,7 @@
   "secYield": 0.34,
   "secYieldText": "0.34%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-14",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -159,7 +161,7 @@
  "holdings": {
   "totalRows": 26,
   "pageSize": 250,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/biotech-etf-bbh/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

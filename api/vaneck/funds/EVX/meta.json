@@ -146,7 +146,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 14 2026",
+   "ytd": 3.15,
+   "ytdText": "3.15%",
    "yr1": 4.67,
    "yr3": 12.21,
    "yr5": 6.33,
@@ -164,7 +166,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 3.15,
   "tr1y": 4.67,
   "tr3y": 41.27,
   "tr5y": 35.94,
@@ -182,7 +184,7 @@
   "secYield": 0.56,
   "secYieldText": "0.56%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-14",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -194,7 +196,7 @@
  "holdings": {
   "totalRows": 29,
   "pageSize": 250,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/enviromental-services-etf-evx/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

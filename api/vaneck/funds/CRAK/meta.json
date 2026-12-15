@@ -101,7 +101,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 14 2026",
+   "ytd": 34.54,
+   "ytdText": "34.54%",
    "yr1": 38.11,
    "yr3": 19.65,
    "yr5": 19.03,
@@ -119,7 +121,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 34.54,
   "tr1y": 38.11,
   "tr3y": 71.31,
   "tr5y": 138.95,
@@ -137,7 +139,7 @@
   "secYield": 1.18,
   "secYieldText": "1.18%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-14",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -149,7 +151,7 @@
  "holdings": {
   "totalRows": 33,
   "pageSize": 250,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/oil-refiners-etf-crak/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

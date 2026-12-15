@@ -61,7 +61,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 14 2026",
+   "ytd": 34.65,
+   "ytdText": "34.65%",
    "yr1": 40.92,
    "yr3": 19.95,
    "yr5": null,
@@ -79,7 +81,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 34.65,
   "tr1y": 40.92,
   "tr3y": 72.6,
   "tr5y": null,
@@ -97,7 +99,7 @@
   "secYield": 2.03,
   "secYieldText": "2.03%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-14",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -109,7 +111,7 @@
  "holdings": {
   "totalRows": 38,
   "pageSize": 250,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/commodity-strategy-etf-pit/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

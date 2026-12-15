@@ -136,7 +136,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 14 2026",
+   "ytd": -35.99,
+   "ytdText": "-35.99%",
    "yr1": -35.25,
    "yr3": 6.31,
    "yr5": 11.35,
@@ -154,7 +156,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -35.99,
   "tr1y": -35.25,
   "tr3y": 20.14,
   "tr5y": 71.18,
@@ -172,7 +174,7 @@
   "secYield": 0.5,
   "secYieldText": "0.50%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-14",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -182,9 +184,9 @@
  "terGrossValue": 0.52,
  "netAssetsAsOf": "Dec 14 2026",
  "holdings": {
-  "totalRows": 29,
+  "totalRows": 30,
   "pageSize": 250,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/uranium-nuclear-energy-etf-nlr/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

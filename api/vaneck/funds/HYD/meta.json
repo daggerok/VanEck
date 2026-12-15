@@ -1116,7 +1116,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 14 2026",
+   "ytd": -0.96,
+   "ytdText": "-0.96%",
    "yr1": 0.95,
    "yr3": 3.45,
    "yr5": -0.7,
@@ -1134,7 +1136,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -0.96,
   "tr1y": 0.95,
   "tr3y": 10.72,
   "tr5y": -3.44,
@@ -1152,7 +1154,7 @@
   "secYield": 4.79,
   "secYieldText": "4.79%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-14",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -1162,9 +1164,9 @@
  "terGrossValue": 0.32,
  "netAssetsAsOf": "Dec 14 2026",
  "holdings": {
-  "totalRows": 2238,
+  "totalRows": 2237,
   "pageSize": 250,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/high-yield-muni-etf-hyd/downloads/holdings/)",
   "pageCount": 9,
   "pages": [

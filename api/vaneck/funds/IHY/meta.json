@@ -921,7 +921,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 14 2026",
+   "ytd": -3.3,
+   "ytdText": "-3.30%",
    "yr1": -1.14,
    "yr3": 5.95,
    "yr5": 2.19,
@@ -939,7 +941,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -3.3,
   "tr1y": -1.14,
   "tr3y": 18.95,
   "tr5y": 11.44,
@@ -957,7 +959,7 @@
   "secYield": 7.01,
   "secYieldText": "7.01%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-14",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -967,9 +969,9 @@
  "terGrossValue": 0.4,
  "netAssetsAsOf": "Dec 14 2026",
  "holdings": {
-  "totalRows": 485,
+  "totalRows": 484,
   "pageSize": 250,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/international-high-yield-bond-etf-ihy/downloads/holdings/)",
   "pageCount": 2,
   "pages": [

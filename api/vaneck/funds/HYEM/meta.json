@@ -916,7 +916,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 14 2026",
+   "ytd": 0.99,
+   "ytdText": "0.99%",
    "yr1": 2.57,
    "yr3": 8.51,
    "yr5": 3.33,
@@ -934,7 +936,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 0.99,
   "tr1y": 2.57,
   "tr3y": 27.77,
   "tr5y": 17.8,
@@ -952,7 +954,7 @@
   "secYield": 8.42,
   "secYieldText": "8.42%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-14",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -964,7 +966,7 @@
  "holdings": {
   "totalRows": 550,
   "pageSize": 250,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/emerging-markets-high-yield-bond-etf-hyem/downloads/holdings/)",
   "pageCount": 3,
   "pages": [

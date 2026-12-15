@@ -361,7 +361,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 14 2026",
+   "ytd": -22.64,
+   "ytdText": "-22.64%",
    "yr1": -22.87,
    "yr3": -2.03,
    "yr5": -5.77,
@@ -379,7 +381,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -22.64,
   "tr1y": -22.87,
   "tr3y": -5.96,
   "tr5y": -25.71,
@@ -397,7 +399,7 @@
   "secYield": 18.95,
   "secYieldText": "18.95%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-14",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -409,7 +411,7 @@
  "holdings": {
   "totalRows": 27,
   "pageSize": 250,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/mortgage-reit-income-mort/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

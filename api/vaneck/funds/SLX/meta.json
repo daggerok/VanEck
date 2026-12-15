@@ -156,7 +156,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 14 2026",
+   "ytd": 5.17,
+   "ytdText": "5.17%",
    "yr1": 17.72,
    "yr3": 13.23,
    "yr5": 17.04,
@@ -174,7 +176,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 5.17,
   "tr1y": 17.72,
   "tr3y": 45.16,
   "tr5y": 119.6,
@@ -192,7 +194,7 @@
   "secYield": 2.54,
   "secYieldText": "2.54%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-14",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -202,9 +204,9 @@
  "terGrossValue": 0.64,
  "netAssetsAsOf": "Dec 14 2026",
  "holdings": {
-  "totalRows": 43,
+  "totalRows": 44,
   "pageSize": 250,
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/steel-etf-slx/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
