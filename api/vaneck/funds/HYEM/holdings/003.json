@@ -17,37 +17,25 @@
  ],
  "rows": [
   {
-   "Name": "Simpar Europe Sa",
-   "Maturity": "Jan 26 2031",
-   "Identifier": "BBG00YXM2H28",
-   "Coupon": "5.200",
-   "Asset Category": "Bond",
-   "Par Value": "425,000",
-   "Market Value": "$325,219.44",
-   "Weight": "0.07%",
-   "Country": "Brazil",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Boroo Investments Pte Ltd",
-   "Maturity": "Aug 07 2032",
-   "Identifier": "BBG01WG85YC0",
-   "Coupon": "9.500",
-   "Asset Category": "Bond",
-   "Par Value": "500,000",
-   "Market Value": "$323,270.84",
-   "Weight": "0.07%",
-   "Country": "Singapore",
-   "Currency": "USD"
-  },
-  {
    "Name": "Petrobras Global Finance Bv",
    "Maturity": "Jan 15 2030",
    "Identifier": "BBG00WS6V1L5",
    "Coupon": "5.093",
    "Asset Category": "Bond",
    "Par Value": "325,000",
-   "Market Value": "$321,279.49",
+   "Market Value": "$322,286.30",
+   "Weight": "0.07%",
+   "Country": "Brazil",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Simpar Europe Sa",
+   "Maturity": "Jan 26 2031",
+   "Identifier": "BBG00YXM2H28",
+   "Coupon": "5.200",
+   "Asset Category": "Bond",
+   "Par Value": "425,000",
+   "Market Value": "$321,991.33",
    "Weight": "0.07%",
    "Country": "Brazil",
    "Currency": "USD"
@@ -59,9 +47,21 @@
    "Coupon": "8.375",
    "Asset Category": "Bond",
    "Par Value": "400,000",
-   "Market Value": "$320,248.84",
+   "Market Value": "$319,699.78",
    "Weight": "0.07%",
    "Country": "United Arab Emirates",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Boroo Investments Pte Ltd",
+   "Maturity": "Aug 07 2032",
+   "Identifier": "BBG01WG85YC0",
+   "Coupon": "9.500",
+   "Asset Category": "Bond",
+   "Par Value": "500,000",
+   "Market Value": "$319,652.76",
+   "Weight": "0.07%",
+   "Country": "Singapore",
    "Currency": "USD"
   },
   {
@@ -71,21 +71,9 @@
    "Coupon": "3.900",
    "Asset Category": "Bond",
    "Par Value": "475,000",
-   "Market Value": "$316,971.47",
+   "Market Value": "$319,635.41",
    "Weight": "0.07%",
    "Country": "Chile",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Empresa Distribuidora De Electricidad D",
-   "Maturity": "Jun 11 2033",
-   "Identifier": "BBG022TJ0QQ4",
-   "Coupon": "9.750",
-   "Asset Category": "Bond",
-   "Par Value": "425,000",
-   "Market Value": "$316,414.27",
-   "Weight": "0.07%",
-   "Country": "Argentina",
    "Currency": "USD"
   },
   {
@@ -95,9 +83,21 @@
    "Coupon": "9.375",
    "Asset Category": "Bond",
    "Par Value": "300,000",
-   "Market Value": "$313,892.62",
+   "Market Value": "$313,762.26",
    "Weight": "0.07%",
    "Country": "Turkey",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Empresa Distribuidora De Electricidad D",
+   "Maturity": "Jun 11 2033",
+   "Identifier": "BBG022TJ0QQ4",
+   "Coupon": "9.750",
+   "Asset Category": "Bond",
+   "Par Value": "425,000",
+   "Market Value": "$313,278.12",
+   "Weight": "0.07%",
+   "Country": "Argentina",
    "Currency": "USD"
   },
   {
@@ -107,21 +107,9 @@
    "Coupon": "5.750",
    "Asset Category": "Bond",
    "Par Value": "475,000",
-   "Market Value": "$313,861.57",
+   "Market Value": "$311,896.12",
    "Weight": "0.07%",
    "Country": "Brazil",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Petroleos Mexicanos",
-   "Maturity": "Jan 23 2045",
-   "Identifier": "BBG0076DCXD9",
-   "Coupon": "6.375",
-   "Asset Category": "Bond",
-   "Par Value": "400,000",
-   "Market Value": "$311,217.57",
-   "Weight": "0.07%",
-   "Country": "Mexico",
    "Currency": "USD"
   },
   {
@@ -131,9 +119,33 @@
    "Coupon": "9.375",
    "Asset Category": "Bond",
    "Par Value": "300,000",
-   "Market Value": "$311,005.52",
+   "Market Value": "$311,675.22",
    "Weight": "0.07%",
    "Country": "Turkey",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Petroleos Mexicanos",
+   "Maturity": "Jan 23 2045",
+   "Identifier": "BBG0076DCXD9",
+   "Coupon": "6.375",
+   "Asset Category": "Bond",
+   "Par Value": "400,000",
+   "Market Value": "$309,054.12",
+   "Weight": "0.07%",
+   "Country": "Mexico",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Natura &Co Luxembourg Holdings Sarl",
+   "Maturity": "May 03 2028",
+   "Identifier": "BBG010FXDT92",
+   "Coupon": "4.125",
+   "Asset Category": "Bond",
+   "Par Value": "350,000",
+   "Market Value": "$306,926.75",
+   "Weight": "0.07%",
+   "Country": "Brazil",
    "Currency": "USD"
   },
   {
@@ -143,7 +155,7 @@
    "Coupon": "8.000",
    "Asset Category": "Bond",
    "Par Value": "325,000",
-   "Market Value": "$306,110.27",
+   "Market Value": "$306,182.50",
    "Weight": "0.07%",
    "Country": "Luxembourg",
    "Currency": "USD"
@@ -155,7 +167,7 @@
    "Coupon": "5.350",
    "Asset Category": "Bond",
    "Par Value": "300,000",
-   "Market Value": "$302,044.14",
+   "Market Value": "$301,878.00",
    "Weight": "0.07%",
    "Country": "Mexico",
    "Currency": "USD"
@@ -167,7 +179,7 @@
    "Coupon": "5.250",
    "Asset Category": "Bond",
    "Par Value": "300,000",
-   "Market Value": "$301,890.00",
+   "Market Value": "$301,870.74",
    "Weight": "0.07%",
    "Country": "Brazil",
    "Currency": "USD"
@@ -179,33 +191,9 @@
    "Coupon": "10.500",
    "Asset Category": "Bond",
    "Par Value": "300,000",
-   "Market Value": "$301,303.24",
+   "Market Value": "$301,507.95",
    "Weight": "0.07%",
    "Country": "Australia",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Natura &Co Luxembourg Holdings Sarl",
-   "Maturity": "May 03 2028",
-   "Identifier": "BBG010FXDT92",
-   "Coupon": "4.125",
-   "Asset Category": "Bond",
-   "Par Value": "350,000",
-   "Market Value": "$300,973.39",
-   "Weight": "0.07%",
-   "Country": "Brazil",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Tupy Overseas Sa",
-   "Maturity": "Feb 16 2031",
-   "Identifier": "BBG00Z5HYPS6",
-   "Coupon": "4.500",
-   "Asset Category": "Bond",
-   "Par Value": "350,000",
-   "Market Value": "$299,180.00",
-   "Weight": "0.07%",
-   "Country": "Brazil",
    "Currency": "USD"
   },
   {
@@ -215,7 +203,7 @@
    "Coupon": "7.500",
    "Asset Category": "Bond",
    "Par Value": "400,000",
-   "Market Value": "$298,836.68",
+   "Market Value": "$298,016.98",
    "Weight": "0.07%",
    "Country": "Luxembourg",
    "Currency": "USD"
@@ -227,19 +215,19 @@
    "Coupon": "7.250",
    "Asset Category": "Bond",
    "Par Value": "300,000",
-   "Market Value": "$296,399.67",
+   "Market Value": "$296,547.78",
    "Weight": "0.07%",
    "Country": "Turkey",
    "Currency": "USD"
   },
   {
-   "Name": "Ultrapar International Sa",
-   "Maturity": "Jun 06 2029",
-   "Identifier": "BBG00PBBLBG2",
-   "Coupon": "5.250",
+   "Name": "Tupy Overseas Sa",
+   "Maturity": "Feb 16 2031",
+   "Identifier": "BBG00Z5HYPS6",
+   "Coupon": "4.500",
    "Asset Category": "Bond",
-   "Par Value": "300,000",
-   "Market Value": "$294,029.61",
+   "Par Value": "350,000",
+   "Market Value": "$296,108.75",
    "Weight": "0.07%",
    "Country": "Brazil",
    "Currency": "USD"
@@ -251,9 +239,21 @@
    "Coupon": "11.950",
    "Asset Category": "Bond",
    "Par Value": "300,000",
-   "Market Value": "$293,736.26",
+   "Market Value": "$293,835.84",
    "Weight": "0.07%",
    "Country": "Luxembourg",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Ultrapar International Sa",
+   "Maturity": "Jun 06 2029",
+   "Identifier": "BBG00PBBLBG2",
+   "Coupon": "5.250",
+   "Asset Category": "Bond",
+   "Par Value": "300,000",
+   "Market Value": "$293,694.03",
+   "Weight": "0.07%",
+   "Country": "Brazil",
    "Currency": "USD"
   },
   {
@@ -263,7 +263,7 @@
    "Coupon": "4.625",
    "Asset Category": "Bond",
    "Par Value": "650,000",
-   "Market Value": "$291,928.54",
+   "Market Value": "$289,574.55",
    "Weight": "0.07%",
    "Country": "Luxembourg",
    "Currency": "USD"
@@ -275,7 +275,7 @@
    "Coupon": "8.875",
    "Asset Category": "Bond",
    "Par Value": "650,000",
-   "Market Value": "$286,257.92",
+   "Market Value": "$283,974.17",
    "Weight": "0.06%",
    "Country": "Luxembourg",
    "Currency": "USD"
@@ -287,21 +287,9 @@
    "Coupon": "7.250",
    "Asset Category": "Bond",
    "Par Value": "300,000",
-   "Market Value": "$281,819.10",
+   "Market Value": "$282,122.68",
    "Weight": "0.06%",
    "Country": "Cayman Islands",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Trade & Development Bank Of Mongolia Ll",
-   "Maturity": "Dec 23 2027",
-   "Identifier": "BBG01R5TM3M5",
-   "Coupon": "8.500",
-   "Asset Category": "Bond",
-   "Par Value": "250,000",
-   "Market Value": "$256,764.17",
-   "Weight": "0.06%",
-   "Country": "Mongolia",
    "Currency": "USD"
   },
   {
@@ -311,9 +299,21 @@
    "Coupon": "9.700",
    "Asset Category": "Bond",
    "Par Value": "300,000",
-   "Market Value": "$255,004.17",
+   "Market Value": "$258,835.00",
    "Weight": "0.06%",
    "Country": "Luxembourg",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Trade & Development Bank Of Mongolia Ll",
+   "Maturity": "Dec 23 2027",
+   "Identifier": "BBG01R5TM3M5",
+   "Coupon": "8.500",
+   "Asset Category": "Bond",
+   "Par Value": "250,000",
+   "Market Value": "$256,885.45",
+   "Weight": "0.06%",
+   "Country": "Mongolia",
    "Currency": "USD"
   },
   {
@@ -323,7 +323,7 @@
    "Coupon": "11.000",
    "Asset Category": "Bond",
    "Par Value": "520,000",
-   "Market Value": "$247,659.81",
+   "Market Value": "$246,841.11",
    "Weight": "0.06%",
    "Country": "Cayman Islands",
    "Currency": "USD"
@@ -335,7 +335,7 @@
    "Coupon": "5.625",
    "Asset Category": "Bond",
    "Par Value": "250,000",
-   "Market Value": "$246,506.25",
+   "Market Value": "$246,445.31",
    "Weight": "0.06%",
    "Country": "Luxembourg",
    "Currency": "USD"
@@ -347,7 +347,7 @@
    "Coupon": "6.625",
    "Asset Category": "Bond",
    "Par Value": "228,813",
-   "Market Value": "$221,339.45",
+   "Market Value": "$220,886.18",
    "Weight": "0.05%",
    "Country": "Luxembourg",
    "Currency": "USD"
@@ -359,7 +359,7 @@
    "Coupon": "3.500",
    "Asset Category": "Bond",
    "Par Value": "650,000",
-   "Market Value": "$219,372.71",
+   "Market Value": "$218,105.24",
    "Weight": "0.05%",
    "Country": "China",
    "Currency": "USD"
@@ -371,7 +371,7 @@
    "Coupon": "9.200",
    "Asset Category": "Bond",
    "Par Value": "225,000",
-   "Market Value": "$200,447.50",
+   "Market Value": "$200,505.00",
    "Weight": "0.05%",
    "Country": "Luxembourg",
    "Currency": "USD"
@@ -383,8 +383,8 @@
    "Coupon": "7.500",
    "Asset Category": "Bond",
    "Par Value": "200,000",
-   "Market Value": "$198,653.23",
-   "Weight": "0.05%",
+   "Market Value": "$197,743.53",
+   "Weight": "0.04%",
    "Country": "India",
    "Currency": "USD"
   },
@@ -395,7 +395,7 @@
    "Coupon": "7.500",
    "Asset Category": "Bond",
    "Par Value": "200,000",
-   "Market Value": "$196,515.58",
+   "Market Value": "$196,156.21",
    "Weight": "0.04%",
    "Country": "Mexico",
    "Currency": "USD"
@@ -407,7 +407,7 @@
    "Coupon": "6.875",
    "Asset Category": "Bond",
    "Par Value": "200,000",
-   "Market Value": "$194,311.40",
+   "Market Value": "$194,419.18",
    "Weight": "0.04%",
    "Country": "Turkey",
    "Currency": "USD"
@@ -419,7 +419,7 @@
    "Coupon": "5.875",
    "Asset Category": "Bond",
    "Par Value": "200,000",
-   "Market Value": "$190,166.95",
+   "Market Value": "$190,226.97",
    "Weight": "0.04%",
    "Country": "Turkey",
    "Currency": "USD"
@@ -431,7 +431,7 @@
    "Coupon": "5.500",
    "Asset Category": "Bond",
    "Par Value": "250,000",
-   "Market Value": "$185,412.71",
+   "Market Value": "$183,477.25",
    "Weight": "0.04%",
    "Country": "Mexico",
    "Currency": "USD"
@@ -443,7 +443,7 @@
    "Coupon": "5.500",
    "Asset Category": "Bond",
    "Par Value": "250,000",
-   "Market Value": "$182,339.86",
+   "Market Value": "$180,333.05",
    "Weight": "0.04%",
    "Country": "Mexico",
    "Currency": "USD"
@@ -455,21 +455,9 @@
    "Coupon": "5.625",
    "Asset Category": "Bond",
    "Par Value": "200,000",
-   "Market Value": "$170,685.50",
+   "Market Value": "$170,634.76",
    "Weight": "0.04%",
    "Country": "Brazil",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Aragvi Finance International Dac",
-   "Maturity": "Nov 20 2029",
-   "Identifier": "BBG01QJS2JN0",
-   "Coupon": "11.125",
-   "Asset Category": "Bond",
-   "Par Value": "500,000",
-   "Market Value": "$169,050.29",
-   "Weight": "0.04%",
-   "Country": "Ireland",
    "Currency": "USD"
   },
   {
@@ -479,9 +467,21 @@
    "Coupon": "5.625",
    "Asset Category": "Bond",
    "Par Value": "225,000",
-   "Market Value": "$163,250.14",
+   "Market Value": "$161,964.23",
    "Weight": "0.04%",
    "Country": "Mexico",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Aragvi Finance International Dac",
+   "Maturity": "Nov 20 2029",
+   "Identifier": "BBG01QJS2JN0",
+   "Coupon": "11.125",
+   "Asset Category": "Bond",
+   "Par Value": "500,000",
+   "Market Value": "$161,275.85",
+   "Weight": "0.04%",
+   "Country": "Ireland",
    "Currency": "USD"
   },
   {
@@ -491,7 +491,7 @@
    "Coupon": "5.875",
    "Asset Category": "Bond",
    "Par Value": "325,000",
-   "Market Value": "$143,481.72",
+   "Market Value": "$141,571.76",
    "Weight": "0.03%",
    "Country": "Luxembourg",
    "Currency": "USD"
@@ -503,7 +503,7 @@
    "Coupon": "12.750",
    "Asset Category": "Bond",
    "Par Value": "400,000",
-   "Market Value": "$126,884.29",
+   "Market Value": "$127,534.94",
    "Weight": "0.03%",
    "Country": "Ireland",
    "Currency": "USD"
@@ -515,7 +515,7 @@
    "Coupon": "6.625",
    "Asset Category": "Bond",
    "Par Value": "150,000",
-   "Market Value": "$126,737.85",
+   "Market Value": "$125,796.46",
    "Weight": "0.03%",
    "Country": "Mexico",
    "Currency": "USD"
@@ -527,7 +527,7 @@
    "Coupon": "9.750",
    "Asset Category": "Bond",
    "Par Value": "400,000",
-   "Market Value": "$92,031.71",
+   "Market Value": "$92,361.74",
    "Weight": "0.02%",
    "Country": "Turkey",
    "Currency": "USD"
@@ -539,7 +539,7 @@
    "Coupon": "6.700",
    "Asset Category": "Bond",
    "Par Value": "600,000",
-   "Market Value": "$50,166.67",
+   "Market Value": "$50,278.33",
    "Weight": "0.01%",
    "Country": "Paraguay",
    "Currency": "USD"
@@ -586,11 +586,11 @@
    "Identifier": "",
    "Coupon": "",
    "Asset Category": "Cash Bal",
-   "Par Value": "562",
-   "Market Value": "$603.56",
-   "Weight": "0.00%",
-   "Country": "Europe",
-   "Currency": "EUR"
+   "Par Value": "312,782",
+   "Market Value": "$312,781.67",
+   "Weight": "0.07%",
+   "Country": "United States",
+   "Currency": "USD"
   },
   {
    "Name": "",
@@ -598,11 +598,11 @@
    "Identifier": "",
    "Coupon": "",
    "Asset Category": "Cash Bal",
-   "Par Value": "-17,208",
-   "Market Value": "$-17,208.09",
-   "Weight": "-0.00%",
-   "Country": "United States",
-   "Currency": "USD"
+   "Par Value": "562",
+   "Market Value": "$604.04",
+   "Weight": "0.00%",
+   "Country": "Europe",
+   "Currency": "EUR"
   },
   {
    "Name": "Other/Cash",
@@ -611,8 +611,8 @@
    "Coupon": "",
    "Asset Category": "Cash",
    "Par Value": "",
-   "Market Value": "$168,987.13",
-   "Weight": "0.04%",
+   "Market Value": "$-40,217.51",
+   "Weight": "-0.01%",
    "Country": "",
    "Currency": "USD"
   }
