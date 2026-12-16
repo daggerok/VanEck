@@ -2,7 +2,7 @@
  "ticker": "MOTG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 2418,
+ "totalRows": 2419,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 15 2026",
+   "NAV": "39.4760",
+   "Close": "39.73",
+   "Volume": "1,079",
+   "Premium/Discount": "0.26",
+   "Total Net Assets": "15,790,402.03",
+   "Index Level": "n.a."
+  },
   {
    "Date": "Dec 14 2026",
    "NAV": "39.8778",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.04",
    "Total Net Assets": "18,273,499.09",
    "Index Level": "3,981.85"
-  },
-  {
-   "Date": "Mar 20 2024",
-   "NAV": "36.3442",
-   "Close": "36.41",
-   "Volume": "152",
-   "Premium/Discount": "0.06",
-   "Total Net Assets": "18,172,094.86",
-   "Index Level": "3,946.26"
   }
  ]
 }

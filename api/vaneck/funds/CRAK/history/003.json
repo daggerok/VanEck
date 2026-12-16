@@ -2,7 +2,7 @@
  "ticker": "CRAK",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 3225,
+ "totalRows": 3226,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 30 2020",
+   "NAV": "21.8773",
+   "Close": "21.73",
+   "Volume": "5,739",
+   "Premium/Discount": "-0.15",
+   "Total Net Assets": "22,971,133.74",
+   "Index Level": "1,975.43"
+  },
   {
    "Date": "Jun 29 2020",
    "NAV": "21.5348",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.16",
    "Total Net Assets": "3,690,891.82",
    "Index Level": "1,534.99"
-  },
-  {
-   "Date": "Jul 11 2016",
-   "NAV": "18.2536",
-   "Close": "18.29",
-   "Volume": "300",
-   "Premium/Discount": "0.04",
-   "Total Net Assets": "3,650,716.37",
-   "Index Level": "1,520.87"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "EMET",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1862,
+ "totalRows": 1863,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 15 2026",
+   "NAV": "29.9271",
+   "Close": "30.12",
+   "Volume": "1,388",
+   "Premium/Discount": "0.19",
+   "Total Net Assets": "25,437,988.98",
+   "Index Level": "n.a."
+  },
   {
    "Date": "Dec 14 2026",
    "NAV": "30.1888",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.08",
    "Total Net Assets": "26,332,606.70",
    "Index Level": "2,580.66"
-  },
-  {
-   "Date": "Mar 20 2024",
-   "NAV": "23.8548",
-   "Close": "23.91",
-   "Volume": "4,415",
-   "Premium/Discount": "0.05",
-   "Total Net Assets": "26,240,288.51",
-   "Index Level": "2,556.04"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "SMB",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 5110,
+ "totalRows": 5111,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 20 2024",
+   "NAV": "17.0720",
+   "Close": "17.05",
+   "Volume": "37,209",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "248,396,987.66",
+   "Index Level": "122.65"
+  },
   {
    "Date": "Mar 19 2024",
    "NAV": "17.0809",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.03",
    "Total Net Assets": "208,360,742.48",
    "Index Level": "121.36"
-  },
-  {
-   "Date": "Jun 30 2020",
-   "NAV": "17.9896",
-   "Close": "18.01",
-   "Volume": "36,844",
-   "Premium/Discount": "0.02",
-   "Total Net Assets": "208,679,877.84",
-   "Index Level": "121.42"
   }
  ]
 }

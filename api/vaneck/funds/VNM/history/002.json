@@ -2,7 +2,7 @@
  "ticker": "VNM",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 4740,
+ "totalRows": 4741,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 20 2024",
+   "NAV": "13.5355",
+   "Close": "13.57",
+   "Volume": "356,438",
+   "Premium/Discount": "0.03",
+   "Total Net Assets": "550,896,522.98",
+   "Index Level": "1,467.04"
+  },
   {
    "Date": "Mar 19 2024",
    "NAV": "13.4239",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.15",
    "Total Net Assets": "334,819,034.87",
    "Index Level": "1,322.44"
-  },
-  {
-   "Date": "Jun 30 2020",
-   "NAV": "13.4879",
-   "Close": "13.44",
-   "Volume": "179,034",
-   "Premium/Discount": "-0.05",
-   "Total Net Assets": "331,801,205.77",
-   "Index Level": "1,307.52"
   }
  ]
 }

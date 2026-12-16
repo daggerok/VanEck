@@ -2,7 +2,7 @@
  "ticker": "MIG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1893,
+ "totalRows": 1894,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 15 2026",
+   "NAV": "20.4686",
+   "Close": "20.47",
+   "Volume": "5,315",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "23,538,886.63",
+   "Index Level": "n.a."
+  },
   {
    "Date": "Dec 14 2026",
    "NAV": "20.4699",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.01",
    "Total Net Assets": "12,660,650.06",
    "Index Level": "255.36"
-  },
-  {
-   "Date": "Mar 20 2024",
-   "NAV": "21.0641",
-   "Close": "21.09",
-   "Volume": "676",
-   "Premium/Discount": "0.03",
-   "Total Net Assets": "12,638,478.60",
-   "Index Level": "254.89"
   }
  ]
 }

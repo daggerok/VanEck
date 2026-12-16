@@ -2,7 +2,7 @@
  "ticker": "SHYD",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 3627,
+ "totalRows": 3628,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 30 2020",
+   "NAV": "24.0550",
+   "Close": "23.82",
+   "Volume": "64,838",
+   "Premium/Discount": "-0.23",
+   "Total Net Assets": "234,536,165.92",
+   "Index Level": "150.24"
+  },
   {
    "Date": "Jun 29 2020",
    "NAV": "24.0183",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.05",
    "Total Net Assets": "122,840,546.44",
    "Index Level": "134.19"
-  },
-  {
-   "Date": "Jul 11 2016",
-   "NAV": "25.3308",
-   "Close": "25.38",
-   "Volume": "10,474",
-   "Premium/Discount": "0.05",
-   "Total Net Assets": "122,854,463.22",
-   "Index Level": "134.22"
   }
  ]
 }

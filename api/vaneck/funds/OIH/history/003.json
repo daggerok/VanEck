@@ -2,7 +2,7 @@
  "ticker": "OIH",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4144,
+ "totalRows": 4145,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jun 30 2020",
+   "NAV": "121.7923",
+   "Close": "121.88",
+   "Volume": "694,200",
+   "Premium/Discount": "0.09",
+   "Total Net Assets": "475,056,031.96",
+   "Index Level": "351.88"
+  },
   {
    "Date": "Jun 29 2020",
    "NAV": "119.1211",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "1.64",
    "Total Net Assets": "959,304,554.01",
    "Index Level": "1,617.06"
-  },
-  {
-   "Date": "Jul 11 2016",
-   "NAV": "572.4370",
-   "Close": "573.00",
-   "Volume": "147,257",
-   "Premium/Discount": "0.56",
-   "Total Net Assets": "919,072,290.14",
-   "Index Level": "1,544.54"
   }
  ]
 }
