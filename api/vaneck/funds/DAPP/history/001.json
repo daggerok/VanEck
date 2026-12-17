@@ -2,7 +2,7 @@
  "ticker": "DAPP",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1805,
+ "totalRows": 1806,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "10.1772",
+   "Close": "10.16",
+   "Volume": "185,637",
+   "Premium/Discount": "-0.02",
+   "Total Net Assets": "138,154,865.50",
+   "Index Level": "355.25"
+  },
   {
    "Date": "Dec 15 2026",
    "NAV": "10.0382",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.00",
    "Total Net Assets": "106,610,845.86",
    "Index Level": "364.80"
-  },
-  {
-   "Date": "Mar 21 2024",
-   "NAV": "11.2631",
-   "Close": "11.26",
-   "Volume": "1,623,539",
-   "Premium/Discount": "0.00",
-   "Total Net Assets": "110,096,825.36",
-   "Index Level": "380.66"
   }
  ]
 }

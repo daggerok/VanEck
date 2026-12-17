@@ -2,7 +2,7 @@
  "ticker": "GLIN",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 4480,
+ "totalRows": 4481,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "48.0950",
+   "Close": "48.08",
+   "Volume": "10,711",
+   "Premium/Discount": "-0.02",
+   "Total Net Assets": "90,176,618.90",
+   "Index Level": "352.48"
+  },
   {
    "Date": "Dec 15 2026",
    "NAV": "48.2081",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.00",
    "Total Net Assets": "132,216,940.71",
    "Index Level": "308.08"
-  },
-  {
-   "Date": "Mar 21 2024",
-   "NAV": "46.0183",
-   "Close": "46.23",
-   "Volume": "45,860",
-   "Premium/Discount": "0.22",
-   "Total Net Assets": "132,301,058.24",
-   "Index Level": "308.21"
   }
  ]
 }
