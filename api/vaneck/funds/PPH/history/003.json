@@ -2,7 +2,7 @@
  "ticker": "PPH",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4146,
+ "totalRows": 4147,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 02 2020",
+   "NAV": "62.1165",
+   "Close": "62.07",
+   "Volume": "11,598",
+   "Premium/Discount": "-0.04",
+   "Total Net Assets": "232,199,899.34",
+   "Index Level": "2,865.92"
+  },
   {
    "Date": "Jul 01 2020",
    "NAV": "61.8732",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.02",
    "Total Net Assets": "269,798,181.35",
    "Index Level": "2,611.93"
-  },
-  {
-   "Date": "Jul 13 2016",
-   "NAV": "60.4776",
-   "Close": "60.51",
-   "Volume": "21,047",
-   "Premium/Discount": "0.03",
-   "Total Net Assets": "268,407,889.81",
-   "Index Level": "2,598.48"
   }
  ]
 }

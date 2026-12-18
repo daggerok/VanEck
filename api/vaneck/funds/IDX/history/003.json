@@ -2,7 +2,7 @@
  "ticker": "IDX",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4885,
+ "totalRows": 4886,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 02 2020",
+   "NAV": "16.7915",
+   "Close": "16.52",
+   "Volume": "8,335",
+   "Premium/Discount": "-0.27",
+   "Total Net Assets": "28,545,505.19",
+   "Index Level": "8,517.24"
+  },
   {
    "Date": "Jul 01 2020",
    "NAV": "16.6998",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.20",
    "Total Net Assets": "109,310,966.71",
    "Index Level": "10,290.52"
-  },
-  {
-   "Date": "Jul 13 2016",
-   "NAV": "22.4928",
-   "Close": "22.55",
-   "Volume": "21,151",
-   "Premium/Discount": "0.06",
-   "Total Net Assets": "110,214,925.43",
-   "Index Level": "10,382.40"
   }
  ]
 }

@@ -9,28 +9,28 @@
  "ter": "0.67%",
  "terValue": 0.67,
  "nav": {
-  "display": "$22.85",
-  "value": 22.85,
-  "asOfDate": "Dec 16 2026"
+  "display": "$24.25",
+  "value": 24.25,
+  "asOfDate": "Dec 17 2026"
  },
- "navValue": 22.85,
+ "navValue": 24.25,
  "aum": {
-  "display": "$35.18M",
-  "value": 35182192.86,
-  "asOfDate": "Dec 16 2026",
+  "display": "$35.17M",
+  "value": 35169704.11,
+  "asOfDate": "Dec 17 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 35182192.86,
- "asOfDate": "Dec 16 2026",
+ "aumValue": 35169704.11,
+ "asOfDate": "Dec 17 2026",
  "inceptionDate": "May 13 2025",
  "exchange": "Cboe BZX",
- "closePrice": "$22.75",
- "closePriceValue": 22.75,
+ "closePrice": "$24.18",
+ "closePriceValue": 24.18,
  "premiumDiscount": {
-  "display": "-0.10%",
-  "value": -0.1
+  "display": "-0.07%",
+  "value": -0.07
  },
- "premiumDiscountValue": -0.1,
+ "premiumDiscountValue": -0.07,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -51,9 +51,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 16 2026",
-   "ytd": -34.09,
-   "ytdText": "-34.09%",
+   "asOfDate": "Dec 17 2026",
+   "ytd": -30.02,
+   "ytdText": "-30.02%",
    "yr1": -33.72,
    "yr3": null,
    "yr5": null,
@@ -71,7 +71,7 @@
   }
  },
  "metrics": {
-  "ytd": -34.09,
+  "ytd": -30.02,
   "tr1y": -33.72,
   "tr3y": null,
   "tr5y": null,
@@ -89,7 +89,7 @@
   "secYield": -0.44,
   "secYieldText": "-0.44%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-16",
+  "ytdAsOf": "2026-12-17",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -97,7 +97,7 @@
  "providerCategory": "Equity Thematic",
  "terGross": "0.69%",
  "terGrossValue": 0.69,
- "netAssetsAsOf": "Dec 16 2026",
+ "netAssetsAsOf": "Dec 17 2026",
  "holdings": {
   "totalRows": 43,
   "pageSize": 250,
@@ -109,16 +109,16 @@
   ]
  },
  "history": {
-  "totalRows": 583,
+  "totalRows": 584,
   "pageSize": 1000,
-  "asOfDate": "Dec 16 2026",
+  "asOfDate": "Dec 17 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/onchain-economy-etf-node/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 35180000,
+ "totalNetAssets": 35170000,
  "categoryPath": "Equity > Equity Thematic",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
@@ -155,16 +155,16 @@
   "grossValue": 0.69
  },
  "marketPrice": {
-  "display": "$22.75",
-  "value": 22.75,
-  "asOfDate": "Dec 16 2026"
+  "display": "$24.18",
+  "value": 24.18,
+  "asOfDate": "Dec 17 2026"
  },
  "yields": {
   "dividendYield": 0.92,
   "dividendYieldText": "0.92%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 1.28,
-  "indicatedYieldText": "1.28%",
+  "indicatedYield": 1.21,
+  "indicatedYieldText": "1.21%",
   "distributionYield": 0.92,
   "distributionYieldText": "0.92%",
   "yield12M": 1.16,
