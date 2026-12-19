@@ -9,28 +9,28 @@
  "ter": "0.58%",
  "terValue": 0.58,
  "nav": {
-  "display": "$36.79",
-  "value": 36.79,
-  "asOfDate": "Dec 17 2026"
+  "display": "$36.94",
+  "value": 36.94,
+  "asOfDate": "Dec 18 2026"
  },
- "navValue": 36.79,
+ "navValue": 36.94,
  "aum": {
-  "display": "$71.75M",
-  "value": 71747554.51,
-  "asOfDate": "Dec 17 2026",
+  "display": "$72.04M",
+  "value": 72036541.33,
+  "asOfDate": "Dec 18 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 71747554.51,
- "asOfDate": "Dec 17 2026",
+ "aumValue": 72036541.33,
+ "asOfDate": "Dec 18 2026",
  "inceptionDate": "Jul 13 2015",
  "exchange": "Cboe BZX",
- "closePrice": "$36.64",
- "closePriceValue": 36.64,
+ "closePrice": "$36.84",
+ "closePriceValue": 36.84,
  "premiumDiscount": {
-  "display": "-0.15%",
-  "value": -0.15
+  "display": "-0.10%",
+  "value": -0.1
  },
- "premiumDiscountValue": -0.15,
+ "premiumDiscountValue": -0.1,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -40,6 +40,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 21 2026",
+    "Payable Date": "Dec 23 2026",
+    "Dividend": "$1.1579"
+   },
    {
     "Ex-Date": "Dec 22 2025",
     "Payable Date": "Dec 26 2025",
@@ -101,9 +106,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 17 2026",
-   "ytd": 0.76,
-   "ytdText": "0.76%",
+   "asOfDate": "Dec 18 2026",
+   "ytd": 1.17,
+   "ytdText": "1.17%",
    "yr1": 1.62,
    "yr3": 9.73,
    "yr5": 6.43,
@@ -121,7 +126,7 @@
   }
  },
  "metrics": {
-  "ytd": 0.76,
+  "ytd": 1.17,
   "tr1y": 1.62,
   "tr3y": 32.12,
   "tr5y": 36.58,
@@ -139,7 +144,7 @@
   "secYield": 2.07,
   "secYieldText": "2.07%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-17",
+  "ytdAsOf": "2026-12-18",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -147,7 +152,7 @@
  "providerCategory": "Moat Investing",
  "terGross": "0.63%",
  "terGrossValue": 0.63,
- "netAssetsAsOf": "Dec 17 2026",
+ "netAssetsAsOf": "Dec 18 2026",
  "holdings": {
   "totalRows": 60,
   "pageSize": 250,
@@ -159,9 +164,9 @@
   ]
  },
  "history": {
-  "totalRows": 3254,
+  "totalRows": 3255,
   "pageSize": 1000,
-  "asOfDate": "Dec 17 2026",
+  "asOfDate": "Dec 18 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/morningstar-international-moat-etf-moti/downloads/fundhistoprices/)",
   "pageCount": 4,
   "pages": [
@@ -171,7 +176,7 @@
    "history/004.json"
   ]
  },
- "totalNetAssets": 71750000,
+ "totalNetAssets": 72040000,
  "categoryPath": "Equity > Moat Investing",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
@@ -208,16 +213,16 @@
   "grossValue": 0.63
  },
  "marketPrice": {
-  "display": "$36.64",
-  "value": 36.64,
-  "asOfDate": "Dec 17 2026"
+  "display": "$36.84",
+  "value": 36.84,
+  "asOfDate": "Dec 18 2026"
  },
  "yields": {
   "dividendYield": 3.38,
   "dividendYieldText": "3.38%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 3.21,
-  "indicatedYieldText": "3.21%",
+  "indicatedYield": 3.13,
+  "indicatedYieldText": "3.13%",
   "distributionYield": 3.38,
   "distributionYieldText": "3.38%",
   "yield12M": 3.01,

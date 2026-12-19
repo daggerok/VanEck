@@ -9,28 +9,28 @@
  "ter": "0.30%",
  "terValue": 0.3,
  "nav": {
-  "display": "$75.59",
-  "value": 75.59,
-  "asOfDate": "Dec 17 2026"
+  "display": "$76.10",
+  "value": 76.1,
+  "asOfDate": "Dec 18 2026"
  },
- "navValue": 75.59,
+ "navValue": 76.1,
  "aum": {
-  "display": "$3.78M",
-  "value": 3779280.74,
-  "asOfDate": "Dec 17 2026",
+  "display": "$3.81M",
+  "value": 3805203.46,
+  "asOfDate": "Dec 18 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 3779280.74,
- "asOfDate": "Dec 17 2026",
+ "aumValue": 3805203.46,
+ "asOfDate": "Dec 18 2026",
  "inceptionDate": "Apr 01 2026",
  "exchange": "NASDAQ",
- "closePrice": "$76.09",
- "closePriceValue": 76.09,
+ "closePrice": "$76.29",
+ "closePriceValue": 76.29,
  "premiumDiscount": {
-  "display": "0.50%",
-  "value": 0.5
+  "display": "0.19%",
+  "value": 0.19
  },
- "premiumDiscountValue": 0.5,
+ "premiumDiscountValue": 0.19,
  "distributions": {
   "frequency": "Semiannually",
   "paymentsPerYear": 2,
@@ -40,6 +40,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 21 2026",
+    "Payable Date": "Dec 23 2026",
+    "Dividend": "$0.7600"
+   },
    {
     "Ex-Date": "Jul 01 2026",
     "Payable Date": "Jul 07 2026",
@@ -95,7 +100,7 @@
  "providerCategory": "Country/Regional",
  "terGross": "0.30%",
  "terGrossValue": 0.3,
- "netAssetsAsOf": "Dec 17 2026",
+ "netAssetsAsOf": "Dec 18 2026",
  "holdings": {
   "totalRows": 111,
   "pageSize": 250,
@@ -107,16 +112,16 @@
   ]
  },
  "history": {
-  "totalRows": 261,
+  "totalRows": 262,
   "pageSize": 1000,
-  "asOfDate": "Dec 17 2026",
+  "asOfDate": "Dec 18 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/msci-eafe-analyst-sentiment-etf-vefa/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 3780000,
+ "totalNetAssets": 3810000,
  "indexTicker": "NU763972",
  "indexName": "MSCI EAFE Analyst Sentiment Select Index",
  "categoryPath": "Equity > Country/Regional",
@@ -155,16 +160,16 @@
   "grossValue": 0.3
  },
  "marketPrice": {
-  "display": "$76.09",
-  "value": 76.09,
-  "asOfDate": "Dec 17 2026"
+  "display": "$76.29",
+  "value": 76.29,
+  "asOfDate": "Dec 18 2026"
  },
  "yields": {
   "dividendYield": 0.76,
   "dividendYieldText": "0.76%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 1.65,
-  "indicatedYieldText": "1.65%",
+  "indicatedYield": 2,
+  "indicatedYieldText": "2.00%",
   "distributionYield": 0.76,
   "distributionYieldText": "0.76%",
   "yield12M": null,

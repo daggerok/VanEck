@@ -11,17 +11,17 @@
  "nav": {
   "display": "$0.40",
   "value": 0.4,
-  "asOfDate": "Dec 17 2026"
+  "asOfDate": "Dec 18 2026"
  },
  "navValue": 0.4,
  "aum": {
-  "display": "$351743.45",
-  "value": 351743.45,
-  "asOfDate": "Dec 17 2026",
+  "display": "$351782.95",
+  "value": 351782.95,
+  "asOfDate": "Dec 18 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 351743.45,
- "asOfDate": "Dec 17 2026",
+ "aumValue": 351782.95,
+ "asOfDate": "Dec 18 2026",
  "inceptionDate": "Apr 13 2011",
  "exchange": "—",
  "closePrice": "—",
@@ -40,6 +40,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 21 2026",
+    "Payable Date": "Dec 23 2026",
+    "Dividend": "$0.0161"
+   },
    {
     "Ex-Date": "Dec 22 2025",
     "Payable Date": "Dec 26 2025",
@@ -131,9 +136,9 @@
  "returns": {
   "derivedFrom": "official VanEck Investment Finder month-end returns (NAV, as of Aug 31 2026); fund in liquidation — cumulative tenors not published",
   "monthEnd": {
-   "asOfDate": "Dec 17 2026",
-   "ytd": 3.34,
-   "ytdText": "3.34%",
+   "asOfDate": "Dec 18 2026",
+   "ytd": 3.35,
+   "ytdText": "3.35%",
    "yr1": 213.06,
    "yr3": 181.4,
    "yr5": -22.25,
@@ -146,7 +151,7 @@
   }
  },
  "metrics": {
-  "ytd": 3.34,
+  "ytd": 3.35,
   "tr1y": 213.06,
   "tr3y": null,
   "tr5y": null,
@@ -155,16 +160,16 @@
   "cagr5y": -22.25,
   "cagr10y": -7.78,
   "siAnn": -10.15,
-  "dividendYield": null,
-  "dividendYieldText": "—",
+  "dividendYield": 4.02,
+  "dividendYieldText": "4.02%",
   "distributionYield": null,
   "distributionYieldText": "—",
   "yield12M": null,
   "yield12MText": "—",
   "secYield": null,
   "secYieldText": "—",
-  "dividendYieldBasis": null,
-  "ytdAsOf": "2026-12-17",
+  "dividendYieldBasis": "indicated",
+  "ytdAsOf": "2026-12-18",
   "returnsBasis": "official VanEck Investment Finder month-end returns (NAV, as of Aug 31 2026); fund in liquidation — cumulative tenors not published",
   "performanceAsOf": "2026-08-31"
  },
@@ -172,7 +177,7 @@
  "providerCategory": "Country/Regional",
  "terGross": "9.50%",
  "terGrossValue": 9.5,
- "netAssetsAsOf": "Dec 17 2026",
+ "netAssetsAsOf": "Dec 18 2026",
  "holdings": {
   "totalRows": 25,
   "pageSize": 250,
@@ -184,9 +189,9 @@
   ]
  },
  "history": {
-  "totalRows": 4321,
+  "totalRows": 4322,
   "pageSize": 1000,
-  "asOfDate": "Dec 17 2026",
+  "asOfDate": "Dec 18 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/russia-small-cap-etf-rsxj/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -197,7 +202,7 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 351740,
+ "totalNetAssets": 351780,
  "categoryPath": "Equity > Country/Regional",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
@@ -236,14 +241,14 @@
  "marketPrice": {
   "display": "—",
   "value": null,
-  "asOfDate": "Dec 17 2026"
+  "asOfDate": "Dec 18 2026"
  },
  "yields": {
-  "dividendYield": null,
-  "dividendYieldText": "—",
-  "dividendYieldKind": "no current yield: VanEck prints `--` and no recent distribution can be annualised",
-  "indicatedYield": null,
-  "indicatedYieldText": "—",
+  "dividendYield": 4.02,
+  "dividendYieldText": "4.02%",
+  "dividendYieldKind": "indicated (latest distribution x payments per year / NAV), from VanEck Distribution History (official)",
+  "indicatedYield": 4.02,
+  "indicatedYieldText": "4.02%",
   "distributionYield": null,
   "distributionYieldText": "—",
   "yield12M": null,

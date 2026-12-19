@@ -2,7 +2,7 @@
  "ticker": "DURA",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 2421,
+ "totalRows": 2422,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 23 2024",
+   "NAV": "31.6527",
+   "Close": "31.64",
+   "Volume": "",
+   "Premium/Discount": "-0.01",
+   "Total Net Assets": "58,557,461.57",
+   "Index Level": "4,341.68"
+  },
   {
    "Date": "Mar 22 2024",
    "NAV": "31.6527",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.01",
    "Total Net Assets": "30,580,586.83",
    "Index Level": "3,078.98"
-  },
-  {
-   "Date": "Jul 06 2020",
-   "NAV": "25.7580",
-   "Close": "25.76",
-   "Volume": "5,795",
-   "Premium/Discount": "0.00",
-   "Total Net Assets": "30,909,598.93",
-   "Index Level": "3,112.00"
   }
  ]
 }
