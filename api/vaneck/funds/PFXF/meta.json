@@ -906,7 +906,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": -3.08,
+   "ytdText": "-3.08%",
    "yr1": -2.52,
    "yr3": 4.9,
    "yr5": 1.44,
@@ -924,7 +926,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -3.08,
   "tr1y": -2.52,
   "tr3y": 15.44,
   "tr5y": 7.4,
@@ -942,7 +944,7 @@
   "secYield": 6.6,
   "secYieldText": "6.60%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -954,7 +956,7 @@
  "holdings": {
   "totalRows": 121,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/preferred-securities-ex-financials-etf-pfxf/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

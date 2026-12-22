@@ -136,7 +136,9 @@
  "returns": {
   "derivedFrom": "official VanEck Investment Finder month-end returns (NAV, as of Aug 31 2026); fund in liquidation — cumulative tenors not published",
   "monthEnd": {
-   "asOfDate": "Aug 31 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": -0.8,
+   "ytdText": "-0.80%",
    "yr1": 213.06,
    "yr3": 181.4,
    "yr5": -22.25,
@@ -149,7 +151,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -0.8,
   "tr1y": 213.06,
   "tr3y": null,
   "tr5y": null,
@@ -167,7 +169,7 @@
   "secYield": null,
   "secYieldText": "—",
   "dividendYieldBasis": "indicated",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Investment Finder month-end returns (NAV, as of Aug 31 2026); fund in liquidation — cumulative tenors not published",
   "performanceAsOf": "2026-08-31"
  },
@@ -179,7 +181,7 @@
  "holdings": {
   "totalRows": 25,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/russia-small-cap-etf-rsxj/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

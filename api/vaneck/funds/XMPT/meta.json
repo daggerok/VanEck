@@ -966,7 +966,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": -9.97,
+   "ytdText": "-9.97%",
    "yr1": -4.89,
    "yr3": 4.18,
    "yr5": -2.92,
@@ -984,7 +986,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -9.97,
   "tr1y": -4.89,
   "tr3y": 13.08,
   "tr5y": -13.77,
@@ -1002,7 +1004,7 @@
   "secYield": 7.11,
   "secYieldText": "7.11%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -1012,9 +1014,9 @@
  "terGrossValue": 1.97,
  "netAssetsAsOf": "Dec 21 2026",
  "holdings": {
-  "totalRows": 36,
+  "totalRows": 37,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/cef-municipal-income-etf-xmpt/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

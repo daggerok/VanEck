@@ -406,7 +406,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": -1.5,
+   "ytdText": "-1.50%",
    "yr1": -1.32,
    "yr3": 4.42,
    "yr5": 0.39,
@@ -424,7 +426,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -1.5,
   "tr1y": -1.32,
   "tr3y": 13.85,
   "tr5y": 1.97,
@@ -442,7 +444,7 @@
   "secYield": 5.87,
   "secYieldText": "5.87%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -454,7 +456,7 @@
  "holdings": {
   "totalRows": 378,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/moodys-analytics-ig-corporate-bond-etf-mig/downloads/holdings/)",
   "pageCount": 2,
   "pages": [

@@ -121,7 +121,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": 29.36,
+   "ytdText": "29.36%",
    "yr1": 27.68,
    "yr3": 41.5,
    "yr5": 24.83,
@@ -139,7 +141,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 29.36,
   "tr1y": 27.68,
   "tr3y": 183.32,
   "tr5y": 203.09,
@@ -157,7 +159,7 @@
   "secYield": 0.17,
   "secYieldText": "0.17%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -169,7 +171,7 @@
  "holdings": {
   "totalRows": 27,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

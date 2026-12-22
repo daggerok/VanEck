@@ -136,7 +136,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": -3.66,
+   "ytdText": "-3.66%",
    "yr1": -4.27,
    "yr3": 8.16,
    "yr5": -4.84,
@@ -154,7 +156,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -3.66,
   "tr1y": -4.27,
   "tr3y": 26.53,
   "tr5y": -21.97,
@@ -172,7 +174,7 @@
   "secYield": 0.59,
   "secYieldText": "0.59%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -182,9 +184,9 @@
  "terGrossValue": 0.64,
  "netAssetsAsOf": "Dec 21 2026",
  "holdings": {
-  "totalRows": 58,
+  "totalRows": 60,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/low-carbon-energy-etf-smog/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

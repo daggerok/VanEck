@@ -126,7 +126,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": -18.27,
+   "ytdText": "-18.27%",
    "yr1": -11.78,
    "yr3": 37.15,
    "yr5": 18.91,
@@ -144,7 +146,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -18.27,
   "tr1y": -11.78,
   "tr3y": 157.98,
   "tr5y": 137.71,
@@ -162,7 +164,7 @@
   "secYield": 0.26,
   "secYieldText": "0.26%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -172,9 +174,9 @@
  "terGrossValue": 0.52,
  "netAssetsAsOf": "Dec 21 2026",
  "holdings": {
-  "totalRows": 159,
+  "totalRows": 161,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/junior-gold-miners-etf-gdxj/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

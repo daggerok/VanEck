@@ -71,7 +71,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": 9.23,
+   "ytdText": "9.23%",
    "yr1": 6.4,
    "yr3": null,
    "yr5": null,
@@ -89,7 +91,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 9.23,
   "tr1y": 6.4,
   "tr3y": null,
   "tr5y": null,
@@ -107,7 +109,7 @@
   "secYield": 0.33,
   "secYieldText": "0.33%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -117,9 +119,9 @@
  "terGrossValue": 0.14,
  "netAssetsAsOf": "Dec 21 2026",
  "holdings": {
-  "totalRows": 78,
+  "totalRows": 79,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/technology-trusector-etf-trut/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

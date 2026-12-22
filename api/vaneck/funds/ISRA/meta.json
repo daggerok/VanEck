@@ -116,7 +116,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": 11.88,
+   "ytdText": "11.88%",
    "yr1": 11.47,
    "yr3": 25.19,
    "yr5": 6.68,
@@ -134,7 +136,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 11.88,
   "tr1y": 11.47,
   "tr3y": 96.23,
   "tr5y": 38.14,
@@ -152,7 +154,7 @@
   "secYield": 1.07,
   "secYieldText": "1.07%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -162,9 +164,9 @@
  "terGrossValue": 0.64,
  "netAssetsAsOf": "Dec 21 2026",
  "holdings": {
-  "totalRows": 82,
+  "totalRows": 84,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/israel-etf-isra/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

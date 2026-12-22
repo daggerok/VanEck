@@ -326,7 +326,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": 13.47,
+   "ytdText": "13.47%",
    "yr1": 19.41,
    "yr3": 17.52,
    "yr5": 13.1,
@@ -344,7 +346,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 13.47,
   "tr1y": 19.41,
   "tr3y": 62.29,
   "tr5y": 85.08,
@@ -362,7 +364,7 @@
   "secYield": 1.87,
   "secYieldText": "1.87%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -372,9 +374,9 @@
  "terGrossValue": 0.36,
  "netAssetsAsOf": "Dec 21 2026",
  "holdings": {
-  "totalRows": 27,
+  "totalRows": 26,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/pharmaceutical-etf-pph/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

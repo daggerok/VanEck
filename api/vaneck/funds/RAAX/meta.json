@@ -91,7 +91,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": -0.02,
+   "ytdText": "-0.02%",
    "yr1": 5.96,
    "yr3": 15.32,
    "yr5": 11.1,
@@ -109,7 +111,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -0.02,
   "tr1y": 5.96,
   "tr3y": 53.35,
   "tr5y": 69.29,
@@ -127,7 +129,7 @@
   "secYield": 1.98,
   "secYieldText": "1.98%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -139,7 +141,7 @@
  "holdings": {
   "totalRows": 202,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/real-assets-etf-raax/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

@@ -1171,7 +1171,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": 0.9,
+   "ytdText": "0.90%",
    "yr1": 1.86,
    "yr3": 2.86,
    "yr5": 1.3,
@@ -1189,7 +1191,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 0.9,
   "tr1y": 1.86,
   "tr3y": 8.83,
   "tr5y": 6.67,
@@ -1207,7 +1209,7 @@
   "secYield": 3.31,
   "secYieldText": "3.31%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -1219,7 +1221,7 @@
  "holdings": {
   "totalRows": 390,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/short-muni-etf-smb/downloads/holdings/)",
   "pageCount": 2,
   "pages": [

@@ -1181,7 +1181,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": -3.46,
+   "ytdText": "-3.46%",
    "yr1": -0.68,
    "yr3": 1.96,
    "yr5": -1.74,
@@ -1199,7 +1201,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -3.46,
   "tr1y": -0.68,
   "tr3y": 6.01,
   "tr5y": -8.39,
@@ -1217,7 +1219,7 @@
   "secYield": 4.8,
   "secYieldText": "4.80%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -1227,9 +1229,9 @@
  "terGrossValue": 0.24,
  "netAssetsAsOf": "Dec 21 2026",
  "holdings": {
-  "totalRows": 707,
+  "totalRows": 714,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/long-muni-etf-mln/downloads/holdings/)",
   "pageCount": 3,
   "pages": [

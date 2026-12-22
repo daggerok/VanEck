@@ -121,7 +121,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": -37.86,
+   "ytdText": "-37.86%",
    "yr1": -37.05,
    "yr3": -5.71,
    "yr5": -16.13,
@@ -139,7 +141,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -37.86,
   "tr1y": -37.05,
   "tr3y": -16.16,
   "tr5y": -58.5,
@@ -157,7 +159,7 @@
   "secYield": 0.51,
   "secYieldText": "0.51%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -169,7 +171,7 @@
  "holdings": {
   "totalRows": 39,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/rare-earth-strategic-metals-etf-remx/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

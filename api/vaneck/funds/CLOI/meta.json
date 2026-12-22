@@ -311,7 +311,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
+   "asOfDate": "Dec 21 2026",
+   "ytd": 4.9,
+   "ytdText": "4.90%",
    "yr1": 5.51,
    "yr3": 6.43,
    "yr5": null,
@@ -329,7 +331,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 4.9,
   "tr1y": 5.51,
   "tr3y": 20.56,
   "tr5y": null,
@@ -347,7 +349,7 @@
   "secYield": 5.18,
   "secYieldText": "5.18%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-21",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -359,7 +361,7 @@
  "holdings": {
   "totalRows": 208,
   "pageSize": 250,
-  "asOfDate": "Dec 18 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/clo-etf-cloi/downloads/holdings/)",
   "pageCount": 1,
   "pages": [

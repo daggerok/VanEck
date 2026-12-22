@@ -17,27 +17,27 @@
  ],
  "rows": [
   {
-   "Name": "Credit Agricole Sa",
-   "Maturity": "Sep 11 2028",
-   "Identifier": "BBG01PL2NLC0",
-   "Coupon": "5.359",
-   "Asset Category": "Bond",
-   "Par Value": "5,520,000",
-   "Market Value": "$5,543,932.29",
-   "Weight": "0.14%",
-   "Country": "France",
-   "Currency": "USD"
-  },
-  {
    "Name": "Eli Lilly & Co",
    "Maturity": "May 20 2029",
    "Identifier": "BBG02243NG74",
    "Coupon": "4.098",
    "Asset Category": "Bond",
    "Par Value": "5,525,000",
-   "Market Value": "$5,533,387.58",
+   "Market Value": "$5,534,108.04",
    "Weight": "0.14%",
    "Country": "United States",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Bank Of Montreal",
+   "Maturity": "Sep 22 2028",
+   "Identifier": "BBG01X9W41J9",
+   "Coupon": "4.666",
+   "Asset Category": "Bond",
+   "Par Value": "5,520,000",
+   "Market Value": "$5,528,271.14",
+   "Weight": "0.14%",
+   "Country": "Canada",
    "Currency": "USD"
   },
   {
@@ -47,7 +47,7 @@
    "Coupon": "4.480",
    "Asset Category": "Bond",
    "Par Value": "5,525,000",
-   "Market Value": "$5,507,931.65",
+   "Market Value": "$5,508,667.16",
    "Weight": "0.14%",
    "Country": "Japan",
    "Currency": "USD"
@@ -59,7 +59,7 @@
    "Coupon": "4.931",
    "Asset Category": "Bond",
    "Par Value": "5,450,000",
-   "Market Value": "$5,479,451.46",
+   "Market Value": "$5,480,194.96",
    "Weight": "0.14%",
    "Country": "Netherlands",
    "Currency": "USD"
@@ -71,21 +71,9 @@
    "Coupon": "4.258",
    "Asset Category": "Bond",
    "Par Value": "5,425,000",
-   "Market Value": "$5,419,062.06",
+   "Market Value": "$5,423,933.16",
    "Weight": "0.14%",
    "Country": "United States",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Korea National Oil Corp",
-   "Maturity": "Sep 29 2028",
-   "Identifier": "BBG01XH42140",
-   "Coupon": "4.336",
-   "Asset Category": "Bond",
-   "Par Value": "5,300,000",
-   "Market Value": "$5,364,913.35",
-   "Weight": "0.14%",
-   "Country": "South Korea",
    "Currency": "USD"
   },
   {
@@ -95,9 +83,21 @@
    "Coupon": "4.488",
    "Asset Category": "Bond",
    "Par Value": "5,300,000",
-   "Market Value": "$5,364,149.69",
+   "Market Value": "$5,364,823.54",
    "Weight": "0.14%",
    "Country": "Singapore",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Korea National Oil Corp",
+   "Maturity": "Sep 29 2028",
+   "Identifier": "BBG01XH42140",
+   "Coupon": "4.336",
+   "Asset Category": "Bond",
+   "Par Value": "5,300,000",
+   "Market Value": "$5,363,894.72",
+   "Weight": "0.14%",
+   "Country": "South Korea",
    "Currency": "USD"
   },
   {
@@ -107,7 +107,7 @@
    "Coupon": "5.021",
    "Asset Category": "Bond",
    "Par Value": "5,525,000",
-   "Market Value": "$5,283,205.28",
+   "Market Value": "$5,294,627.54",
    "Weight": "0.13%",
    "Country": "United States",
    "Currency": "USD"
@@ -119,7 +119,7 @@
    "Coupon": "4.730",
    "Asset Category": "Bond",
    "Par Value": "5,470,000",
-   "Market Value": "$5,273,577.16",
+   "Market Value": "$5,288,704.58",
    "Weight": "0.13%",
    "Country": "United States",
    "Currency": "USD"
@@ -131,7 +131,7 @@
    "Coupon": "4.828",
    "Asset Category": "Bond",
    "Par Value": "5,030,000",
-   "Market Value": "$5,100,197.24",
+   "Market Value": "$5,100,839.11",
    "Weight": "0.13%",
    "Country": "Australia",
    "Currency": "USD"
@@ -143,7 +143,7 @@
    "Coupon": "4.759",
    "Asset Category": "Bond",
    "Par Value": "4,975,000",
-   "Market Value": "$5,030,761.05",
+   "Market Value": "$5,031,418.26",
    "Weight": "0.13%",
    "Country": "Canada",
    "Currency": "USD"
@@ -155,21 +155,9 @@
    "Coupon": "4.450",
    "Asset Category": "Bond",
    "Par Value": "5,000,000",
-   "Market Value": "$5,026,889.46",
+   "Market Value": "$5,027,542.06",
    "Weight": "0.13%",
    "Country": "Australia",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Athene Global Funding",
-   "Maturity": "Sep 22 2028",
-   "Identifier": "BBG025BCH8D7",
-   "Coupon": "4.809",
-   "Asset Category": "Bond",
-   "Par Value": "4,975,000",
-   "Market Value": "$5,016,078.93",
-   "Weight": "0.13%",
-   "Country": "United States",
    "Currency": "USD"
   },
   {
@@ -179,7 +167,7 @@
    "Coupon": "4.317",
    "Asset Category": "Bond",
    "Par Value": "4,975,000",
-   "Market Value": "$4,992,645.91",
+   "Market Value": "$4,993,391.57",
    "Weight": "0.13%",
    "Country": "United States",
    "Currency": "USD"
@@ -191,7 +179,7 @@
    "Coupon": "4.315",
    "Asset Category": "Bond",
    "Par Value": "4,975,000",
-   "Market Value": "$4,981,873.78",
+   "Market Value": "$4,982,531.91",
    "Weight": "0.13%",
    "Country": "United States",
    "Currency": "USD"
@@ -203,9 +191,21 @@
    "Coupon": "4.198",
    "Asset Category": "Bond",
    "Par Value": "4,975,000",
-   "Market Value": "$4,979,977.55",
+   "Market Value": "$4,980,648.71",
    "Weight": "0.13%",
    "Country": "Sweden",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Athene Global Funding",
+   "Maturity": "Sep 22 2028",
+   "Identifier": "BBG025BCH8D7",
+   "Coupon": "4.809",
+   "Asset Category": "Bond",
+   "Par Value": "4,975,000",
+   "Market Value": "$4,957,140.79",
+   "Weight": "0.13%",
+   "Country": "United States",
    "Currency": "USD"
   },
   {
@@ -215,7 +215,7 @@
    "Coupon": "4.632",
    "Asset Category": "Bond",
    "Par Value": "4,900,000",
-   "Market Value": "$4,936,760.91",
+   "Market Value": "$4,937,479.42",
    "Weight": "0.13%",
    "Country": "Japan",
    "Currency": "USD"
@@ -227,7 +227,7 @@
    "Coupon": "4.639",
    "Asset Category": "Bond",
    "Par Value": "4,455,000",
-   "Market Value": "$4,501,852.88",
+   "Market Value": "$4,502,552.31",
    "Weight": "0.11%",
    "Country": "Spain",
    "Currency": "USD"
@@ -236,10 +236,10 @@
    "Name": "Santander Holdings Usa Inc",
    "Maturity": "Mar 20 2029",
    "Identifier": "BBG01SWJJ5F2",
-   "Coupon": "5.525",
+   "Coupon": "5.812",
    "Asset Category": "Bond",
    "Par Value": "4,461,000",
-   "Market Value": "$4,496,210.85",
+   "Market Value": "$4,497,057.57",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -251,21 +251,9 @@
    "Coupon": "5.227",
    "Asset Category": "Bond",
    "Par Value": "4,424,000",
-   "Market Value": "$4,496,163.57",
+   "Market Value": "$4,496,766.29",
    "Weight": "0.11%",
    "Country": "United States",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Canadian Imperial Bank Of Commerce",
-   "Maturity": "Mar 30 2029",
-   "Identifier": "BBG01T1YKRD3",
-   "Coupon": "4.938",
-   "Asset Category": "Bond",
-   "Par Value": "4,425,000",
-   "Market Value": "$4,493,956.03",
-   "Weight": "0.11%",
-   "Country": "Canada",
    "Currency": "USD"
   },
   {
@@ -275,9 +263,21 @@
    "Coupon": "4.659",
    "Asset Category": "Bond",
    "Par Value": "4,435,000",
-   "Market Value": "$4,492,595.21",
+   "Market Value": "$4,494,591.26",
    "Weight": "0.11%",
    "Country": "Netherlands",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Canadian Imperial Bank Of Commerce",
+   "Maturity": "Mar 30 2029",
+   "Identifier": "BBG01T1YKRD3",
+   "Coupon": "4.938",
+   "Asset Category": "Bond",
+   "Par Value": "4,425,000",
+   "Market Value": "$4,494,566.54",
+   "Weight": "0.11%",
+   "Country": "Canada",
    "Currency": "USD"
   },
   {
@@ -287,21 +287,9 @@
    "Coupon": "5.339",
    "Asset Category": "Bond",
    "Par Value": "4,430,000",
-   "Market Value": "$4,484,428.29",
+   "Market Value": "$4,485,078.23",
    "Weight": "0.11%",
    "Country": "France",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Massmutual Global Funding Ii",
-   "Maturity": "Jan 22 2029",
-   "Identifier": "BBG01ZKYSC89",
-   "Coupon": "4.626",
-   "Asset Category": "Bond",
-   "Par Value": "4,450,000",
-   "Market Value": "$4,482,653.12",
-   "Weight": "0.11%",
-   "Country": "United States",
    "Currency": "USD"
   },
   {
@@ -311,9 +299,21 @@
    "Coupon": "5.059",
    "Asset Category": "Bond",
    "Par Value": "4,425,000",
-   "Market Value": "$4,479,861.40",
+   "Market Value": "$4,480,476.72",
    "Weight": "0.11%",
    "Country": "United Kingdom",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Massmutual Global Funding Ii",
+   "Maturity": "Jan 22 2029",
+   "Identifier": "BBG01ZKYSC89",
+   "Coupon": "4.626",
+   "Asset Category": "Bond",
+   "Par Value": "4,450,000",
+   "Market Value": "$4,477,912.20",
+   "Weight": "0.11%",
+   "Country": "United States",
    "Currency": "USD"
   },
   {
@@ -323,7 +323,7 @@
    "Coupon": "4.458",
    "Asset Category": "Bond",
    "Par Value": "4,425,000",
-   "Market Value": "$4,469,206.08",
+   "Market Value": "$4,469,789.89",
    "Weight": "0.11%",
    "Country": "Canada",
    "Currency": "USD"
@@ -335,7 +335,7 @@
    "Coupon": "4.627",
    "Asset Category": "Bond",
    "Par Value": "4,425,000",
-   "Market Value": "$4,464,804.71",
+   "Market Value": "$4,465,399.22",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -347,7 +347,7 @@
    "Coupon": "4.289",
    "Asset Category": "Bond",
    "Par Value": "4,423,000",
-   "Market Value": "$4,460,033.70",
+   "Market Value": "$4,460,599.19",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -359,7 +359,7 @@
    "Coupon": "4.820",
    "Asset Category": "Bond",
    "Par Value": "4,444,000",
-   "Market Value": "$4,458,563.31",
+   "Market Value": "$4,459,139.57",
    "Weight": "0.11%",
    "Country": "Japan",
    "Currency": "USD"
@@ -371,7 +371,7 @@
    "Coupon": "4.809",
    "Asset Category": "Bond",
    "Par Value": "4,425,000",
-   "Market Value": "$4,457,046.16",
+   "Market Value": "$4,457,645.38",
    "Weight": "0.11%",
    "Country": "Canada",
    "Currency": "USD"
@@ -383,7 +383,7 @@
    "Coupon": "5.114",
    "Asset Category": "Bond",
    "Par Value": "4,429,000",
-   "Market Value": "$4,455,802.90",
+   "Market Value": "$4,456,419.89",
    "Weight": "0.11%",
    "Country": "Japan",
    "Currency": "USD"
@@ -395,7 +395,7 @@
    "Coupon": "4.236",
    "Asset Category": "Bond",
    "Par Value": "4,425,000",
-   "Market Value": "$4,453,775.59",
+   "Market Value": "$4,454,373.77",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -407,7 +407,7 @@
    "Coupon": "4.568",
    "Asset Category": "Bond",
    "Par Value": "4,415,000",
-   "Market Value": "$4,451,459.36",
+   "Market Value": "$4,452,032.36",
    "Weight": "0.11%",
    "Country": "Australia",
    "Currency": "USD"
@@ -419,7 +419,7 @@
    "Coupon": "4.745",
    "Asset Category": "Bond",
    "Par Value": "4,425,000",
-   "Market Value": "$4,450,922.58",
+   "Market Value": "$4,449,640.48",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -431,7 +431,7 @@
    "Coupon": "5.120",
    "Asset Category": "Bond",
    "Par Value": "4,423,000",
-   "Market Value": "$4,444,371.88",
+   "Market Value": "$4,444,974.65",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -443,7 +443,7 @@
    "Coupon": "4.476",
    "Asset Category": "Bond",
    "Par Value": "4,425,000",
-   "Market Value": "$4,442,034.35",
+   "Market Value": "$4,442,625.56",
    "Weight": "0.11%",
    "Country": "France",
    "Currency": "USD"
@@ -455,7 +455,7 @@
    "Coupon": "4.886",
    "Asset Category": "Bond",
    "Par Value": "4,398,000",
-   "Market Value": "$4,441,207.20",
+   "Market Value": "$4,441,776.70",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -467,7 +467,7 @@
    "Coupon": "4.801",
    "Asset Category": "Bond",
    "Par Value": "4,425,000",
-   "Market Value": "$4,441,006.02",
+   "Market Value": "$4,441,570.76",
    "Weight": "0.11%",
    "Country": "Australia",
    "Currency": "USD"
@@ -479,7 +479,7 @@
    "Coupon": "3.988",
    "Asset Category": "Bond",
    "Par Value": "4,425,000",
-   "Market Value": "$4,440,524.76",
+   "Market Value": "$4,440,724.94",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -491,7 +491,7 @@
    "Coupon": "4.146",
    "Asset Category": "Bond",
    "Par Value": "4,425,000",
-   "Market Value": "$4,434,800.51",
+   "Market Value": "$4,435,497.95",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -503,7 +503,7 @@
    "Coupon": "4.359",
    "Asset Category": "Bond",
    "Par Value": "4,415,000",
-   "Market Value": "$4,431,172.36",
+   "Market Value": "$4,431,732.98",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -515,7 +515,7 @@
    "Coupon": "4.275",
    "Asset Category": "Bond",
    "Par Value": "4,425,000",
-   "Market Value": "$4,426,301.70",
+   "Market Value": "$4,426,922.26",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -524,10 +524,10 @@
    "Name": "Athene Global Funding",
    "Maturity": "Sep 18 2028",
    "Identifier": "BBG01X7SJ8S9",
-   "Coupon": "4.912",
+   "Coupon": "5.201",
    "Asset Category": "Bond",
    "Par Value": "4,425,000",
-   "Market Value": "$4,417,882.06",
+   "Market Value": "$4,418,637.47",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -539,7 +539,7 @@
    "Coupon": "5.019",
    "Asset Category": "Bond",
    "Par Value": "4,330,000",
-   "Market Value": "$4,381,726.01",
+   "Market Value": "$4,382,370.35",
    "Weight": "0.11%",
    "Country": "Spain",
    "Currency": "USD"
@@ -551,7 +551,7 @@
    "Coupon": "4.498",
    "Asset Category": "Bond",
    "Par Value": "4,350,000",
-   "Market Value": "$4,377,220.76",
+   "Market Value": "$4,377,775.21",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -563,7 +563,7 @@
    "Coupon": "4.605",
    "Asset Category": "Bond",
    "Par Value": "4,350,000",
-   "Market Value": "$4,372,390.42",
+   "Market Value": "$4,372,960.65",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -575,7 +575,7 @@
    "Coupon": "4.896",
    "Asset Category": "Bond",
    "Par Value": "4,319,000",
-   "Market Value": "$4,364,026.32",
+   "Market Value": "$4,364,597.85",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -587,7 +587,7 @@
    "Coupon": "4.454",
    "Asset Category": "Bond",
    "Par Value": "4,320,000",
-   "Market Value": "$4,328,886.47",
+   "Market Value": "$4,329,468.43",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -599,7 +599,7 @@
    "Coupon": "4.769",
    "Asset Category": "Bond",
    "Par Value": "4,225,000",
-   "Market Value": "$4,236,347.63",
+   "Market Value": "$4,236,877.02",
    "Weight": "0.11%",
    "Country": "Australia",
    "Currency": "USD"
@@ -611,7 +611,7 @@
    "Coupon": "5.061",
    "Asset Category": "Bond",
    "Par Value": "4,125,000",
-   "Market Value": "$4,158,005.23",
+   "Market Value": "$4,158,028.49",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -623,7 +623,7 @@
    "Coupon": "4.589",
    "Asset Category": "Bond",
    "Par Value": "4,123,000",
-   "Market Value": "$4,141,075.74",
+   "Market Value": "$4,143,237.96",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -632,10 +632,10 @@
    "Name": "Bmw Us Capital Llc",
    "Maturity": "Mar 21 2028",
    "Identifier": "BBG01SWJQMC0",
-   "Coupon": "4.835",
+   "Coupon": "5.122",
    "Asset Category": "Bond",
    "Par Value": "4,125,000",
-   "Market Value": "$4,136,946.32",
+   "Market Value": "$4,137,471.13",
    "Weight": "0.11%",
    "Country": "United States",
    "Currency": "USD"
@@ -647,7 +647,7 @@
    "Coupon": "4.025",
    "Asset Category": "Bond",
    "Par Value": "3,950,000",
-   "Market Value": "$3,970,393.68",
+   "Market Value": "$3,969,293.99",
    "Weight": "0.10%",
    "Country": "United States",
    "Currency": "USD"
@@ -659,7 +659,7 @@
    "Coupon": "4.779",
    "Asset Category": "Bond",
    "Par Value": "3,900,000",
-   "Market Value": "$3,935,803.69",
+   "Market Value": "$3,936,354.65",
    "Weight": "0.10%",
    "Country": "United States",
    "Currency": "USD"
@@ -671,7 +671,7 @@
    "Coupon": "4.582",
    "Asset Category": "Bond",
    "Par Value": "3,875,000",
-   "Market Value": "$3,929,771.01",
+   "Market Value": "$3,929,758.46",
    "Weight": "0.10%",
    "Country": "United Kingdom",
    "Currency": "USD"
@@ -683,7 +683,7 @@
    "Coupon": "4.329",
    "Asset Category": "Bond",
    "Par Value": "3,900,000",
-   "Market Value": "$3,926,861.46",
+   "Market Value": "$3,927,344.27",
    "Weight": "0.10%",
    "Country": "United States",
    "Currency": "USD"
@@ -695,7 +695,7 @@
    "Coupon": "4.326",
    "Asset Category": "Bond",
    "Par Value": "3,895,000",
-   "Market Value": "$3,909,257.62",
+   "Market Value": "$3,909,793.18",
    "Weight": "0.10%",
    "Country": "United States",
    "Currency": "USD"
@@ -707,7 +707,7 @@
    "Coupon": "4.088",
    "Asset Category": "Bond",
    "Par Value": "3,875,000",
-   "Market Value": "$3,906,280.19",
+   "Market Value": "$3,906,831.46",
    "Weight": "0.10%",
    "Country": "South Korea",
    "Currency": "USD"
@@ -719,7 +719,7 @@
    "Coupon": "4.429",
    "Asset Category": "Bond",
    "Par Value": "3,877,000",
-   "Market Value": "$3,890,665.14",
+   "Market Value": "$3,891,169.79",
    "Weight": "0.10%",
    "Country": "United States",
    "Currency": "USD"
@@ -731,7 +731,7 @@
    "Coupon": "4.298",
    "Asset Category": "Bond",
    "Par Value": "3,875,000",
-   "Market Value": "$3,886,843.10",
+   "Market Value": "$3,887,382.74",
    "Weight": "0.10%",
    "Country": "United States",
    "Currency": "USD"
@@ -743,7 +743,7 @@
    "Coupon": "4.716",
    "Asset Category": "Bond",
    "Par Value": "3,875,000",
-   "Market Value": "$3,885,207.10",
+   "Market Value": "$3,885,757.08",
    "Weight": "0.10%",
    "Country": "United States",
    "Currency": "USD"
@@ -755,7 +755,7 @@
    "Coupon": "4.455",
    "Asset Category": "Bond",
    "Par Value": "3,875,000",
-   "Market Value": "$3,879,594.12",
+   "Market Value": "$3,880,108.94",
    "Weight": "0.10%",
    "Country": "Canada",
    "Currency": "USD"
@@ -767,7 +767,7 @@
    "Coupon": "4.913",
    "Asset Category": "Bond",
    "Par Value": "3,825,000",
-   "Market Value": "$3,840,746.99",
+   "Market Value": "$3,841,872.99",
    "Weight": "0.10%",
    "Country": "United States",
    "Currency": "USD"
@@ -779,7 +779,7 @@
    "Coupon": "4.747",
    "Asset Category": "Bond",
    "Par Value": "3,759,000",
-   "Market Value": "$3,788,330.15",
+   "Market Value": "$3,788,817.02",
    "Weight": "0.10%",
    "Country": "United States",
    "Currency": "USD"
@@ -791,7 +791,7 @@
    "Coupon": "4.649",
    "Asset Category": "Bond",
    "Par Value": "3,675,000",
-   "Market Value": "$3,697,329.30",
+   "Market Value": "$3,697,816.05",
    "Weight": "0.09%",
    "Country": "United States",
    "Currency": "USD"
@@ -803,7 +803,7 @@
    "Coupon": "4.738",
    "Asset Category": "Bond",
    "Par Value": "3,550,000",
-   "Market Value": "$3,593,462.36",
+   "Market Value": "$3,593,679.20",
    "Weight": "0.09%",
    "Country": "Canada",
    "Currency": "USD"
@@ -815,7 +815,7 @@
    "Coupon": "4.759",
    "Asset Category": "Bond",
    "Par Value": "3,550,000",
-   "Market Value": "$3,592,173.55",
+   "Market Value": "$3,592,639.65",
    "Weight": "0.09%",
    "Country": "United States",
    "Currency": "USD"
@@ -827,7 +827,7 @@
    "Coupon": "4.051",
    "Asset Category": "Bond",
    "Par Value": "3,575,000",
-   "Market Value": "$3,590,890.75",
+   "Market Value": "$3,589,490.15",
    "Weight": "0.09%",
    "Country": "United States",
    "Currency": "USD"
@@ -839,7 +839,7 @@
    "Coupon": "4.339",
    "Asset Category": "Bond",
    "Par Value": "3,550,000",
-   "Market Value": "$3,580,942.12",
+   "Market Value": "$3,581,400.25",
    "Weight": "0.09%",
    "Country": "United States",
    "Currency": "USD"
@@ -851,7 +851,7 @@
    "Coupon": "4.339",
    "Asset Category": "Bond",
    "Par Value": "3,539,000",
-   "Market Value": "$3,557,231.33",
+   "Market Value": "$3,557,686.31",
    "Weight": "0.09%",
    "Country": "United States",
    "Currency": "USD"
@@ -863,7 +863,7 @@
    "Coupon": "4.958",
    "Asset Category": "Bond",
    "Par Value": "3,500,000",
-   "Market Value": "$3,551,048.02",
+   "Market Value": "$3,552,597.86",
    "Weight": "0.09%",
    "Country": "United States",
    "Currency": "USD"
@@ -875,7 +875,7 @@
    "Coupon": "4.509",
    "Asset Category": "Bond",
    "Par Value": "3,475,000",
-   "Market Value": "$3,511,363.45",
+   "Market Value": "$3,511,820.71",
    "Weight": "0.09%",
    "Country": "Canada",
    "Currency": "USD"
@@ -887,7 +887,7 @@
    "Coupon": "4.469",
    "Asset Category": "Bond",
    "Par Value": "3,475,000",
-   "Market Value": "$3,509,864.35",
+   "Market Value": "$3,509,931.03",
    "Weight": "0.09%",
    "Country": "Canada",
    "Currency": "USD"
@@ -899,7 +899,7 @@
    "Coupon": "4.356",
    "Asset Category": "Bond",
    "Par Value": "3,425,000",
-   "Market Value": "$3,457,910.73",
+   "Market Value": "$3,458,375.83",
    "Weight": "0.09%",
    "Country": "United States",
    "Currency": "USD"
@@ -911,7 +911,7 @@
    "Coupon": "4.561",
    "Asset Category": "Bond",
    "Par Value": "3,375,000",
-   "Market Value": "$3,402,373.45",
+   "Market Value": "$3,409,233.51",
    "Weight": "0.09%",
    "Country": "South Korea",
    "Currency": "USD"
@@ -923,7 +923,7 @@
    "Coupon": "4.105",
    "Asset Category": "Bond",
    "Par Value": "3,375,000",
-   "Market Value": "$3,391,937.95",
+   "Market Value": "$3,392,409.49",
    "Weight": "0.09%",
    "Country": "South Korea",
    "Currency": "USD"
@@ -935,7 +935,7 @@
    "Coupon": "4.705",
    "Asset Category": "Bond",
    "Par Value": "3,375,000",
-   "Market Value": "$3,388,297.86",
+   "Market Value": "$3,388,746.47",
    "Weight": "0.09%",
    "Country": "United States",
    "Currency": "USD"
@@ -947,7 +947,7 @@
    "Coupon": "4.229",
    "Asset Category": "Bond",
    "Par Value": "3,350,000",
-   "Market Value": "$3,386,347.25",
+   "Market Value": "$3,386,831.92",
    "Weight": "0.09%",
    "Country": "South Korea",
    "Currency": "USD"
@@ -959,7 +959,7 @@
    "Coupon": "5.254",
    "Asset Category": "Bond",
    "Par Value": "3,375,000",
-   "Market Value": "$3,379,533.65",
+   "Market Value": "$3,380,046.81",
    "Weight": "0.09%",
    "Country": "United States",
    "Currency": "USD"
@@ -971,7 +971,7 @@
    "Coupon": "4.749",
    "Asset Category": "Bond",
    "Par Value": "3,359,000",
-   "Market Value": "$3,377,920.56",
+   "Market Value": "$3,372,842.54",
    "Weight": "0.09%",
    "Country": "United States",
    "Currency": "USD"
@@ -983,7 +983,7 @@
    "Coupon": "5.111",
    "Asset Category": "Bond",
    "Par Value": "3,351,000",
-   "Market Value": "$3,364,821.04",
+   "Market Value": "$3,365,280.10",
    "Weight": "0.09%",
    "Country": "United States",
    "Currency": "USD"
@@ -995,7 +995,7 @@
    "Coupon": "4.969",
    "Asset Category": "Bond",
    "Par Value": "3,314,000",
-   "Market Value": "$3,361,399.24",
+   "Market Value": "$3,361,866.58",
    "Weight": "0.09%",
    "Country": "United Kingdom",
    "Currency": "USD"
@@ -1007,7 +1007,7 @@
    "Coupon": "4.450",
    "Asset Category": "Bond",
    "Par Value": "3,332,000",
-   "Market Value": "$3,358,662.03",
+   "Market Value": "$3,359,128.32",
    "Weight": "0.09%",
    "Country": "United States",
    "Currency": "USD"
@@ -1019,7 +1019,7 @@
    "Coupon": "4.215",
    "Asset Category": "Bond",
    "Par Value": "3,350,000",
-   "Market Value": "$3,355,200.93",
+   "Market Value": "$3,358,526.95",
    "Weight": "0.09%",
    "Country": "United States",
    "Currency": "USD"
@@ -1031,9 +1031,21 @@
    "Coupon": "4.649",
    "Asset Category": "Bond",
    "Par Value": "3,325,000",
-   "Market Value": "$3,353,754.37",
+   "Market Value": "$3,354,189.15",
    "Weight": "0.09%",
    "Country": "United States",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Toronto-Dominion Bank/The",
+   "Maturity": "Apr 23 2029",
+   "Identifier": "BBG021QNJRZ8",
+   "Coupon": "4.408",
+   "Asset Category": "Bond",
+   "Par Value": "3,325,000",
+   "Market Value": "$3,352,745.62",
+   "Weight": "0.09%",
+   "Country": "Canada",
    "Currency": "USD"
   },
   {
@@ -1043,7 +1055,7 @@
    "Coupon": "5.039",
    "Asset Category": "Bond",
    "Par Value": "3,325,000",
-   "Market Value": "$3,349,595.16",
+   "Market Value": "$3,350,098.93",
    "Weight": "0.09%",
    "Country": "United Kingdom",
    "Currency": "USD"
@@ -1055,19 +1067,19 @@
    "Coupon": "4.446",
    "Asset Category": "Bond",
    "Par Value": "3,325,000",
-   "Market Value": "$3,349,372.11",
+   "Market Value": "$3,345,757.62",
    "Weight": "0.09%",
    "Country": "South Korea",
    "Currency": "USD"
   },
   {
-   "Name": "Toronto-Dominion Bank/The",
-   "Maturity": "Apr 23 2029",
-   "Identifier": "BBG021QNJRZ8",
-   "Coupon": "4.408",
+   "Name": "Royal Bank Of Canada",
+   "Maturity": "Jul 10 2029",
+   "Identifier": "BBG023JGNG68",
+   "Coupon": "4.266",
    "Asset Category": "Bond",
    "Par Value": "3,325,000",
-   "Market Value": "$3,349,319.46",
+   "Market Value": "$3,344,034.09",
    "Weight": "0.09%",
    "Country": "Canada",
    "Currency": "USD"
@@ -1079,21 +1091,9 @@
    "Coupon": "4.588",
    "Asset Category": "Bond",
    "Par Value": "3,325,000",
-   "Market Value": "$3,346,098.55",
+   "Market Value": "$3,341,637.83",
    "Weight": "0.09%",
    "Country": "United States",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Royal Bank Of Canada",
-   "Maturity": "Jul 10 2029",
-   "Identifier": "BBG023JGNG68",
-   "Coupon": "4.266",
-   "Asset Category": "Bond",
-   "Par Value": "3,325,000",
-   "Market Value": "$3,343,575.38",
-   "Weight": "0.09%",
-   "Country": "Canada",
    "Currency": "USD"
   },
   {
@@ -1103,7 +1103,7 @@
    "Coupon": "4.829",
    "Asset Category": "Bond",
    "Par Value": "3,309,000",
-   "Market Value": "$3,340,552.72",
+   "Market Value": "$3,341,002.37",
    "Weight": "0.09%",
    "Country": "Canada",
    "Currency": "USD"
@@ -1115,8 +1115,8 @@
    "Coupon": "4.539",
    "Asset Category": "Bond",
    "Par Value": "3,325,000",
-   "Market Value": "$3,339,508.50",
-   "Weight": "0.09%",
+   "Market Value": "$3,338,668.62",
+   "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
   },
@@ -1127,7 +1127,7 @@
    "Coupon": "4.948",
    "Asset Category": "Bond",
    "Par Value": "3,325,000",
-   "Market Value": "$3,337,686.20",
+   "Market Value": "$3,338,148.64",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1136,10 +1136,10 @@
    "Name": "Hyundai Capital America",
    "Maturity": "Sep 18 2028",
    "Identifier": "BBG01X9RYR00",
-   "Coupon": "4.982",
+   "Coupon": "5.271",
    "Asset Category": "Bond",
    "Par Value": "3,317,000",
-   "Market Value": "$3,329,167.05",
+   "Market Value": "$3,329,714.82",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1151,7 +1151,7 @@
    "Coupon": "4.230",
    "Asset Category": "Bond",
    "Par Value": "3,300,000",
-   "Market Value": "$3,313,420.86",
+   "Market Value": "$3,313,857.97",
    "Weight": "0.08%",
    "Country": "Finland",
    "Currency": "USD"
@@ -1163,7 +1163,7 @@
    "Coupon": "5.011",
    "Asset Category": "Bond",
    "Par Value": "3,327,000",
-   "Market Value": "$3,308,904.27",
+   "Market Value": "$3,309,386.70",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1175,7 +1175,7 @@
    "Coupon": "4.769",
    "Asset Category": "Bond",
    "Par Value": "3,270,000",
-   "Market Value": "$3,292,150.08",
+   "Market Value": "$3,292,589.14",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1187,7 +1187,7 @@
    "Coupon": "5.841",
    "Asset Category": "Bond",
    "Par Value": "3,396,000",
-   "Market Value": "$3,262,508.77",
+   "Market Value": "$3,263,240.53",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1199,7 +1199,7 @@
    "Coupon": "4.499",
    "Asset Category": "Bond",
    "Par Value": "3,250,000",
-   "Market Value": "$3,258,134.50",
+   "Market Value": "$3,258,552.27",
    "Weight": "0.08%",
    "Country": "Australia",
    "Currency": "USD"
@@ -1211,7 +1211,7 @@
    "Coupon": "4.488",
    "Asset Category": "Bond",
    "Par Value": "3,250,000",
-   "Market Value": "$3,257,832.66",
+   "Market Value": "$3,258,245.12",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1223,7 +1223,7 @@
    "Coupon": "4.727",
    "Asset Category": "Bond",
    "Par Value": "3,225,000",
-   "Market Value": "$3,252,606.01",
+   "Market Value": "$3,253,061.25",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1235,7 +1235,7 @@
    "Coupon": "4.629",
    "Asset Category": "Bond",
    "Par Value": "3,225,000",
-   "Market Value": "$3,251,416.78",
+   "Market Value": "$3,251,846.57",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1247,7 +1247,7 @@
    "Coupon": "4.879",
    "Asset Category": "Bond",
    "Par Value": "3,175,000",
-   "Market Value": "$3,176,599.18",
+   "Market Value": "$3,177,058.12",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1259,19 +1259,7 @@
    "Coupon": "4.711",
    "Asset Category": "Bond",
    "Par Value": "3,045,000",
-   "Market Value": "$3,072,710.88",
-   "Weight": "0.08%",
-   "Country": "United States",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Amphenol Corp",
-   "Maturity": "Nov 15 2027",
-   "Identifier": "BBG01Y5PZ2H2",
-   "Coupon": "4.449",
-   "Asset Category": "Bond",
-   "Par Value": "3,052,000",
-   "Market Value": "$3,068,911.49",
+   "Market Value": "$3,069,331.27",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1283,9 +1271,21 @@
    "Coupon": "4.686",
    "Asset Category": "Bond",
    "Par Value": "3,050,000",
-   "Market Value": "$3,067,734.90",
+   "Market Value": "$3,067,836.27",
    "Weight": "0.08%",
    "Country": "Netherlands",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Amphenol Corp",
+   "Maturity": "Nov 15 2027",
+   "Identifier": "BBG01Y5PZ2H2",
+   "Coupon": "4.449",
+   "Asset Category": "Bond",
+   "Par Value": "3,052,000",
+   "Market Value": "$3,067,423.87",
+   "Weight": "0.08%",
+   "Country": "United States",
    "Currency": "USD"
   },
   {
@@ -1295,7 +1295,7 @@
    "Coupon": "4.609",
    "Asset Category": "Bond",
    "Par Value": "3,050,000",
-   "Market Value": "$3,060,349.46",
+   "Market Value": "$3,060,805.62",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1307,7 +1307,7 @@
    "Coupon": "4.991",
    "Asset Category": "Bond",
    "Par Value": "3,035,000",
-   "Market Value": "$3,049,366.08",
+   "Market Value": "$3,049,762.54",
    "Weight": "0.08%",
    "Country": "United Kingdom",
    "Currency": "USD"
@@ -1319,7 +1319,7 @@
    "Coupon": "4.419",
    "Asset Category": "Bond",
    "Par Value": "3,025,000",
-   "Market Value": "$3,042,626.12",
+   "Market Value": "$3,044,625.26",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1331,7 +1331,7 @@
    "Coupon": "4.732",
    "Asset Category": "Bond",
    "Par Value": "3,000,000",
-   "Market Value": "$3,019,616.57",
+   "Market Value": "$3,020,025.02",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1343,7 +1343,7 @@
    "Coupon": "4.558",
    "Asset Category": "Bond",
    "Par Value": "2,975,000",
-   "Market Value": "$3,012,864.04",
+   "Market Value": "$3,013,243.36",
    "Weight": "0.08%",
    "Country": "Australia",
    "Currency": "USD"
@@ -1355,7 +1355,7 @@
    "Coupon": "5.158",
    "Asset Category": "Bond",
    "Par Value": "2,950,000",
-   "Market Value": "$2,996,572.19",
+   "Market Value": "$2,997,770.99",
    "Weight": "0.08%",
    "Country": "Japan",
    "Currency": "USD"
@@ -1367,7 +1367,7 @@
    "Coupon": "5.257",
    "Asset Category": "Bond",
    "Par Value": "2,962,000",
-   "Market Value": "$2,995,440.43",
+   "Market Value": "$2,995,349.50",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1379,7 +1379,7 @@
    "Coupon": "4.430",
    "Asset Category": "Bond",
    "Par Value": "2,975,000",
-   "Market Value": "$2,995,407.89",
+   "Market Value": "$2,994,499.12",
    "Weight": "0.08%",
    "Country": "France",
    "Currency": "USD"
@@ -1391,7 +1391,7 @@
    "Coupon": "4.979",
    "Asset Category": "Bond",
    "Par Value": "2,950,000",
-   "Market Value": "$2,990,389.99",
+   "Market Value": "$2,990,837.81",
    "Weight": "0.08%",
    "Country": "Japan",
    "Currency": "USD"
@@ -1403,7 +1403,7 @@
    "Coupon": "4.948",
    "Asset Category": "Bond",
    "Par Value": "2,945,000",
-   "Market Value": "$2,987,310.13",
+   "Market Value": "$2,987,720.16",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1415,7 +1415,7 @@
    "Coupon": "5.167",
    "Asset Category": "Bond",
    "Par Value": "2,960,000",
-   "Market Value": "$2,986,888.31",
+   "Market Value": "$2,987,289.16",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1427,7 +1427,7 @@
    "Coupon": "4.799",
    "Asset Category": "Bond",
    "Par Value": "2,965,000",
-   "Market Value": "$2,983,359.52",
+   "Market Value": "$2,983,746.52",
    "Weight": "0.08%",
    "Country": "Sweden",
    "Currency": "USD"
@@ -1439,7 +1439,7 @@
    "Coupon": "4.611",
    "Asset Category": "Bond",
    "Par Value": "2,975,000",
-   "Market Value": "$2,980,921.81",
+   "Market Value": "$2,981,317.10",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1451,21 +1451,9 @@
    "Coupon": "4.989",
    "Asset Category": "Bond",
    "Par Value": "2,955,000",
-   "Market Value": "$2,980,721.65",
+   "Market Value": "$2,981,126.63",
    "Weight": "0.08%",
    "Country": "France",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Mastercard Inc",
-   "Maturity": "Jun 08 2028",
-   "Identifier": "BBG022TFF7J6",
-   "Coupon": "4.028",
-   "Asset Category": "Bond",
-   "Par Value": "2,975,000",
-   "Market Value": "$2,977,340.76",
-   "Weight": "0.08%",
-   "Country": "United States",
    "Currency": "USD"
   },
   {
@@ -1475,7 +1463,19 @@
    "Coupon": "4.961",
    "Asset Category": "Bond",
    "Par Value": "2,955,000",
-   "Market Value": "$2,976,745.80",
+   "Market Value": "$2,977,878.70",
+   "Weight": "0.08%",
+   "Country": "United States",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Mastercard Inc",
+   "Maturity": "Jun 08 2028",
+   "Identifier": "BBG022TFF7J6",
+   "Coupon": "4.028",
+   "Asset Category": "Bond",
+   "Par Value": "2,975,000",
+   "Market Value": "$2,977,721.71",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1487,7 +1487,7 @@
    "Coupon": "4.789",
    "Asset Category": "Bond",
    "Par Value": "2,944,000",
-   "Market Value": "$2,974,554.06",
+   "Market Value": "$2,976,211.24",
    "Weight": "0.08%",
    "Country": "Canada",
    "Currency": "USD"
@@ -1499,21 +1499,9 @@
    "Coupon": "4.679",
    "Asset Category": "Bond",
    "Par Value": "2,951,000",
-   "Market Value": "$2,974,006.05",
+   "Market Value": "$2,974,391.47",
    "Weight": "0.08%",
    "Country": "Sweden",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Cooperatieve Rabobank Ua/Ny",
-   "Maturity": "Jan 14 2028",
-   "Identifier": "BBG01ZG41KW4",
-   "Coupon": "4.309",
-   "Asset Category": "Bond",
-   "Par Value": "2,945,000",
-   "Market Value": "$2,973,509.08",
-   "Weight": "0.08%",
-   "Country": "United States",
    "Currency": "USD"
   },
   {
@@ -1523,7 +1511,19 @@
    "Coupon": "4.516",
    "Asset Category": "Bond",
    "Par Value": "2,960,000",
-   "Market Value": "$2,972,498.03",
+   "Market Value": "$2,972,870.22",
+   "Weight": "0.08%",
+   "Country": "United States",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Cooperatieve Rabobank Ua/Ny",
+   "Maturity": "Jan 14 2028",
+   "Identifier": "BBG01ZG41KW4",
+   "Coupon": "4.309",
+   "Asset Category": "Bond",
+   "Par Value": "2,945,000",
+   "Market Value": "$2,972,343.30",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1535,7 +1535,7 @@
    "Coupon": "5.220",
    "Asset Category": "Bond",
    "Par Value": "2,950,000",
-   "Market Value": "$2,967,007.36",
+   "Market Value": "$2,967,392.49",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1544,24 +1544,12 @@
    "Name": "Natwest Markets Plc",
    "Maturity": "Mar 21 2028",
    "Identifier": "BBG01SX42KR6",
-   "Coupon": "4.865",
+   "Coupon": "5.152",
    "Asset Category": "Bond",
    "Par Value": "2,950,000",
-   "Market Value": "$2,965,323.18",
+   "Market Value": "$2,963,381.83",
    "Weight": "0.08%",
    "Country": "United Kingdom",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Bmw Us Capital Llc",
-   "Maturity": "Aug 11 2027",
-   "Identifier": "BBG01WJXD6C4",
-   "Coupon": "4.629",
-   "Asset Category": "Bond",
-   "Par Value": "2,945,000",
-   "Market Value": "$2,963,211.68",
-   "Weight": "0.08%",
-   "Country": "United States",
    "Currency": "USD"
   },
   {
@@ -1571,19 +1559,19 @@
    "Coupon": "4.111",
    "Asset Category": "Bond",
    "Par Value": "2,950,000",
-   "Market Value": "$2,962,806.74",
+   "Market Value": "$2,963,156.39",
    "Weight": "0.08%",
    "Country": "Finland",
    "Currency": "USD"
   },
   {
-   "Name": "Merck & Co Inc",
-   "Maturity": "May 22 2028",
-   "Identifier": "BBG022FYJKW2",
-   "Coupon": "4.001",
+   "Name": "Bmw Us Capital Llc",
+   "Maturity": "Aug 11 2027",
+   "Identifier": "BBG01WJXD6C4",
+   "Coupon": "4.629",
    "Asset Category": "Bond",
-   "Par Value": "2,950,000",
-   "Market Value": "$2,959,416.27",
+   "Par Value": "2,945,000",
+   "Market Value": "$2,962,737.10",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1595,7 +1583,19 @@
    "Coupon": "4.823",
    "Asset Category": "Bond",
    "Par Value": "2,950,000",
-   "Market Value": "$2,958,356.97",
+   "Market Value": "$2,959,708.12",
+   "Weight": "0.08%",
+   "Country": "United States",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Merck & Co Inc",
+   "Maturity": "May 22 2028",
+   "Identifier": "BBG022FYJKW2",
+   "Coupon": "4.001",
+   "Asset Category": "Bond",
+   "Par Value": "2,950,000",
+   "Market Value": "$2,958,142.55",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1607,7 +1607,7 @@
    "Coupon": "4.433",
    "Asset Category": "Bond",
    "Par Value": "2,950,000",
-   "Market Value": "$2,957,514.91",
+   "Market Value": "$2,957,573.52",
    "Weight": "0.08%",
    "Country": "United States",
    "Currency": "USD"
@@ -1619,7 +1619,7 @@
    "Coupon": "5.089",
    "Asset Category": "Bond",
    "Par Value": "2,933,000",
-   "Market Value": "$2,954,755.37",
+   "Market Value": "$2,955,148.17",
    "Weight": "0.08%",
    "Country": "United Kingdom",
    "Currency": "USD"
@@ -1631,7 +1631,7 @@
    "Coupon": "5.641",
    "Asset Category": "Bond",
    "Par Value": "2,920,000",
-   "Market Value": "$2,930,030.65",
+   "Market Value": "$2,930,412.34",
    "Weight": "0.07%",
    "Country": "United Kingdom",
    "Currency": "USD"
@@ -1643,7 +1643,7 @@
    "Coupon": "4.829",
    "Asset Category": "Bond",
    "Par Value": "2,900,000",
-   "Market Value": "$2,918,662.05",
+   "Market Value": "$2,919,041.53",
    "Weight": "0.07%",
    "Country": "United States",
    "Currency": "USD"
@@ -1655,7 +1655,7 @@
    "Coupon": "4.072",
    "Asset Category": "Bond",
    "Par Value": "2,900,000",
-   "Market Value": "$2,914,691.96",
+   "Market Value": "$2,915,059.47",
    "Weight": "0.07%",
    "Country": "Australia",
    "Currency": "USD"
@@ -1667,7 +1667,7 @@
    "Coupon": "4.599",
    "Asset Category": "Bond",
    "Par Value": "2,750,000",
-   "Market Value": "$2,753,610.45",
+   "Market Value": "$2,749,305.04",
    "Weight": "0.07%",
    "Country": "United States",
    "Currency": "USD"
@@ -1679,7 +1679,7 @@
    "Coupon": "4.479",
    "Asset Category": "Bond",
    "Par Value": "2,675,000",
-   "Market Value": "$2,691,917.40",
+   "Market Value": "$2,692,256.30",
    "Weight": "0.07%",
    "Country": "United States",
    "Currency": "USD"
@@ -1691,19 +1691,7 @@
    "Coupon": "4.451",
    "Asset Category": "Bond",
    "Par Value": "2,675,000",
-   "Market Value": "$2,684,505.25",
-   "Weight": "0.07%",
-   "Country": "United States",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Morgan Stanley Bank Na",
-   "Maturity": "Jan 14 2028",
-   "Identifier": "BBG01L0QQCZ1",
-   "Coupon": "4.979",
-   "Asset Category": "Bond",
-   "Par Value": "2,650,000",
-   "Market Value": "$2,677,509.60",
+   "Market Value": "$2,684,848.57",
    "Weight": "0.07%",
    "Country": "United States",
    "Currency": "USD"
@@ -1715,7 +1703,19 @@
    "Coupon": "4.639",
    "Asset Category": "Bond",
    "Par Value": "2,650,000",
-   "Market Value": "$2,676,630.87",
+   "Market Value": "$2,678,771.32",
+   "Weight": "0.07%",
+   "Country": "United States",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Morgan Stanley Bank Na",
+   "Maturity": "Jan 14 2028",
+   "Identifier": "BBG01L0QQCZ1",
+   "Coupon": "4.979",
+   "Asset Category": "Bond",
+   "Par Value": "2,650,000",
+   "Market Value": "$2,677,892.43",
    "Weight": "0.07%",
    "Country": "United States",
    "Currency": "USD"
@@ -1727,7 +1727,7 @@
    "Coupon": "4.839",
    "Asset Category": "Bond",
    "Par Value": "2,600,000",
-   "Market Value": "$2,635,940.13",
+   "Market Value": "$2,636,303.38",
    "Weight": "0.07%",
    "Country": "United States",
    "Currency": "USD"
@@ -1739,7 +1739,7 @@
    "Coupon": "4.048",
    "Asset Category": "Bond",
    "Par Value": "2,600,000",
-   "Market Value": "$2,603,757.17",
+   "Market Value": "$2,604,090.77",
    "Weight": "0.07%",
    "Country": "United States",
    "Currency": "USD"
@@ -1751,7 +1751,7 @@
    "Coupon": "4.699",
    "Asset Category": "Bond",
    "Par Value": "2,500,000",
-   "Market Value": "$2,506,536.20",
+   "Market Value": "$2,507,318.87",
    "Weight": "0.06%",
    "Country": "United States",
    "Currency": "USD"
@@ -1763,19 +1763,7 @@
    "Coupon": "4.560",
    "Asset Category": "Bond",
    "Par Value": "2,500,000",
-   "Market Value": "$2,505,119.08",
-   "Weight": "0.06%",
-   "Country": "United States",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Sammons Financial Group Global Funding",
-   "Maturity": "Sep 02 2027",
-   "Identifier": "BBG01WXPBDV1",
-   "Coupon": "4.899",
-   "Asset Category": "Bond",
-   "Par Value": "2,425,000",
-   "Market Value": "$2,433,477.70",
+   "Market Value": "$2,505,430.16",
    "Weight": "0.06%",
    "Country": "United States",
    "Currency": "USD"
@@ -1787,7 +1775,19 @@
    "Coupon": "4.068",
    "Asset Category": "Bond",
    "Par Value": "2,425,000",
-   "Market Value": "$2,430,921.61",
+   "Market Value": "$2,431,234.59",
+   "Weight": "0.06%",
+   "Country": "United States",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Sammons Financial Group Global Funding",
+   "Maturity": "Sep 02 2027",
+   "Identifier": "BBG01WXPBDV1",
+   "Coupon": "4.899",
+   "Asset Category": "Bond",
+   "Par Value": "2,425,000",
+   "Market Value": "$2,429,599.59",
    "Weight": "0.06%",
    "Country": "United States",
    "Currency": "USD"
@@ -1799,7 +1799,7 @@
    "Coupon": "4.678",
    "Asset Category": "Bond",
    "Par Value": "2,375,000",
-   "Market Value": "$2,405,498.21",
+   "Market Value": "$2,405,855.71",
    "Weight": "0.06%",
    "Country": "South Korea",
    "Currency": "USD"
@@ -1811,7 +1811,7 @@
    "Coupon": "4.579",
    "Asset Category": "Bond",
    "Par Value": "2,375,000",
-   "Market Value": "$2,399,790.53",
+   "Market Value": "$2,399,195.02",
    "Weight": "0.06%",
    "Country": "United States",
    "Currency": "USD"
@@ -1823,7 +1823,7 @@
    "Coupon": "4.609",
    "Asset Category": "Bond",
    "Par Value": "2,375,000",
-   "Market Value": "$2,397,422.77",
+   "Market Value": "$2,397,746.83",
    "Weight": "0.06%",
    "Country": "Canada",
    "Currency": "USD"
@@ -1835,7 +1835,7 @@
    "Coupon": "4.949",
    "Asset Category": "Bond",
    "Par Value": "2,365,000",
-   "Market Value": "$2,390,806.64",
+   "Market Value": "$2,391,135.12",
    "Weight": "0.06%",
    "Country": "United States",
    "Currency": "USD"
@@ -1847,7 +1847,7 @@
    "Coupon": "4.064",
    "Asset Category": "Bond",
    "Par Value": "2,375,000",
-   "Market Value": "$2,385,330.18",
+   "Market Value": "$2,385,632.75",
    "Weight": "0.06%",
    "Country": "United States",
    "Currency": "USD"
@@ -1856,10 +1856,10 @@
    "Name": "Nordea Bank Abp",
    "Maturity": "Mar 17 2028",
    "Identifier": "BBG01SSHQTJ7",
-   "Coupon": "4.609",
+   "Coupon": "4.902",
    "Asset Category": "Bond",
    "Par Value": "2,375,000",
-   "Market Value": "$2,383,768.73",
+   "Market Value": "$2,384,071.88",
    "Weight": "0.06%",
    "Country": "Finland",
    "Currency": "USD"
@@ -1871,7 +1871,7 @@
    "Coupon": "5.524",
    "Asset Category": "Bond",
    "Par Value": "2,375,000",
-   "Market Value": "$2,382,176.11",
+   "Market Value": "$2,382,516.13",
    "Weight": "0.06%",
    "Country": "Spain",
    "Currency": "USD"
@@ -1883,7 +1883,7 @@
    "Coupon": "4.751",
    "Asset Category": "Bond",
    "Par Value": "2,365,000",
-   "Market Value": "$2,373,537.19",
+   "Market Value": "$2,373,859.15",
    "Weight": "0.06%",
    "Country": "United States",
    "Currency": "USD"
@@ -1895,7 +1895,7 @@
    "Coupon": "4.799",
    "Asset Category": "Bond",
    "Par Value": "2,349,000",
-   "Market Value": "$2,372,758.66",
+   "Market Value": "$2,372,945.62",
    "Weight": "0.06%",
    "Country": "United States",
    "Currency": "USD"
@@ -1907,7 +1907,7 @@
    "Coupon": "4.847",
    "Asset Category": "Bond",
    "Par Value": "2,325,000",
-   "Market Value": "$2,353,849.30",
+   "Market Value": "$2,354,157.01",
    "Weight": "0.06%",
    "Country": "United States",
    "Currency": "USD"
@@ -1919,7 +1919,7 @@
    "Coupon": "5.939",
    "Asset Category": "Bond",
    "Par Value": "2,326,000",
-   "Market Value": "$2,347,027.68",
+   "Market Value": "$2,347,340.65",
    "Weight": "0.06%",
    "Country": "United Kingdom",
    "Currency": "USD"
@@ -1931,7 +1931,7 @@
    "Coupon": "4.308",
    "Asset Category": "Bond",
    "Par Value": "2,325,000",
-   "Market Value": "$2,346,600.17",
+   "Market Value": "$2,347,169.00",
    "Weight": "0.06%",
    "Country": "United States",
    "Currency": "USD"
@@ -1943,7 +1943,7 @@
    "Coupon": "4.107",
    "Asset Category": "Bond",
    "Par Value": "2,325,000",
-   "Market Value": "$2,337,056.89",
+   "Market Value": "$2,337,356.09",
    "Weight": "0.06%",
    "Country": "United States",
    "Currency": "USD"
@@ -1955,7 +1955,7 @@
    "Coupon": "4.690",
    "Asset Category": "Bond",
    "Par Value": "2,200,000",
-   "Market Value": "$2,209,347.83",
+   "Market Value": "$2,210,116.64",
    "Weight": "0.06%",
    "Country": "Canada",
    "Currency": "USD"
@@ -1964,10 +1964,10 @@
    "Name": "Ford Motor Credit Co Llc",
    "Maturity": "Mar 20 2028",
    "Identifier": "BBG01SX48Q42",
-   "Coupon": "5.936",
+   "Coupon": "6.232",
    "Asset Category": "Bond",
    "Par Value": "2,175,000",
-   "Market Value": "$2,202,124.97",
+   "Market Value": "$2,202,546.45",
    "Weight": "0.06%",
    "Country": "United States",
    "Currency": "USD"
@@ -1979,7 +1979,7 @@
    "Coupon": "4.459",
    "Asset Category": "Bond",
    "Par Value": "2,170,000",
-   "Market Value": "$2,179,287.84",
+   "Market Value": "$2,179,793.67",
    "Weight": "0.06%",
    "Country": "United States",
    "Currency": "USD"
@@ -1991,7 +1991,7 @@
    "Coupon": "4.858",
    "Asset Category": "Bond",
    "Par Value": "2,075,000",
-   "Market Value": "$2,104,944.07",
+   "Market Value": "$2,105,209.98",
    "Weight": "0.05%",
    "Country": "Canada",
    "Currency": "USD"
@@ -2003,7 +2003,7 @@
    "Coupon": "4.312",
    "Asset Category": "Bond",
    "Par Value": "2,075,000",
-   "Market Value": "$2,098,216.92",
+   "Market Value": "$2,098,526.33",
    "Weight": "0.05%",
    "Country": "Canada",
    "Currency": "USD"
@@ -2015,7 +2015,7 @@
    "Coupon": "4.876",
    "Asset Category": "Bond",
    "Par Value": "2,063,000",
-   "Market Value": "$2,093,604.40",
+   "Market Value": "$2,093,909.69",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2027,31 +2027,7 @@
    "Coupon": "5.060",
    "Asset Category": "Bond",
    "Par Value": "2,071,000",
-   "Market Value": "$2,081,777.80",
-   "Weight": "0.05%",
-   "Country": "United States",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Hyundai Capital America",
-   "Maturity": "Jan 07 2028",
-   "Identifier": "BBG01RMFYRH6",
-   "Coupon": "4.829",
-   "Asset Category": "Bond",
-   "Par Value": "2,025,000",
-   "Market Value": "$2,049,584.19",
-   "Weight": "0.05%",
-   "Country": "United States",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Metropolitan Life Global Funding I",
-   "Maturity": "Apr 13 2028",
-   "Identifier": "BBG021HL5GK7",
-   "Coupon": "4.270",
-   "Asset Category": "Bond",
-   "Par Value": "2,030,000",
-   "Market Value": "$2,049,492.79",
+   "Market Value": "$2,081,840.14",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2063,9 +2039,33 @@
    "Coupon": "5.559",
    "Asset Category": "Bond",
    "Par Value": "2,025,000",
-   "Market Value": "$2,046,549.08",
+   "Market Value": "$2,063,427.22",
    "Weight": "0.05%",
    "Country": "France",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Metropolitan Life Global Funding I",
+   "Maturity": "Apr 13 2028",
+   "Identifier": "BBG021HL5GK7",
+   "Coupon": "4.270",
+   "Asset Category": "Bond",
+   "Par Value": "2,030,000",
+   "Market Value": "$2,049,761.82",
+   "Weight": "0.05%",
+   "Country": "United States",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Hyundai Capital America",
+   "Maturity": "Jan 07 2028",
+   "Identifier": "BBG01RMFYRH6",
+   "Coupon": "4.829",
+   "Asset Category": "Bond",
+   "Par Value": "2,025,000",
+   "Market Value": "$2,049,050.44",
+   "Weight": "0.05%",
+   "Country": "United States",
    "Currency": "USD"
   },
   {
@@ -2075,7 +2075,7 @@
    "Coupon": "4.901",
    "Asset Category": "Bond",
    "Par Value": "2,025,000",
-   "Market Value": "$2,040,411.62",
+   "Market Value": "$2,040,681.75",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2087,7 +2087,7 @@
    "Coupon": "4.569",
    "Asset Category": "Bond",
    "Par Value": "2,025,000",
-   "Market Value": "$2,040,239.03",
+   "Market Value": "$2,040,510.30",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2099,7 +2099,7 @@
    "Coupon": "4.710",
    "Asset Category": "Bond",
    "Par Value": "2,000,000",
-   "Market Value": "$2,008,456.99",
+   "Market Value": "$2,009,040.03",
    "Weight": "0.05%",
    "Country": "Canada",
    "Currency": "USD"
@@ -2111,7 +2111,7 @@
    "Coupon": "4.609",
    "Asset Category": "Bond",
    "Par Value": "1,880,000",
-   "Market Value": "$1,893,675.28",
+   "Market Value": "$1,893,920.32",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2123,7 +2123,7 @@
    "Coupon": "4.779",
    "Asset Category": "Bond",
    "Par Value": "1,875,000",
-   "Market Value": "$1,889,326.04",
+   "Market Value": "$1,889,433.11",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2135,7 +2135,7 @@
    "Coupon": "4.489",
    "Asset Category": "Bond",
    "Par Value": "1,870,000",
-   "Market Value": "$1,888,769.04",
+   "Market Value": "$1,889,015.90",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2147,7 +2147,7 @@
    "Coupon": "4.529",
    "Asset Category": "Bond",
    "Par Value": "1,875,000",
-   "Market Value": "$1,887,213.63",
+   "Market Value": "$1,887,665.41",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2159,7 +2159,7 @@
    "Coupon": "4.918",
    "Asset Category": "Bond",
    "Par Value": "1,875,000",
-   "Market Value": "$1,884,498.55",
+   "Market Value": "$1,884,751.57",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2171,7 +2171,7 @@
    "Coupon": "4.861",
    "Asset Category": "Bond",
    "Par Value": "1,875,000",
-   "Market Value": "$1,876,291.26",
+   "Market Value": "$1,876,545.33",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2183,7 +2183,7 @@
    "Coupon": "4.645",
    "Asset Category": "Bond",
    "Par Value": "1,800,000",
-   "Market Value": "$1,828,042.27",
+   "Market Value": "$1,828,554.26",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2195,7 +2195,7 @@
    "Coupon": "4.439",
    "Asset Category": "Bond",
    "Par Value": "1,800,000",
-   "Market Value": "$1,818,891.57",
+   "Market Value": "$1,819,119.05",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2207,7 +2207,7 @@
    "Coupon": "4.599",
    "Asset Category": "Bond",
    "Par Value": "1,800,000",
-   "Market Value": "$1,818,629.07",
+   "Market Value": "$1,818,867.93",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2219,7 +2219,7 @@
    "Coupon": "4.539",
    "Asset Category": "Bond",
    "Par Value": "1,798,000",
-   "Market Value": "$1,817,846.19",
+   "Market Value": "$1,818,138.85",
    "Weight": "0.05%",
    "Country": "South Korea",
    "Currency": "USD"
@@ -2231,7 +2231,7 @@
    "Coupon": "4.839",
    "Asset Category": "Bond",
    "Par Value": "1,800,000",
-   "Market Value": "$1,814,458.62",
+   "Market Value": "$1,814,097.86",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2243,7 +2243,7 @@
    "Coupon": "4.606",
    "Asset Category": "Bond",
    "Par Value": "1,795,000",
-   "Market Value": "$1,811,579.82",
+   "Market Value": "$1,810,877.10",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2255,7 +2255,7 @@
    "Coupon": "4.795",
    "Asset Category": "Bond",
    "Par Value": "1,786,000",
-   "Market Value": "$1,804,091.72",
+   "Market Value": "$1,804,326.39",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2267,7 +2267,7 @@
    "Coupon": "5.294",
    "Asset Category": "Bond",
    "Par Value": "1,795,000",
-   "Market Value": "$1,802,963.39",
+   "Market Value": "$1,803,213.75",
    "Weight": "0.05%",
    "Country": "United Kingdom",
    "Currency": "USD"
@@ -2279,21 +2279,9 @@
    "Coupon": "4.591",
    "Asset Category": "Bond",
    "Par Value": "1,800,000",
-   "Market Value": "$1,802,874.21",
+   "Market Value": "$1,803,100.69",
    "Weight": "0.05%",
    "Country": "United States",
-   "Currency": "USD"
-  },
-  {
-   "Name": "Korea National Oil Corp",
-   "Maturity": "Sep 30 2027",
-   "Identifier": "BBG01PSWPWS4",
-   "Coupon": "4.808",
-   "Asset Category": "Bond",
-   "Par Value": "1,775,000",
-   "Market Value": "$1,800,747.00",
-   "Weight": "0.05%",
-   "Country": "South Korea",
    "Currency": "USD"
   },
   {
@@ -2303,7 +2291,7 @@
    "Coupon": "4.729",
    "Asset Category": "Bond",
    "Par Value": "1,780,000",
-   "Market Value": "$1,800,562.39",
+   "Market Value": "$1,800,804.91",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2315,9 +2303,21 @@
    "Coupon": "4.559",
    "Asset Category": "Bond",
    "Par Value": "1,780,000",
-   "Market Value": "$1,800,558.05",
+   "Market Value": "$1,800,804.47",
    "Weight": "0.05%",
    "Country": "United States",
+   "Currency": "USD"
+  },
+  {
+   "Name": "Korea National Oil Corp",
+   "Maturity": "Sep 30 2027",
+   "Identifier": "BBG01PSWPWS4",
+   "Coupon": "4.808",
+   "Asset Category": "Bond",
+   "Par Value": "1,775,000",
+   "Market Value": "$1,799,929.86",
+   "Weight": "0.05%",
+   "Country": "South Korea",
    "Currency": "USD"
   },
   {
@@ -2327,7 +2327,7 @@
    "Coupon": "5.488",
    "Asset Category": "Bond",
    "Par Value": "1,775,000",
-   "Market Value": "$1,796,790.70",
+   "Market Value": "$1,797,154.08",
    "Weight": "0.05%",
    "Country": "United Kingdom",
    "Currency": "USD"
@@ -2339,7 +2339,7 @@
    "Coupon": "4.762",
    "Asset Category": "Bond",
    "Par Value": "1,775,000",
-   "Market Value": "$1,794,411.70",
+   "Market Value": "$1,794,633.39",
    "Weight": "0.05%",
    "Country": "South Korea",
    "Currency": "USD"
@@ -2351,7 +2351,7 @@
    "Coupon": "4.917",
    "Asset Category": "Bond",
    "Par Value": "1,777,000",
-   "Market Value": "$1,793,370.37",
+   "Market Value": "$1,794,495.35",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2363,7 +2363,7 @@
    "Coupon": "4.686",
    "Asset Category": "Bond",
    "Par Value": "1,775,000",
-   "Market Value": "$1,791,085.67",
+   "Market Value": "$1,791,909.19",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2375,7 +2375,7 @@
    "Coupon": "4.565",
    "Asset Category": "Bond",
    "Par Value": "1,772,000",
-   "Market Value": "$1,790,427.72",
+   "Market Value": "$1,790,688.21",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2387,7 +2387,7 @@
    "Coupon": "4.959",
    "Asset Category": "Bond",
    "Par Value": "1,775,000",
-   "Market Value": "$1,790,146.73",
+   "Market Value": "$1,790,381.74",
    "Weight": "0.05%",
    "Country": "Canada",
    "Currency": "USD"
@@ -2399,7 +2399,7 @@
    "Coupon": "4.659",
    "Asset Category": "Bond",
    "Par Value": "1,775,000",
-   "Market Value": "$1,789,309.52",
+   "Market Value": "$1,789,566.68",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2411,7 +2411,7 @@
    "Coupon": "5.209",
    "Asset Category": "Bond",
    "Par Value": "1,775,000",
-   "Market Value": "$1,786,194.49",
+   "Market Value": "$1,786,431.97",
    "Weight": "0.05%",
    "Country": "United Kingdom",
    "Currency": "USD"
@@ -2420,10 +2420,10 @@
    "Name": "National Rural Utilities Cooperative Fi",
    "Maturity": "Sep 16 2027",
    "Identifier": "BBG01PNNCN67",
-   "Coupon": "4.726",
+   "Coupon": "5.021",
    "Asset Category": "Bond",
    "Par Value": "1,780,000",
-   "Market Value": "$1,786,163.49",
+   "Market Value": "$1,786,391.73",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2435,7 +2435,7 @@
    "Coupon": "4.695",
    "Asset Category": "Bond",
    "Par Value": "1,771,000",
-   "Market Value": "$1,785,373.02",
+   "Market Value": "$1,785,645.00",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2447,7 +2447,7 @@
    "Coupon": "4.919",
    "Asset Category": "Bond",
    "Par Value": "1,775,000",
-   "Market Value": "$1,785,130.29",
+   "Market Value": "$1,785,164.47",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2459,7 +2459,7 @@
    "Coupon": "4.481",
    "Asset Category": "Bond",
    "Par Value": "1,775,000",
-   "Market Value": "$1,780,418.74",
+   "Market Value": "$1,780,648.50",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2471,7 +2471,7 @@
    "Coupon": "4.429",
    "Asset Category": "Bond",
    "Par Value": "1,775,000",
-   "Market Value": "$1,779,152.31",
+   "Market Value": "$1,779,378.64",
    "Weight": "0.05%",
    "Country": "Australia",
    "Currency": "USD"
@@ -2483,7 +2483,7 @@
    "Coupon": "4.429",
    "Asset Category": "Bond",
    "Par Value": "1,775,000",
-   "Market Value": "$1,778,695.11",
+   "Market Value": "$1,778,922.41",
    "Weight": "0.05%",
    "Country": "Australia",
    "Currency": "USD"
@@ -2495,7 +2495,7 @@
    "Coupon": "4.375",
    "Asset Category": "Bond",
    "Par Value": "1,775,000",
-   "Market Value": "$1,777,582.73",
+   "Market Value": "$1,777,823.11",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2507,7 +2507,7 @@
    "Coupon": "5.078",
    "Asset Category": "Bond",
    "Par Value": "1,750,000",
-   "Market Value": "$1,775,705.05",
+   "Market Value": "$1,775,955.22",
    "Weight": "0.05%",
    "Country": "United States",
    "Currency": "USD"
@@ -2519,7 +2519,7 @@
    "Coupon": "6.001",
    "Asset Category": "Bond",
    "Par Value": "1,750,000",
-   "Market Value": "$1,757,228.82",
+   "Market Value": "$1,757,329.44",
    "Weight": "0.04%",
    "Country": "United States",
    "Currency": "USD"
@@ -2528,10 +2528,10 @@
    "Name": "Pacific Life Global Funding Ii",
    "Maturity": "Dec 20 2027",
    "Identifier": "BBG01R9K8YZ4",
-   "Coupon": "4.495",
+   "Coupon": "4.782",
    "Asset Category": "Bond",
    "Par Value": "1,750,000",
-   "Market Value": "$1,752,356.41",
+   "Market Value": "$1,753,024.13",
    "Weight": "0.04%",
    "Country": "United States",
    "Currency": "USD"
@@ -2543,7 +2543,7 @@
    "Coupon": "5.037",
    "Asset Category": "Bond",
    "Par Value": "1,500,000",
-   "Market Value": "$1,522,972.73",
+   "Market Value": "$1,521,984.67",
    "Weight": "0.04%",
    "Country": "United States",
    "Currency": "USD"
@@ -2555,7 +2555,7 @@
    "Coupon": "4.736",
    "Asset Category": "Bond",
    "Par Value": "1,400,000",
-   "Market Value": "$1,403,847.86",
+   "Market Value": "$1,404,040.73",
    "Weight": "0.04%",
    "Country": "United States",
    "Currency": "USD"
@@ -2567,7 +2567,7 @@
    "Coupon": "5.033",
    "Asset Category": "Bond",
    "Par Value": "1,200,000",
-   "Market Value": "$1,202,987.89",
+   "Market Value": "$1,203,152.65",
    "Weight": "0.03%",
    "Country": "United States",
    "Currency": "USD"
@@ -2579,7 +2579,7 @@
    "Coupon": "4.849",
    "Asset Category": "Bond",
    "Par Value": "1,000,000",
-   "Market Value": "$1,003,037.77",
+   "Market Value": "$1,003,165.28",
    "Weight": "0.03%",
    "Country": "United States",
    "Currency": "USD"
@@ -2591,7 +2591,7 @@
    "Coupon": "4.978",
    "Asset Category": "Bond",
    "Par Value": "1,000,000",
-   "Market Value": "$1,002,850.12",
+   "Market Value": "$1,002,778.88",
    "Weight": "0.03%",
    "Country": "United States",
    "Currency": "USD"
@@ -2603,7 +2603,7 @@
    "Coupon": "5.108",
    "Asset Category": "Bond",
    "Par Value": "1,000,000",
-   "Market Value": "$1,002,332.29",
+   "Market Value": "$1,002,469.89",
    "Weight": "0.03%",
    "Country": "Canada",
    "Currency": "USD"
@@ -2614,9 +2614,9 @@
    "Identifier": "",
    "Coupon": "",
    "Asset Category": "Cash Bal",
-   "Par Value": "6,118,860",
-   "Market Value": "$6,118,860.32",
-   "Weight": "0.16%",
+   "Par Value": "7,041,126",
+   "Market Value": "$7,041,126.30",
+   "Weight": "0.18%",
    "Country": "United States",
    "Currency": "USD"
   },
@@ -2627,8 +2627,8 @@
    "Coupon": "",
    "Asset Category": "Cash",
    "Par Value": "",
-   "Market Value": "$1,387,982.83",
-   "Weight": "0.04%",
+   "Market Value": "$1,768,752.73",
+   "Weight": "0.05%",
    "Country": "",
    "Currency": "USD"
   }
