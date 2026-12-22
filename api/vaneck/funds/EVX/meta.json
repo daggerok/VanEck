@@ -9,28 +9,28 @@
  "ter": "0.55%",
  "terValue": 0.55,
  "nav": {
-  "display": "$38.83",
-  "value": 38.83,
-  "asOfDate": "Dec 15 2026"
+  "display": "$39.30",
+  "value": 39.3,
+  "asOfDate": "Dec 21 2026"
  },
- "navValue": 38.83,
+ "navValue": 39.3,
  "aum": {
-  "display": "$95.32M",
-  "value": 95322499.97,
-  "asOfDate": "Dec 15 2026",
+  "display": "$96.49M",
+  "value": 96485978.18,
+  "asOfDate": "Dec 21 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 95322499.97,
- "asOfDate": "Dec 15 2026",
+ "aumValue": 96485978.18,
+ "asOfDate": "Dec 21 2026",
  "inceptionDate": "Oct 10 2006",
  "exchange": "NYSE Arca",
- "closePrice": "$38.86",
- "closePriceValue": 38.86,
+ "closePrice": "$39.32",
+ "closePriceValue": 39.32,
  "premiumDiscount": {
-  "display": "0.03%",
-  "value": 0.03
+  "display": "0.02%",
+  "value": 0.02
  },
- "premiumDiscountValue": 0.03,
+ "premiumDiscountValue": 0.02,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -40,6 +40,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 21 2026",
+    "Payable Date": "Dec 23 2026",
+    "Dividend": "$0.2648"
+   },
    {
     "Ex-Date": "Dec 22 2025",
     "Payable Date": "Dec 26 2025",
@@ -146,9 +151,7 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 15 2026",
-   "ytd": 1.67,
-   "ytdText": "1.67%",
+   "asOfDate": "Nov 30 2026",
    "yr1": 4.67,
    "yr3": 12.21,
    "yr5": 6.33,
@@ -166,7 +169,7 @@
   }
  },
  "metrics": {
-  "ytd": 1.67,
+  "ytd": null,
   "tr1y": 4.67,
   "tr3y": 41.27,
   "tr5y": 35.94,
@@ -184,7 +187,7 @@
   "secYield": 0.56,
   "secYieldText": "0.56%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-15",
+  "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -192,11 +195,11 @@
  "providerCategory": "Equity Thematic",
  "terGross": "0.62%",
  "terGrossValue": 0.62,
- "netAssetsAsOf": "Dec 15 2026",
+ "netAssetsAsOf": "Dec 21 2026",
  "holdings": {
   "totalRows": 29,
   "pageSize": 250,
-  "asOfDate": "Dec 14 2026",
+  "asOfDate": "Dec 18 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/enviromental-services-etf-evx/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -204,9 +207,9 @@
   ]
  },
  "history": {
-  "totalRows": 7372,
+  "totalRows": 7378,
   "pageSize": 1000,
-  "asOfDate": "Dec 15 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/enviromental-services-etf-evx/downloads/fundhistoprices/)",
   "pageCount": 8,
   "pages": [
@@ -220,7 +223,7 @@
    "history/008.json"
   ]
  },
- "totalNetAssets": 95320000,
+ "totalNetAssets": 96490000,
  "indexTicker": "MVEVX",
  "indexName": "Global Environmental Services Index",
  "categoryPath": "Equity > Equity Thematic",
@@ -259,16 +262,16 @@
   "grossValue": 0.62
  },
  "marketPrice": {
-  "display": "$38.86",
-  "value": 38.86,
-  "asOfDate": "Dec 15 2026"
+  "display": "$39.32",
+  "value": 39.32,
+  "asOfDate": "Dec 21 2026"
  },
  "yields": {
   "dividendYield": 0.18,
   "dividendYieldText": "0.18%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 0.18,
-  "indicatedYieldText": "0.18%",
+  "indicatedYield": 0.67,
+  "indicatedYieldText": "0.67%",
   "distributionYield": 0.18,
   "distributionYieldText": "0.18%",
   "yield12M": 0.18,

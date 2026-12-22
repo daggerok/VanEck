@@ -9,28 +9,28 @@
  "ter": "0.30%",
  "terValue": 0.3,
  "nav": {
-  "display": "$7.32",
-  "value": 7.32,
-  "asOfDate": "Dec 15 2026"
+  "display": "$7.45",
+  "value": 7.45,
+  "asOfDate": "Dec 21 2026"
  },
- "navValue": 7.32,
+ "navValue": 7.45,
  "aum": {
-  "display": "$10.43M",
-  "value": 10432106.88,
-  "asOfDate": "Dec 15 2026",
+  "display": "$10.61M",
+  "value": 10614804.86,
+  "asOfDate": "Dec 21 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 10432106.88,
- "asOfDate": "Dec 15 2026",
+ "aumValue": 10614804.86,
+ "asOfDate": "Dec 21 2026",
  "inceptionDate": "Oct 30 2025",
  "exchange": "NASDAQ",
- "closePrice": "$7.28",
- "closePriceValue": 7.28,
+ "closePrice": "$7.45",
+ "closePriceValue": 7.45,
  "premiumDiscount": {
-  "display": "-0.04%",
-  "value": -0.04
+  "display": "0.00%",
+  "value": 0
  },
- "premiumDiscountValue": -0.04,
+ "premiumDiscountValue": 0,
  "distributions": {
   "frequency": "Other",
   "paymentsPerYear": null,
@@ -51,9 +51,7 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 15 2026",
-   "ytd": -52.78,
-   "ytdText": "-52.78%",
+   "asOfDate": "Nov 30 2026",
    "yr1": -46.34,
    "yr3": null,
    "yr5": null,
@@ -71,7 +69,7 @@
   }
  },
  "metrics": {
-  "ytd": -52.78,
+  "ytd": null,
   "tr1y": -46.34,
   "tr3y": null,
   "tr5y": null,
@@ -89,7 +87,7 @@
   "secYield": 3.59,
   "secYieldText": "3.59%",
   "dividendYieldBasis": null,
-  "ytdAsOf": "2026-12-15",
+  "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -97,11 +95,11 @@
  "providerCategory": "Equity Thematic",
  "terGross": "0.30%",
  "terGrossValue": 0.3,
- "netAssetsAsOf": "Dec 15 2026",
+ "netAssetsAsOf": "Dec 21 2026",
  "holdings": {
   "totalRows": 2,
   "pageSize": 250,
-  "asOfDate": "Dec 14 2026",
+  "asOfDate": "Dec 18 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/solana-etf-vsol/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -109,16 +107,16 @@
   ]
  },
  "history": {
-  "totalRows": 412,
+  "totalRows": 418,
   "pageSize": 1000,
-  "asOfDate": "Dec 15 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/solana-etf-vsol/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 10430000,
+ "totalNetAssets": 10610000,
  "categoryPath": "Equity > Equity Thematic",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
@@ -155,9 +153,9 @@
   "grossValue": 0.3
  },
  "marketPrice": {
-  "display": "$7.28",
-  "value": 7.28,
-  "asOfDate": "Dec 15 2026"
+  "display": "$7.45",
+  "value": 7.45,
+  "asOfDate": "Dec 21 2026"
  },
  "yields": {
   "dividendYield": null,

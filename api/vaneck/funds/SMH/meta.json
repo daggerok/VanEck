@@ -9,28 +9,28 @@
  "ter": "0.35%",
  "terValue": 0.35,
  "nav": {
-  "display": "$409.53",
-  "value": 409.53,
-  "asOfDate": "Dec 15 2026"
+  "display": "$465.83",
+  "value": 465.83,
+  "asOfDate": "Dec 21 2026"
  },
- "navValue": 409.53,
+ "navValue": 465.83,
  "aum": {
-  "display": "$53.71B",
-  "value": 53706826423.28,
-  "asOfDate": "Dec 15 2026",
+  "display": "$61.07B",
+  "value": 61066972763.42,
+  "asOfDate": "Dec 21 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 53706826423.28,
- "asOfDate": "Dec 15 2026",
+ "aumValue": 61066972763.42,
+ "asOfDate": "Dec 21 2026",
  "inceptionDate": "Dec 20 2011",
  "exchange": "NASDAQ",
- "closePrice": "$409.58",
- "closePriceValue": 409.58,
+ "closePrice": "$465.93",
+ "closePriceValue": 465.93,
  "premiumDiscount": {
-  "display": "0.05%",
-  "value": 0.05
+  "display": "0.10%",
+  "value": 0.1
  },
- "premiumDiscountValue": 0.05,
+ "premiumDiscountValue": 0.1,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -40,6 +40,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 21 2026",
+    "Payable Date": "Dec 23 2026",
+    "Dividend": "$1.2419"
+   },
    {
     "Ex-Date": "Dec 22 2025",
     "Payable Date": "Dec 26 2025",
@@ -116,9 +121,7 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 15 2026",
-   "ytd": 13.72,
-   "ytdText": "13.72%",
+   "asOfDate": "Nov 30 2026",
    "yr1": 27.68,
    "yr3": 41.5,
    "yr5": 24.83,
@@ -136,7 +139,7 @@
   }
  },
  "metrics": {
-  "ytd": 13.72,
+  "ytd": null,
   "tr1y": 27.68,
   "tr3y": 183.32,
   "tr5y": 203.09,
@@ -154,7 +157,7 @@
   "secYield": 0.17,
   "secYieldText": "0.17%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-15",
+  "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -162,11 +165,11 @@
  "providerCategory": "Equity Thematic",
  "terGross": "0.35%",
  "terGrossValue": 0.35,
- "netAssetsAsOf": "Dec 15 2026",
+ "netAssetsAsOf": "Dec 21 2026",
  "holdings": {
   "totalRows": 27,
   "pageSize": 250,
-  "asOfDate": "Dec 14 2026",
+  "asOfDate": "Dec 18 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -174,9 +177,9 @@
   ]
  },
  "history": {
-  "totalRows": 4145,
+  "totalRows": 4151,
   "pageSize": 1000,
-  "asOfDate": "Dec 15 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -187,7 +190,7 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 53710000000,
+ "totalNetAssets": 61070000000,
  "indexTicker": "MVSMHTR",
  "indexName": "US Listed Semiconductor 25 Index",
  "categoryPath": "Equity > Equity Thematic",
@@ -226,9 +229,9 @@
   "grossValue": 0.35
  },
  "marketPrice": {
-  "display": "$409.58",
-  "value": 409.58,
-  "asOfDate": "Dec 15 2026"
+  "display": "$465.93",
+  "value": 465.93,
+  "asOfDate": "Dec 21 2026"
  },
  "yields": {
   "dividendYield": 0.19,

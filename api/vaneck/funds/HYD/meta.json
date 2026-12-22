@@ -9,28 +9,28 @@
  "ter": "0.32%",
  "terValue": 0.32,
  "nav": {
-  "display": "$48.16",
-  "value": 48.16,
-  "asOfDate": "Dec 15 2026"
+  "display": "$47.88",
+  "value": 47.88,
+  "asOfDate": "Dec 21 2026"
  },
- "navValue": 48.16,
+ "navValue": 47.88,
  "aum": {
-  "display": "$4.87B",
-  "value": 4866579701.4,
-  "asOfDate": "Dec 15 2026",
+  "display": "$4.97B",
+  "value": 4969267030.46,
+  "asOfDate": "Dec 21 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 4866579701.4,
- "asOfDate": "Dec 15 2026",
+ "aumValue": 4969267030.46,
+ "asOfDate": "Dec 21 2026",
  "inceptionDate": "Feb 04 2009",
  "exchange": "Cboe BZX",
- "closePrice": "$48.39",
- "closePriceValue": 48.39,
+ "closePrice": "$47.61",
+ "closePriceValue": 47.61,
  "premiumDiscount": {
-  "display": "0.22%",
-  "value": 0.22
+  "display": "-0.27%",
+  "value": -0.27
  },
- "premiumDiscountValue": 0.22,
+ "premiumDiscountValue": -0.27,
  "distributions": {
   "frequency": "Monthly",
   "paymentsPerYear": 12,
@@ -1116,9 +1116,7 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 15 2026",
-   "ytd": -1.07,
-   "ytdText": "-1.07%",
+   "asOfDate": "Nov 30 2026",
    "yr1": 0.95,
    "yr3": 3.45,
    "yr5": -0.7,
@@ -1136,7 +1134,7 @@
   }
  },
  "metrics": {
-  "ytd": -1.07,
+  "ytd": null,
   "tr1y": 0.95,
   "tr3y": 10.72,
   "tr5y": -3.44,
@@ -1151,10 +1149,10 @@
   "distributionYieldText": "4.52%",
   "yield12M": 4.3,
   "yield12MText": "4.30%",
-  "secYield": 4.8,
-  "secYieldText": "4.80%",
+  "secYield": 4.83,
+  "secYieldText": "4.83%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-15",
+  "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -1162,13 +1160,13 @@
  "providerCategory": "Municipal Bond",
  "terGross": "0.32%",
  "terGrossValue": 0.32,
- "netAssetsAsOf": "Dec 15 2026",
+ "netAssetsAsOf": "Dec 21 2026",
  "holdings": {
-  "totalRows": 2237,
+  "totalRows": 2259,
   "pageSize": 250,
-  "asOfDate": "Dec 14 2026",
+  "asOfDate": "Dec 18 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/high-yield-muni-etf-hyd/downloads/holdings/)",
-  "pageCount": 9,
+  "pageCount": 10,
   "pages": [
    "holdings/001.json",
    "holdings/002.json",
@@ -1178,13 +1176,14 @@
    "holdings/006.json",
    "holdings/007.json",
    "holdings/008.json",
-   "holdings/009.json"
+   "holdings/009.json",
+   "holdings/010.json"
   ]
  },
  "history": {
-  "totalRows": 4871,
+  "totalRows": 4877,
   "pageSize": 1000,
-  "asOfDate": "Dec 15 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/high-yield-muni-etf-hyd/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -1195,10 +1194,10 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 4870000000,
- "secYield": 4.8,
- "secYieldValue": 4.8,
- "secYieldText": "4.80%",
+ "totalNetAssets": 4970000000,
+ "secYield": 4.83,
+ "secYieldValue": 4.83,
+ "secYieldText": "4.83%",
  "indexTicker": "MHYX",
  "indexName": "ICE Broad High Yield Crossover Municipal Index",
  "categoryPath": "Income > Municipal Bond",
@@ -1237,23 +1236,23 @@
   "grossValue": 0.32
  },
  "marketPrice": {
-  "display": "$48.39",
-  "value": 48.39,
-  "asOfDate": "Dec 15 2026"
+  "display": "$47.61",
+  "value": 47.61,
+  "asOfDate": "Dec 21 2026"
  },
  "yields": {
   "dividendYield": 4.52,
   "dividendYieldText": "4.52%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 4.31,
-  "indicatedYieldText": "4.31%",
+  "indicatedYield": 4.34,
+  "indicatedYieldText": "4.34%",
   "distributionYield": 4.52,
   "distributionYieldText": "4.52%",
   "yield12M": 4.3,
   "yield12MText": "4.30%",
   "distributionRate": null,
-  "secYield": 4.8,
-  "secYieldText": "4.80%",
+  "secYield": 4.83,
+  "secYieldText": "4.83%",
   "secYieldKind": "official VanEck fund page, server-rendered for this fund"
  }
 }

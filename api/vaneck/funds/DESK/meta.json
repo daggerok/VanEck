@@ -9,28 +9,28 @@
  "ter": "0.51%",
  "terValue": 0.51,
  "nav": {
-  "display": "$37.73",
-  "value": 37.73,
-  "asOfDate": "Dec 15 2026"
+  "display": "$38.05",
+  "value": 38.05,
+  "asOfDate": "Dec 21 2026"
  },
- "navValue": 37.73,
+ "navValue": 38.05,
  "aum": {
-  "display": "$4.15M",
-  "value": 4150195.1,
-  "asOfDate": "Dec 15 2026",
+  "display": "$3.80M",
+  "value": 3804693.32,
+  "asOfDate": "Dec 21 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 4150195.1,
- "asOfDate": "Dec 15 2026",
+ "aumValue": 3804693.32,
+ "asOfDate": "Dec 21 2026",
  "inceptionDate": "Sep 19 2023",
  "exchange": "NYSE Arca",
- "closePrice": "$37.70",
- "closePriceValue": 37.7,
+ "closePrice": "$38.06",
+ "closePriceValue": 38.06,
  "premiumDiscount": {
-  "display": "-0.03%",
-  "value": -0.03
+  "display": "0.01%",
+  "value": 0.01
  },
- "premiumDiscountValue": -0.03,
+ "premiumDiscountValue": 0.01,
  "distributions": {
   "frequency": "Quarterly",
   "paymentsPerYear": 4,
@@ -106,9 +106,7 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 15 2026",
-   "ytd": 7.07,
-   "ytdText": "7.07%",
+   "asOfDate": "Nov 30 2026",
    "yr1": 2.76,
    "yr3": 9.83,
    "yr5": null,
@@ -126,7 +124,7 @@
   }
  },
  "metrics": {
-  "ytd": 7.07,
+  "ytd": null,
   "tr1y": 2.76,
   "tr3y": 32.48,
   "tr5y": null,
@@ -141,10 +139,10 @@
   "distributionYieldText": "3.80%",
   "yield12M": 4.78,
   "yield12MText": "4.78%",
-  "secYield": 3.84,
-  "secYieldText": "3.84%",
+  "secYield": 3.85,
+  "secYieldText": "3.85%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-15",
+  "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -152,11 +150,11 @@
  "providerCategory": "Equity Income",
  "terGross": "0.51%",
  "terGrossValue": 0.51,
- "netAssetsAsOf": "Dec 15 2026",
+ "netAssetsAsOf": "Dec 21 2026",
  "holdings": {
   "totalRows": 27,
   "pageSize": 250,
-  "asOfDate": "Dec 14 2026",
+  "asOfDate": "Dec 18 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/office-and-commercial-reit-desk/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -164,9 +162,9 @@
   ]
  },
  "history": {
-  "totalRows": 1184,
+  "totalRows": 1190,
   "pageSize": 1000,
-  "asOfDate": "Dec 15 2026",
+  "asOfDate": "Dec 21 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/office-and-commercial-reit-desk/downloads/fundhistoprices/)",
   "pageCount": 2,
   "pages": [
@@ -174,10 +172,10 @@
    "history/002.json"
   ]
  },
- "totalNetAssets": 4150000,
- "secYield": 3.84,
- "secYieldValue": 3.84,
- "secYieldText": "3.84%",
+ "totalNetAssets": 3800000,
+ "secYield": 3.85,
+ "secYieldValue": 3.85,
+ "secYieldText": "3.85%",
  "categoryPath": "Income > Equity Income",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
@@ -214,23 +212,23 @@
   "grossValue": 0.51
  },
  "marketPrice": {
-  "display": "$37.70",
-  "value": 37.7,
-  "asOfDate": "Dec 15 2026"
+  "display": "$38.06",
+  "value": 38.06,
+  "asOfDate": "Dec 21 2026"
  },
  "yields": {
   "dividendYield": 3.8,
   "dividendYieldText": "3.80%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 4.8,
-  "indicatedYieldText": "4.80%",
+  "indicatedYield": 4.76,
+  "indicatedYieldText": "4.76%",
   "distributionYield": 3.8,
   "distributionYieldText": "3.80%",
   "yield12M": 4.78,
   "yield12MText": "4.78%",
   "distributionRate": null,
-  "secYield": 3.84,
-  "secYieldText": "3.84%",
+  "secYield": 3.85,
+  "secYieldText": "3.85%",
   "secYieldKind": "official VanEck fund page, server-rendered for this fund"
  }
 }
