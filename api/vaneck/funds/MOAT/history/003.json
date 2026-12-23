@@ -2,7 +2,7 @@
  "ticker": "MOAT",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4066,
+ "totalRows": 4067,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 10 2020",
+   "NAV": "52.9258",
+   "Close": "52.90",
+   "Volume": "420,485",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "3,326,384,617.89",
+   "Index Level": "11,277.40"
+  },
   {
    "Date": "Jul 09 2020",
    "NAV": "52.1188",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.01",
    "Total Net Assets": "727,169,370.79",
    "Index Level": "6,776.75"
-  },
-  {
-   "Date": "Jul 20 2016",
-   "NAV": "34.1713",
-   "Close": "34.19",
-   "Volume": "57,579",
-   "Premium/Discount": "0.02",
-   "Total Net Assets": "727,848,748.46",
-   "Index Level": "6,782.99"
   }
  ]
 }

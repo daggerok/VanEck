@@ -2,7 +2,7 @@
  "ticker": "GRNB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 2844,
+ "totalRows": 2845,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 22 2026",
+   "NAV": "23.2824",
+   "Close": "23.33",
+   "Volume": "34,836",
+   "Premium/Discount": "0.05",
+   "Total Net Assets": "195,571,889.79",
+   "Index Level": "132.39"
+  },
   {
    "Date": "Dec 21 2026",
    "NAV": "23.2830",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.05",
    "Total Net Assets": "91,161,500.76",
    "Index Level": "119.17"
-  },
-  {
-   "Date": "Mar 27 2024",
-   "NAV": "23.6751",
-   "Close": "23.75",
-   "Volume": "13,169",
-   "Premium/Discount": "0.08",
-   "Total Net Assets": "91,149,018.86",
-   "Index Level": "119.21"
   }
  ]
 }

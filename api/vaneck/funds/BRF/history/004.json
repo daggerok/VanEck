@@ -2,7 +2,7 @@
  "ticker": "BRF",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4810,
+ "totalRows": 4811,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 20 2016",
+   "NAV": "16.7242",
+   "Close": "16.60",
+   "Volume": "173,853",
+   "Premium/Discount": "-0.12",
+   "Total Net Assets": "102,853,582.33",
+   "Index Level": "1,525.00"
+  },
   {
    "Date": "Jul 19 2016",
    "NAV": "16.6980",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.10",
    "Total Net Assets": "466,098,206.59",
    "Index Level": "2,892.34"
-  },
-  {
-   "Date": "Jul 27 2012",
-   "NAV": "36.5249",
-   "Close": "36.39",
-   "Volume": "138,657",
-   "Premium/Discount": "-0.13",
-   "Total Net Assets": "467,518,507.66",
-   "Index Level": "2,902.25"
   }
  ]
 }

@@ -9,28 +9,28 @@
  "ter": "0.32%",
  "terValue": 0.32,
  "nav": {
-  "display": "$47.88",
-  "value": 47.88,
-  "asOfDate": "Dec 21 2026"
+  "display": "$47.56",
+  "value": 47.56,
+  "asOfDate": "Dec 22 2026"
  },
- "navValue": 47.88,
+ "navValue": 47.56,
  "aum": {
-  "display": "$4.97B",
-  "value": 4969267030.46,
-  "asOfDate": "Dec 21 2026",
+  "display": "$4.92B",
+  "value": 4920126093.25,
+  "asOfDate": "Dec 22 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 4969267030.46,
- "asOfDate": "Dec 21 2026",
+ "aumValue": 4920126093.25,
+ "asOfDate": "Dec 22 2026",
  "inceptionDate": "Feb 04 2009",
  "exchange": "Cboe BZX",
- "closePrice": "$47.61",
- "closePriceValue": 47.61,
+ "closePrice": "$47.30",
+ "closePriceValue": 47.3,
  "premiumDiscount": {
-  "display": "-0.27%",
-  "value": -0.27
+  "display": "-0.26%",
+  "value": -0.26
  },
- "premiumDiscountValue": -0.27,
+ "premiumDiscountValue": -0.26,
  "distributions": {
   "frequency": "Monthly",
   "paymentsPerYear": 12,
@@ -1116,9 +1116,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "ytd": -1.65,
-   "ytdText": "-1.65%",
+   "asOfDate": "Dec 22 2026",
+   "ytd": -2.3,
+   "ytdText": "-2.30%",
    "yr1": 0.95,
    "yr3": 3.45,
    "yr5": -0.7,
@@ -1136,7 +1136,7 @@
   }
  },
  "metrics": {
-  "ytd": -1.65,
+  "ytd": -2.3,
   "tr1y": 0.95,
   "tr3y": 10.72,
   "tr5y": -3.44,
@@ -1151,10 +1151,10 @@
   "distributionYieldText": "4.52%",
   "yield12M": 4.3,
   "yield12MText": "4.30%",
-  "secYield": 4.83,
-  "secYieldText": "4.83%",
+  "secYield": 4.87,
+  "secYieldText": "4.87%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-21",
+  "ytdAsOf": "2026-12-22",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -1162,7 +1162,7 @@
  "providerCategory": "Municipal Bond",
  "terGross": "0.32%",
  "terGrossValue": 0.32,
- "netAssetsAsOf": "Dec 21 2026",
+ "netAssetsAsOf": "Dec 22 2026",
  "holdings": {
   "totalRows": 2252,
   "pageSize": 250,
@@ -1183,9 +1183,9 @@
   ]
  },
  "history": {
-  "totalRows": 4877,
+  "totalRows": 4878,
   "pageSize": 1000,
-  "asOfDate": "Dec 21 2026",
+  "asOfDate": "Dec 22 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/high-yield-muni-etf-hyd/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -1196,10 +1196,10 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 4970000000,
- "secYield": 4.83,
- "secYieldValue": 4.83,
- "secYieldText": "4.83%",
+ "totalNetAssets": 4920000000,
+ "secYield": 4.87,
+ "secYieldValue": 4.87,
+ "secYieldText": "4.87%",
  "indexTicker": "MHYX",
  "indexName": "ICE Broad High Yield Crossover Municipal Index",
  "categoryPath": "Income > Municipal Bond",
@@ -1238,23 +1238,23 @@
   "grossValue": 0.32
  },
  "marketPrice": {
-  "display": "$47.61",
-  "value": 47.61,
-  "asOfDate": "Dec 21 2026"
+  "display": "$47.30",
+  "value": 47.3,
+  "asOfDate": "Dec 22 2026"
  },
  "yields": {
   "dividendYield": 4.52,
   "dividendYieldText": "4.52%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 4.34,
-  "indicatedYieldText": "4.34%",
+  "indicatedYield": 4.37,
+  "indicatedYieldText": "4.37%",
   "distributionYield": 4.52,
   "distributionYieldText": "4.52%",
   "yield12M": 4.3,
   "yield12MText": "4.30%",
   "distributionRate": null,
-  "secYield": 4.83,
-  "secYieldText": "4.83%",
+  "secYield": 4.87,
+  "secYieldText": "4.87%",
   "secYieldKind": "official VanEck fund page, server-rendered for this fund"
  }
 }
