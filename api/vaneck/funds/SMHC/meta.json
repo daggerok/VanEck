@@ -162,7 +162,7 @@
  "yields": {
   "dividendYield": 0.72,
   "dividendYieldText": "0.72%",
-  "dividendYieldKind": "indicated (latest distribution x payments per year / NAV), from VanEck Distribution History (official)",
+  "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "indicatedYield": 0.72,
   "indicatedYieldText": "0.72%",
   "distributionYield": null,
