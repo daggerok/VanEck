@@ -159,7 +159,7 @@ const COLUMN_TOOLTIPS: Record<string, string> = {
   ETFs: 'Selected ETFs holding this security.',
   Type: 'Category — the asset-class part of the vaneck.com grouping (see the Category column). Same source as the category tabs.',
   Expense: 'Expense Ratio — Total annual fund operating expenses as a % of assets, Net figure where VanEck publishes Gross and Net separately.',
-  'Dividend Yield': 'Dividend Yield — the official VanEck Investment Finder Distribution Yield where published, else the indicated yield (latest distribution per share x payments per year / NAV, only when the latest payout is recent). "—" where VanEck prints no yield and no recent distribution can be annualised.',
+  'Dividend Yield': 'Dividend Yield — the official VanEck Investment Finder Distribution Yield where published, else the indicated yield (regular distributions of a year / last close, only when the latest payout is recent). "—" where VanEck prints no yield and no recent distribution can be annualised.',
   'SEC Yield': 'SEC Yield (30-Day) — the official VanEck Investment Finder value first, else the server-rendered fund page header stat (mainly income/fixed-income funds); "—" where VanEck publishes none for this fund.',
   'YTD Return': 'YTD Return — the year-to-date return published in the VanEck fund page header, as of the date shown in the Return As Of column.',
   'TR 1Y': 'TR 1Y (1-Year Total Return) — from VanEck\'s official Average Annual Total Returns table (NAV basis).',
