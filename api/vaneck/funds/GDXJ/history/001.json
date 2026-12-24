@@ -2,7 +2,7 @@
  "ticker": "GDXJ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 4684,
+ "totalRows": 4685,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 23 2026",
+   "NAV": "93.9242",
+   "Close": "94.21",
+   "Volume": "2,769,634",
+   "Premium/Discount": "0.29",
+   "Total Net Assets": "6,925,732,852.35",
+   "Index Level": "2,674.24"
+  },
   {
    "Date": "Dec 22 2026",
    "NAV": "92.5890",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.20",
    "Total Net Assets": "4,570,008,307.01",
    "Index Level": "1,026.69"
-  },
-  {
-   "Date": "Mar 28 2024",
-   "NAV": "38.5370",
-   "Close": "38.74",
-   "Volume": "8,457,119",
-   "Premium/Discount": "0.20",
-   "Total Net Assets": "4,570,008,307.01",
-   "Index Level": "1,026.40"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "ITM",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 5172,
+ "totalRows": 5173,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 28 2024",
+   "NAV": "46.5289",
+   "Close": "46.51",
+   "Volume": "235,991",
+   "Premium/Discount": "-0.02",
+   "Total Net Assets": "1,870,411,550.48",
+   "Index Level": "159.43"
+  },
   {
    "Date": "Mar 27 2024",
    "NAV": "46.5080",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.02",
    "Total Net Assets": "1,625,099,801.37",
    "Index Level": "160.06"
-  },
-  {
-   "Date": "Jul 13 2020",
-   "NAV": "51.1747",
-   "Close": "51.23",
-   "Volume": "122,911",
-   "Premium/Discount": "0.06",
-   "Total Net Assets": "1,619,624,965.44",
-   "Index Level": "159.77"
   }
  ]
 }

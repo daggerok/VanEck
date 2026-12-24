@@ -2,7 +2,7 @@
  "ticker": "PFXF",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 4010,
+ "totalRows": 4011,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 28 2024",
+   "NAV": "17.5764",
+   "Close": "17.69",
+   "Volume": "806,119",
+   "Premium/Discount": "0.11",
+   "Total Net Assets": "1,602,968,356.22",
+   "Index Level": "93.29"
+  },
   {
    "Date": "Mar 27 2024",
    "NAV": "17.8460",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.03",
    "Total Net Assets": "695,526,058.58",
    "Index Level": "76.52"
-  },
-  {
-   "Date": "Jul 13 2020",
-   "NAV": "18.3508",
-   "Close": "18.31",
-   "Volume": "187,373",
-   "Premium/Discount": "-0.04",
-   "Total Net Assets": "693,658,882.03",
-   "Index Level": "76.32"
   }
  ]
 }

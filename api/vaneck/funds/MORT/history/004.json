@@ -2,7 +2,7 @@
  "ticker": "MORT",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4240,
+ "totalRows": 4241,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 21 2016",
+   "NAV": "21.7432",
+   "Close": "21.76",
+   "Volume": "36,592",
+   "Premium/Discount": "0.02",
+   "Total Net Assets": "105,454,647.68",
+   "Index Level": "1,525.83"
+  },
   {
    "Date": "Jul 20 2016",
    "NAV": "21.7435",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.02",
    "Total Net Assets": "54,653,485.76",
    "Index Level": "1,206.58"
-  },
-  {
-   "Date": "Jul 30 2012",
-   "NAV": "26.6662",
-   "Close": "26.64",
-   "Volume": "60,149",
-   "Premium/Discount": "-0.02",
-   "Total Net Assets": "51,999,104.43",
-   "Index Level": "1,206.85"
   }
  ]
 }

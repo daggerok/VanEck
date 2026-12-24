@@ -2,7 +2,7 @@
  "ticker": "RTH",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 4152,
+ "totalRows": 4153,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 28 2024",
+   "NAV": "210.8292",
+   "Close": "211.04",
+   "Volume": "6,983",
+   "Premium/Discount": "0.21",
+   "Total Net Assets": "215,368,557.82",
+   "Index Level": "9,719.48"
+  },
   {
    "Date": "Mar 27 2024",
    "NAV": "210.6934",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.07",
    "Total Net Assets": "126,733,808.22",
    "Index Level": "6,118.01"
-  },
-  {
-   "Date": "Jul 13 2020",
-   "NAV": "136.1509",
-   "Close": "136.08",
-   "Volume": "21,939",
-   "Premium/Discount": "-0.07",
-   "Total Net Assets": "118,659,746.55",
-   "Index Level": "6,057.07"
   }
  ]
 }
