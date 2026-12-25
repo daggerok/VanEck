@@ -24,7 +24,7 @@
  "asOfDate": "Dec 23 2026",
  "inceptionDate": "Jul 07 2026",
  "exchange": "NASDAQ",
- "closePrice": "$25.59",
+ "closePrice": "$25.88",
  "closePriceValue": 25.59,
  "premiumDiscount": {
   "display": "0.01%",
@@ -89,7 +89,29 @@
   "dividendYieldBasis": "indicated",
   "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-11-30"
+  "performanceAsOf": "2026-11-30",
+  "week52Low": 23.0503,
+  "week52High": 26.005,
+  "range52w": 95.87,
+  "range52wClose": 25.883,
+  "range52wAsOf": "2026-12-24",
+  "range52wSince": "2026-07-08",
+  "range52wBasis": "Close",
+  "pctFrom52wHigh": -0.47,
+  "athPrice": 26.005,
+  "athDate": "2026-07-24",
+  "athBasis": "daily closes since 2026-07-08",
+  "pctFromAth": -0.47,
+  "sigmaFromMean60d": 1.99,
+  "high60d": 25.883,
+  "low60d": 23.0503,
+  "relStrength3mSpy": 12.88,
+  "stressReturnSpy": 5.68,
+  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
+  "relStrength3mQqq": 17.4,
+  "stressReturnQqq": 2.89,
+  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
+  "benchmarkAsOf": "2026-12-24"
  },
  "distributionFrequency": "04 - Quarterly",
  "providerCategory": "TruSectors",
@@ -153,9 +175,9 @@
   "grossValue": 0.17
  },
  "marketPrice": {
-  "display": "$25.59",
-  "value": 25.59,
-  "asOfDate": "Dec 23 2026"
+  "display": "$25.88",
+  "value": 25.883,
+  "asOfDate": "Dec 24 2026"
  },
  "yields": {
   "dividendYield": 0.73,
