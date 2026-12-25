@@ -2,7 +2,7 @@
  "ticker": "OIH",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4153,
+ "totalRows": 4154,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 22 2016",
+   "NAV": "572.6411",
+   "Close": "571.60",
+   "Volume": "229,204",
+   "Premium/Discount": "-1.04",
+   "Total Net Assets": "856,409,442.72",
+   "Index Level": "1,545.08"
+  },
   {
    "Date": "Jul 21 2016",
    "NAV": "574.1609",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "8.42",
    "Total Net Assets": "1,169,990,557.07",
    "Index Level": "1,994.44"
-  },
-  {
-   "Date": "Jul 31 2012",
-   "NAV": "780.3559",
-   "Close": "781.80",
-   "Volume": "338,999",
-   "Premium/Discount": "1.44",
-   "Total Net Assets": "1,178,761,309.67",
-   "Index Level": "1,976.12"
   }
  ]
 }

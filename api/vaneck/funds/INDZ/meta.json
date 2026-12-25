@@ -9,28 +9,28 @@
  "ter": "0.75%",
  "terValue": 0.75,
  "nav": {
-  "display": "$26.09",
-  "value": 26.09,
-  "asOfDate": "Dec 23 2026"
+  "display": "$25.85",
+  "value": 25.85,
+  "asOfDate": "Dec 24 2026"
  },
- "navValue": 26.09,
+ "navValue": 25.85,
  "aum": {
-  "display": "$5.74M",
-  "value": 5740377.84,
-  "asOfDate": "Dec 23 2026",
+  "display": "$5.69M",
+  "value": 5686312.15,
+  "asOfDate": "Dec 24 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 5740377.84,
- "asOfDate": "Dec 23 2026",
+ "aumValue": 5686312.15,
+ "asOfDate": "Dec 24 2026",
  "inceptionDate": "Feb 18 2026",
  "exchange": "NYSE Arca",
  "closePrice": "$26.01",
- "closePriceValue": 26.12,
+ "closePriceValue": 26.01,
  "premiumDiscount": {
-  "display": "0.03%",
-  "value": 0.03
+  "display": "0.16%",
+  "value": 0.16
  },
- "premiumDiscountValue": 0.03,
+ "premiumDiscountValue": 0.16,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -83,35 +83,13 @@
   "dividendYieldBasis": null,
   "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-11-30",
-  "week52Low": 21.283,
-  "week52High": 26.6256,
-  "range52w": 88.42,
-  "range52wClose": 26.0067,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": "2026-02-19",
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": -2.32,
-  "athPrice": 26.6256,
-  "athDate": "2026-12-18",
-  "athBasis": "daily closes since 2026-02-19",
-  "pctFromAth": -2.32,
-  "sigmaFromMean60d": 0.84,
-  "high60d": 26.6256,
-  "low60d": 22.88,
-  "relStrength3mSpy": 10.68,
-  "stressReturnSpy": 10.95,
-  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-  "relStrength3mQqq": 15.2,
-  "stressReturnQqq": 8.85,
-  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "12 - Annually",
  "providerCategory": "Country/Regional",
  "terGross": "0.75%",
  "terGrossValue": 0.75,
- "netAssetsAsOf": "Dec 23 2026",
+ "netAssetsAsOf": "Dec 24 2026",
  "holdings": {
   "totalRows": 72,
   "pageSize": 250,
@@ -123,16 +101,16 @@
   ]
  },
  "history": {
-  "totalRows": 309,
+  "totalRows": 310,
   "pageSize": 1000,
-  "asOfDate": "Dec 23 2026",
+  "asOfDate": "Dec 24 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/india-select-etf-indz/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 5740000,
+ "totalNetAssets": 5690000,
  "categoryPath": "Equity > Country/Regional",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
@@ -170,7 +148,7 @@
  },
  "marketPrice": {
   "display": "$26.01",
-  "value": 26.0067,
+  "value": 26.01,
   "asOfDate": "Dec 24 2026"
  },
  "yields": {

@@ -2,7 +2,7 @@
  "ticker": "RSX",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 5329,
+ "totalRows": 5330,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 31 2012",
+   "NAV": "26.3983",
+   "Close": "26.45",
+   "Volume": "3,306,050",
+   "Premium/Discount": "0.05",
+   "Total Net Assets": "1,674,974,286.87",
+   "Index Level": "673.63"
+  },
   {
    "Date": "Jul 30 2012",
    "NAV": "27.0997",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.18",
    "Total Net Assets": "1,013,381,693.05",
    "Index Level": "1,012.03"
-  },
-  {
-   "Date": "Aug 12 2008",
-   "NAV": "41.8640",
-   "Close": "41.70",
-   "Volume": "745,887",
-   "Premium/Discount": "-0.16",
-   "Total Net Assets": "1,019,387,491.27",
-   "Index Level": "1,022.72"
   }
  ]
 }

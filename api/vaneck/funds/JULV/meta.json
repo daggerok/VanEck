@@ -9,28 +9,28 @@
  "ter": "0.50%",
  "terValue": 0.5,
  "nav": {
-  "display": "$30.43",
-  "value": 30.43,
-  "asOfDate": "Dec 23 2026"
+  "display": "$30.54",
+  "value": 30.54,
+  "asOfDate": "Dec 24 2026"
  },
- "navValue": 30.43,
+ "navValue": 30.54,
  "aum": {
-  "display": "$90.68M",
-  "value": 90684882.94,
-  "asOfDate": "Dec 23 2026",
+  "display": "$91.00M",
+  "value": 90995913.66,
+  "asOfDate": "Dec 24 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 90684882.94,
- "asOfDate": "Dec 23 2026",
+ "aumValue": 90995913.66,
+ "asOfDate": "Dec 24 2026",
  "inceptionDate": "Aug 24 2026",
  "exchange": "NYSE Arca",
  "closePrice": "$30.54",
- "closePriceValue": 30.37,
+ "closePriceValue": 30.54,
  "premiumDiscount": {
-  "display": "-0.06%",
-  "value": -0.06
+  "display": "0.00%",
+  "value": 0
  },
- "premiumDiscountValue": -0.06,
+ "premiumDiscountValue": 0,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -83,35 +83,13 @@
   "dividendYieldBasis": null,
   "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-11-30",
-  "week52Low": 29.4095,
-  "week52High": 31.0202,
-  "range52w": 70.19,
-  "range52wClose": 30.54,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": "2026-09-03",
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": -1.55,
-  "athPrice": 31.0202,
-  "athDate": "2026-10-09",
-  "athBasis": "daily closes since 2026-09-03",
-  "pctFromAth": -1.55,
-  "sigmaFromMean60d": 0.17,
-  "high60d": 31.0202,
-  "low60d": 29.4095,
-  "relStrength3mSpy": 3.06,
-  "stressReturnSpy": -4.72,
-  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-  "relStrength3mQqq": 7.58,
-  "stressReturnQqq": -5.16,
-  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "12 - Annually",
  "providerCategory": "U.S. Equity",
  "terGross": "0.50%",
  "terGrossValue": 0.5,
- "netAssetsAsOf": "Dec 23 2026",
+ "netAssetsAsOf": "Dec 24 2026",
  "holdings": {
   "totalRows": 6,
   "pageSize": 250,
@@ -123,16 +101,16 @@
   ]
  },
  "history": {
-  "totalRows": 122,
+  "totalRows": 123,
   "pageSize": 1000,
-  "asOfDate": "Dec 23 2026",
+  "asOfDate": "Dec 24 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/us-equity-buffer-july-etf-julv/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 90680000,
+ "totalNetAssets": 91000000,
  "categoryPath": "Equity > U.S. Equity",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",

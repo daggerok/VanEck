@@ -9,28 +9,28 @@
  "ter": "0.35%",
  "terValue": 0.35,
  "nav": {
-  "display": "$49.50",
-  "value": 49.5,
-  "asOfDate": "Dec 23 2026"
+  "display": "$49.17",
+  "value": 49.17,
+  "asOfDate": "Dec 24 2026"
  },
- "navValue": 49.5,
+ "navValue": 49.17,
  "aum": {
-  "display": "$222.76M",
-  "value": 222764026.02,
-  "asOfDate": "Dec 23 2026",
+  "display": "$221.27M",
+  "value": 221273823.31,
+  "asOfDate": "Dec 24 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 222764026.02,
- "asOfDate": "Dec 23 2026",
+ "aumValue": 221273823.31,
+ "asOfDate": "Dec 24 2026",
  "inceptionDate": "Aug 27 2024",
  "exchange": "NASDAQ",
  "closePrice": "$49.24",
- "closePriceValue": 49.52,
+ "closePriceValue": 49.24,
  "premiumDiscount": {
-  "display": "0.02%",
-  "value": 0.02
+  "display": "0.07%",
+  "value": 0.07
  },
- "premiumDiscountValue": 0.02,
+ "premiumDiscountValue": 0.07,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -61,9 +61,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 23 2026",
-   "ytd": 30.23,
-   "ytdText": "30.23%",
+   "asOfDate": "Dec 24 2026",
+   "ytd": 29.36,
+   "ytdText": "29.36%",
    "yr1": 20.3,
    "yr3": null,
    "yr5": null,
@@ -81,7 +81,7 @@
   }
  },
  "metrics": {
-  "ytd": 30.23,
+  "ytd": 29.36,
   "tr1y": 20.3,
   "tr3y": null,
   "tr5y": null,
@@ -99,46 +99,15 @@
   "secYield": -0.03,
   "secYieldText": "-0.03%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-23",
+  "ytdAsOf": "2026-12-24",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-11-30",
-  "week52Low": 35.01,
-  "week52High": 67.86,
-  "range52w": 43.32,
-  "range52wClose": 49.24,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": null,
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": -27.44,
-  "athPrice": 67.86,
-  "athDate": "2026-06-03",
-  "athBasis": "daily closes since 2024-08-28",
-  "pctFromAth": -27.44,
-  "volatility1y": 50.49,
-  "sigmaFromMean60d": -0.3,
-  "high60d": 64.78,
-  "low60d": 41.08,
-  "perf1y": 27.01,
-  "maxDrawdown1y": -39.46,
-  "vsSpy1y": 18.62,
-  "beta1ySpy": 2.53,
-  "corr1ySpy": 0.79,
-  "relStrength3mSpy": -15.88,
-  "stressReturnSpy": -31.71,
-  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-  "vsQqq1y": 17.34,
-  "beta1yQqq": 1.88,
-  "corr1yQqq": 0.91,
-  "relStrength3mQqq": -11.36,
-  "stressReturnQqq": -36.59,
-  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "12 - Annually",
  "providerCategory": "Equity Thematic",
  "terGross": "0.35%",
  "terGrossValue": 0.35,
- "netAssetsAsOf": "Dec 23 2026",
+ "netAssetsAsOf": "Dec 24 2026",
  "holdings": {
   "totalRows": 24,
   "pageSize": 250,
@@ -150,16 +119,16 @@
   ]
  },
  "history": {
-  "totalRows": 849,
+  "totalRows": 850,
   "pageSize": 1000,
-  "asOfDate": "Dec 23 2026",
+  "asOfDate": "Dec 24 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/fabless-semiconductor-etf-smhx/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 222760000,
+ "totalNetAssets": 221270000,
  "categoryPath": "Equity > Equity Thematic",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",

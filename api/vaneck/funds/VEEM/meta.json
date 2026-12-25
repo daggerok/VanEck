@@ -9,23 +9,23 @@
  "ter": "0.30%",
  "terValue": 0.3,
  "nav": {
-  "display": "$20.60",
-  "value": 20.6,
-  "asOfDate": "Dec 23 2026"
+  "display": "$20.64",
+  "value": 20.64,
+  "asOfDate": "Dec 24 2026"
  },
- "navValue": 20.6,
+ "navValue": 20.64,
  "aum": {
-  "display": "$3.09M",
-  "value": 3089687.07,
-  "asOfDate": "Dec 23 2026",
+  "display": "$3.10M",
+  "value": 3095426.77,
+  "asOfDate": "Dec 24 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 3089687.07,
- "asOfDate": "Dec 23 2026",
+ "aumValue": 3095426.77,
+ "asOfDate": "Dec 24 2026",
  "inceptionDate": "Sep 09 2026",
  "exchange": "NASDAQ",
  "closePrice": "$20.58",
- "closePriceValue": 20.54,
+ "closePriceValue": 20.58,
  "premiumDiscount": {
   "display": "-0.05%",
   "value": -0.05
@@ -89,35 +89,13 @@
   "dividendYieldBasis": "indicated",
   "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-11-30",
-  "week52Low": 19.0921,
-  "week52High": 25.4781,
-  "range52w": 23.33,
-  "range52wClose": 20.582,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": "2026-09-10",
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": -19.22,
-  "athPrice": 25.4781,
-  "athDate": "2026-09-21",
-  "athBasis": "daily closes since 2026-09-10",
-  "pctFromAth": -19.22,
-  "sigmaFromMean60d": -0.95,
-  "high60d": 25.3747,
-  "low60d": 19.0921,
-  "relStrength3mSpy": -13.87,
-  "stressReturnSpy": -20.8,
-  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-  "relStrength3mQqq": -9.36,
-  "stressReturnQqq": -24.3,
-  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "06 - Semi-annually",
  "providerCategory": "Country/Regional",
  "terGross": "0.30%",
  "terGrossValue": 0.3,
- "netAssetsAsOf": "Dec 23 2026",
+ "netAssetsAsOf": "Dec 24 2026",
  "holdings": {
   "totalRows": 106,
   "pageSize": 250,
@@ -129,16 +107,16 @@
   ]
  },
  "history": {
-  "totalRows": 106,
+  "totalRows": 107,
   "pageSize": 1000,
-  "asOfDate": "Dec 23 2026",
+  "asOfDate": "Dec 24 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/msci-em-analyst-sentiment-etf-veem/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 3090000,
+ "totalNetAssets": 3100000,
  "indexTicker": "NU763973",
  "indexName": "MSCI Emerging Markets Analyst Sentiment Select Index",
  "categoryPath": "Equity > Country/Regional",
@@ -178,7 +156,7 @@
  },
  "marketPrice": {
   "display": "$20.58",
-  "value": 20.582,
+  "value": 20.58,
   "asOfDate": "Dec 24 2026"
  },
  "yields": {

@@ -2,7 +2,7 @@
  "ticker": "MVAL",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1003,
+ "totalRows": 1004,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 24 2026",
+   "NAV": "39.6173",
+   "Close": "39.59",
+   "Volume": "120",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "2,971,297.16",
+   "Index Level": "n.a."
+  },
   {
    "Date": "Dec 23 2026",
    "NAV": "39.1949",
@@ -9001,15 +9010,6 @@
    "Close": "30.68",
    "Volume": "",
    "Premium/Discount": "0.00",
-   "Total Net Assets": "767,004.62",
-   "Index Level": "7,099.15"
-  },
-  {
-   "Date": "Mar 29 2024",
-   "NAV": "30.6802",
-   "Close": "30.74",
-   "Volume": "",
-   "Premium/Discount": "0.06",
    "Total Net Assets": "767,004.62",
    "Index Level": "7,099.15"
   }

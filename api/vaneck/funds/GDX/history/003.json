@@ -2,7 +2,7 @@
  "ticker": "GDX",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 7527,
+ "totalRows": 7528,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 03 2021",
+   "NAV": "34.3815",
+   "Close": "34.38",
+   "Volume": "",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "14,873,523,452.85",
+   "Index Level": "1,120.54"
+  },
   {
    "Date": "Jul 02 2021",
    "NAV": "34.3815",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.01",
    "Total Net Assets": "8,321,919,334.81",
    "Index Level": "594.32"
-  },
-  {
-   "Date": "Oct 07 2018",
-   "NAV": "18.6348",
-   "Close": "18.63",
-   "Volume": "",
-   "Premium/Discount": "0.00",
-   "Total Net Assets": "8,292,523,037.50",
-   "Index Level": "592.66"
   }
  ]
 }

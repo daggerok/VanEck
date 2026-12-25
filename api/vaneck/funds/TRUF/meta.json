@@ -9,28 +9,28 @@
  "ter": "0.10%",
  "terValue": 0.1,
  "nav": {
-  "display": "$29.06",
-  "value": 29.06,
-  "asOfDate": "Dec 23 2026"
+  "display": "$29.35",
+  "value": 29.35,
+  "asOfDate": "Dec 24 2026"
  },
- "navValue": 29.06,
+ "navValue": 29.35,
  "aum": {
-  "display": "$581117.34",
-  "value": 581117.34,
-  "asOfDate": "Dec 23 2026",
+  "display": "$586951.86",
+  "value": 586951.86,
+  "asOfDate": "Dec 24 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 581117.34,
- "asOfDate": "Dec 23 2026",
+ "aumValue": 586951.86,
+ "asOfDate": "Dec 24 2026",
  "inceptionDate": "Apr 01 2026",
  "exchange": "NASDAQ",
  "closePrice": "$29.33",
- "closePriceValue": 29.05,
+ "closePriceValue": 29.33,
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0
+  "display": "-0.02%",
+  "value": -0.02
  },
- "premiumDiscountValue": 0,
+ "premiumDiscountValue": -0.02,
  "distributions": {
   "frequency": "Quarterly",
   "paymentsPerYear": 4,
@@ -94,35 +94,13 @@
   "dividendYieldBasis": "official-distribution-rate",
   "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-11-30",
-  "week52Low": 26.0422,
-  "week52High": 30.8609,
-  "range52w": 68.21,
-  "range52wClose": 29.329,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": "2026-04-06",
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": -4.96,
-  "athPrice": 30.8609,
-  "athDate": "2026-11-04",
-  "athBasis": "daily closes since 2026-04-06",
-  "pctFromAth": -4.96,
-  "sigmaFromMean60d": 0.22,
-  "high60d": 30.8609,
-  "low60d": 27.5529,
-  "relStrength3mSpy": 6.3,
-  "stressReturnSpy": -2.2,
-  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-  "relStrength3mQqq": 10.81,
-  "stressReturnQqq": 0.92,
-  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "04 - Quarterly",
  "providerCategory": "TruSectors",
  "terGross": "0.10%",
  "terGrossValue": 0.1,
- "netAssetsAsOf": "Dec 23 2026",
+ "netAssetsAsOf": "Dec 24 2026",
  "holdings": {
   "totalRows": 80,
   "pageSize": 250,
@@ -134,16 +112,16 @@
   ]
  },
  "history": {
-  "totalRows": 267,
+  "totalRows": 268,
   "pageSize": 1000,
-  "asOfDate": "Dec 23 2026",
+  "asOfDate": "Dec 24 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/financials-trusector-etf-truf/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 581120,
+ "totalNetAssets": 586950,
  "categoryPath": "Equity > TruSectors",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
@@ -181,7 +159,7 @@
  },
  "marketPrice": {
   "display": "$29.33",
-  "value": 29.329,
+  "value": 29.33,
   "asOfDate": "Dec 24 2026"
  },
  "yields": {

@@ -9,28 +9,28 @@
  "ter": "0.62%",
  "terValue": 0.62,
  "nav": {
-  "display": "$30.76",
-  "value": 30.76,
-  "asOfDate": "Dec 23 2026"
+  "display": "$30.90",
+  "value": 30.9,
+  "asOfDate": "Dec 24 2026"
  },
- "navValue": 30.76,
+ "navValue": 30.9,
  "aum": {
-  "display": "$24.61M",
-  "value": 24609769.1,
-  "asOfDate": "Dec 23 2026",
+  "display": "$24.72M",
+  "value": 24721620.18,
+  "asOfDate": "Dec 24 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 24609769.1,
- "asOfDate": "Dec 23 2026",
+ "aumValue": 24721620.18,
+ "asOfDate": "Dec 24 2026",
  "inceptionDate": "Nov 09 2021",
  "exchange": "NYSE Arca",
  "closePrice": "$30.89",
- "closePriceValue": 30.85,
+ "closePriceValue": 30.89,
  "premiumDiscount": {
-  "display": "0.08%",
-  "value": 0.08
+  "display": "-0.01%",
+  "value": -0.01
  },
- "premiumDiscountValue": 0.08,
+ "premiumDiscountValue": -0.01,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -71,9 +71,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 23 2026",
-   "ytd": -15.43,
-   "ytdText": "-15.43%",
+   "asOfDate": "Dec 24 2026",
+   "ytd": -15.05,
+   "ytdText": "-15.05%",
    "yr1": -4.15,
    "yr3": 13.99,
    "yr5": -0.08,
@@ -91,7 +91,7 @@
   }
  },
  "metrics": {
-  "ytd": -15.43,
+  "ytd": -15.05,
   "tr1y": -4.15,
   "tr3y": 48.13,
   "tr5y": -0.38,
@@ -109,58 +109,15 @@
   "secYield": 0.66,
   "secYieldText": "0.66%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-23",
+  "ytdAsOf": "2026-12-24",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-11-30",
-  "week52Low": 28.9897,
-  "week52High": 48.87,
-  "range52w": 9.56,
-  "range52wClose": 30.8896,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": null,
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": -36.79,
-  "athPrice": 48.87,
-  "athDate": "2026-02-27",
-  "athBasis": "daily closes since 2021-11-11",
-  "pctFromAth": -36.79,
-  "volatility1y": 43.59,
-  "sigmaFromMean60d": -1.03,
-  "high60d": 41.895,
-  "low60d": 28.9897,
-  "perf1y": -17.3,
-  "perf3y": 27.97,
-  "perf5y": -10.75,
-  "maxDrawdown1y": -40.68,
-  "maxDrawdown3y": -40.68,
-  "maxDrawdown5y": -53.05,
-  "vsSpy1y": -24.17,
-  "vsSpy3y": -6.82,
-  "vsSpy5y": -11.2,
-  "beta1ySpy": 1.83,
-  "corr1ySpy": 0.66,
-  "upCapture3ySpy": 139.43,
-  "downCapture3ySpy": 251.41,
-  "relStrength3mSpy": -22.89,
-  "stressReturnSpy": -28.12,
-  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-  "vsQqq1y": -25.44,
-  "vsQqq3y": -8.63,
-  "vsQqq5y": -12.32,
-  "beta1yQqq": 1.2,
-  "corr1yQqq": 0.67,
-  "upCapture3yQqq": 72.02,
-  "downCapture3yQqq": 72.53,
-  "relStrength3mQqq": -18.37,
-  "stressReturnQqq": -30.8,
-  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "12 - Annually",
  "providerCategory": "Natural Resources",
  "terGross": "0.62%",
  "terGrossValue": 0.62,
- "netAssetsAsOf": "Dec 23 2026",
+ "netAssetsAsOf": "Dec 24 2026",
  "holdings": {
   "totalRows": 65,
   "pageSize": 250,
@@ -172,9 +129,9 @@
   ]
  },
  "history": {
-  "totalRows": 1871,
+  "totalRows": 1872,
   "pageSize": 1000,
-  "asOfDate": "Dec 23 2026",
+  "asOfDate": "Dec 24 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/copper-and-electrification-etf-emet/downloads/fundhistoprices/)",
   "pageCount": 2,
   "pages": [
@@ -182,7 +139,7 @@
    "history/002.json"
   ]
  },
- "totalNetAssets": 24610000,
+ "totalNetAssets": 24720000,
  "indexTicker": "MVGMETTR",
  "indexName": "MarketVector Global Electrification Metals Index",
  "categoryPath": "Equity > Natural Resources",
@@ -222,7 +179,7 @@
  },
  "marketPrice": {
   "display": "$30.89",
-  "value": 30.8896,
+  "value": 30.89,
   "asOfDate": "Dec 24 2026"
  },
  "yields": {

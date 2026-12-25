@@ -2,7 +2,7 @@
  "ticker": "RSXJ",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4327,
+ "totalRows": 4328,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 14 2020",
+   "NAV": "31.6592",
+   "Close": "31.61",
+   "Volume": "574",
+   "Premium/Discount": "-0.05",
+   "Total Net Assets": "29,548,089.61",
+   "Index Level": "533.72"
+  },
   {
    "Date": "Jul 13 2020",
    "NAV": "31.7722",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.07",
    "Total Net Assets": "57,381,830.69",
    "Index Level": "399.21"
-  },
-  {
-   "Date": "Jul 22 2016",
-   "NAV": "28.0629",
-   "Close": "28.10",
-   "Volume": "9,847",
-   "Premium/Discount": "0.04",
-   "Total Net Assets": "57,060,873.10",
-   "Index Level": "396.78"
   }
  ]
 }

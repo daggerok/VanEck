@@ -9,28 +9,28 @@
  "ter": "0.50%",
  "terValue": 0.5,
  "nav": {
-  "display": "$18.69",
-  "value": 18.69,
-  "asOfDate": "Dec 23 2026"
+  "display": "$18.54",
+  "value": 18.54,
+  "asOfDate": "Dec 24 2026"
  },
- "navValue": 18.69,
+ "navValue": 18.54,
  "aum": {
-  "display": "$41.50M",
-  "value": 41502541.88,
-  "asOfDate": "Dec 23 2026",
+  "display": "$41.16M",
+  "value": 41158742.32,
+  "asOfDate": "Dec 24 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 41502541.88,
- "asOfDate": "Dec 23 2026",
+ "aumValue": 41158742.32,
+ "asOfDate": "Dec 24 2026",
  "inceptionDate": "May 06 2026",
  "exchange": "NASDAQ",
  "closePrice": "$18.64",
- "closePriceValue": 18.71,
+ "closePriceValue": 18.64,
  "premiumDiscount": {
-  "display": "0.01%",
-  "value": 0.01
+  "display": "0.10%",
+  "value": 0.1
  },
- "premiumDiscountValue": 0.01,
+ "premiumDiscountValue": 0.1,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -89,35 +89,13 @@
   "dividendYieldBasis": "indicated",
   "ytdAsOf": null,
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-11-30",
-  "week52Low": 15.56,
-  "week52High": 38.375,
-  "range52w": 13.5,
-  "range52wClose": 18.64,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": "2026-05-07",
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": -51.43,
-  "athPrice": 38.375,
-  "athDate": "2026-05-28",
-  "athBasis": "daily closes since 2026-05-07",
-  "pctFromAth": -51.43,
-  "sigmaFromMean60d": 0.44,
-  "high60d": 21.3862,
-  "low60d": 15.56,
-  "relStrength3mSpy": -7.05,
-  "stressReturnSpy": -18.15,
-  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-  "relStrength3mQqq": -2.54,
-  "stressReturnQqq": -27.24,
-  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "12 - Annually",
  "providerCategory": "Equity Thematic",
  "terGross": "0.50%",
  "terGrossValue": 0.5,
- "netAssetsAsOf": "Dec 23 2026",
+ "netAssetsAsOf": "Dec 24 2026",
  "holdings": {
   "totalRows": 23,
   "pageSize": 250,
@@ -129,16 +107,16 @@
   ]
  },
  "history": {
-  "totalRows": 232,
+  "totalRows": 233,
   "pageSize": 1000,
-  "asOfDate": "Dec 23 2026",
+  "asOfDate": "Dec 24 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/space-etf-warp/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 41500000,
+ "totalNetAssets": 41160000,
  "indexTicker": "MVWARPTR",
  "indexName": "Space Index",
  "categoryPath": "Equity > Equity Thematic",
