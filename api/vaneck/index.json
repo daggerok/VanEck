@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T07:09:20Z",
+ "generatedAt": "2026-12-25T12:11:03Z",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
   "market": "us",
@@ -3712,7 +3712,7 @@
     "relStrength3mSpy": 7.62,
     "stressReturnSpy": -2.46,
     "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-    "vsQqq1y": -16.17,
+    "vsQqq1y": -16.16,
     "vsQqq3y": -20.31,
     "vsQqq5y": -13.29,
     "vsQqq10y": -16.58,
@@ -4956,7 +4956,7 @@
     "vsQqq10y": -25.47,
     "beta1yQqq": 0.39,
     "corr1yQqq": 0.28,
-    "upCapture3yQqq": -10.5,
+    "upCapture3yQqq": -10.49,
     "downCapture3yQqq": 89.48,
     "relStrength3mQqq": -12.55,
     "stressReturnQqq": -20.7,
@@ -8520,7 +8520,10 @@
    "netAssetsAsOf": "Dec 24 2026",
    "holdings": 30,
    "history": 5330,
-   "totalNetAssets": 32240000
+   "totalNetAssets": 32240000,
+   "status": "closed",
+   "closedDate": "2023-01-12",
+   "closedSource": "https://www.sec.gov/Archives/edgar/data/1137360/000141783523000004/primary_doc.xml"
   },
   {
    "ticker": "RSXJ",
@@ -8650,7 +8653,10 @@
    "netAssetsAsOf": "Dec 24 2026",
    "holdings": 26,
    "history": 4328,
-   "totalNetAssets": 337740
+   "totalNetAssets": 337740,
+   "status": "closed",
+   "closedDate": "2023-01-12",
+   "closedSource": "https://www.sec.gov/Archives/edgar/data/1137360/000141783523000004/primary_doc.xml"
   },
   {
    "ticker": "RTH",
@@ -8759,7 +8765,7 @@
     "beta1ySpy": 0.42,
     "corr1ySpy": 0.45,
     "upCapture3ySpy": 80.8,
-    "downCapture3ySpy": 52.74,
+    "downCapture3ySpy": 52.75,
     "relStrength3mSpy": 13.36,
     "stressReturnSpy": 5.39,
     "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
