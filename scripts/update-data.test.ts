@@ -860,6 +860,7 @@ describe("pipeline 3", () => {
     const entry = { ticker: "GDX", closed: "2026-10-01", source: "https://www.sec.gov/Archives/edgar/data/1/notice.htm" };
     expect(() => closedFund([{ ...entry, closed: "soon" }], "GDX")).toThrow("CLOSED_FUNDS");
     expect(closedFund([entry], "gdx")).toEqual(entry);
+    expect(['RSX', 'RSXJ'].map((ticker) => closedFund(CLOSED_FUNDS, ticker)?.closed)).toEqual(['2023-01-12', '2023-01-12']);
     for (const fund of CLOSED_FUNDS) expect(closedFund(CLOSED_FUNDS, fund.ticker)).toEqual(fund); // every real entry is well-formed
     const box = sandbox();
     expect(await box.run()).toBeNull();

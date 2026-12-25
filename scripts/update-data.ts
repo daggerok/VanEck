@@ -2044,7 +2044,11 @@ export const HOLDINGS_HEADERS = ['Name', 'Ticker', 'Identifier', 'Weight', 'Mark
 /** Funds whose holdings legitimately fail a holdingsGuard check (geared, futures, look-through, top-N lists): ticker, or '*' for every fund -> relaxed checks. */
 export const HOLDINGS_GUARD_RELAX: Record<string, string[]> = {};
 /** Funds the issuer closed, each confirmed from an SEC filing or the issuer notice (`source`): never fetched or guarded, last published data kept, index row marked closed. */
-export const CLOSED_FUNDS: ClosedFund[] = [];
+export const CLOSED_FUNDS: ClosedFund[] = [
+  // in liquidation: trading halted on 2022-03-04, removed from listing by Cboe BZX (Form 25-NSE of 2023-01-12), "no longer an exchange-traded fund" (497 of 2022-12-28)
+  { ticker: 'RSX', closed: '2023-01-12', source: 'https://www.sec.gov/Archives/edgar/data/1137360/000141783523000004/primary_doc.xml' },
+  { ticker: 'RSXJ', closed: '2023-01-12', source: 'https://www.sec.gov/Archives/edgar/data/1137360/000141783523000004/primary_doc.xml' },
+];
 export const HISTORY_HEADERS = ['Date', 'NAV', 'Close', 'Volume', 'Premium/Discount', 'Total Net Assets', 'Index Level'];
 
 export type ParsedHoldings = {
