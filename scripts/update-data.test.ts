@@ -1,8 +1,10 @@
 /// <reference types="bun" />
+/// <reference lib="esnext" />
+import { pathToFileURL } from "node:url";
 import { afterEach, beforeEach, describe, expect, test } from "bun:test";
 import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, utimesSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import path from "node:path";
+import * as path from "node:path";
 
 import {
   CLOSED_FUNDS, CONTROL_NAMES, HOLDINGS_HEADERS, SEC_UA_DEFAULT, VANECK_ETF_TRUST_CIK, VANECK_FINDER, VAN_ECK_SEED,
@@ -23,7 +25,7 @@ import {
 // ---------------------------------------------------------------------------
 // Shared setup: clean environment, pinned TZ, restored fetch / exit code / console / clock
 // ---------------------------------------------------------------------------
-const scriptsDir = new URL(".", import.meta.url).pathname;
+const scriptsDir = new URL(".", pathToFileURL(__filename).href).pathname;
 const read = (relative: string): string => readFileSync(path.join(scriptsDir, "..", relative), "utf8");
 const configFile = (): Record<string, string> => JSON.parse(read("scripts/update-data.config.json"));
 const realFetch = globalThis.fetch;
@@ -76,7 +78,7 @@ const CRC_TABLE = (() => {
 })();
 function crc32(bytes: Uint8Array): number {
   let crc = 0xffffffff;
-  for (const byte of bytes) crc = CRC_TABLE[(crc ^ byte) & 0xff] ^ (crc >>> 8);
+  for (const byte of Array.from(bytes)) crc = CRC_TABLE[(crc ^ byte) & 0xff] ^ (crc >>> 8);
   return (crc ^ 0xffffffff) >>> 0;
 }
 function buildZip(files: Map<string, Uint8Array>): Uint8Array<ArrayBuffer> {
@@ -84,7 +86,7 @@ function buildZip(files: Map<string, Uint8Array>): Uint8Array<ArrayBuffer> {
   const locals: Uint8Array[] = [];
   const centrals: Uint8Array[] = [];
   let offset = 0;
-  for (const [name, data] of files) {
+  for (const [name, data] of Array.from(files)) {
     const nameBytes = encoder.encode(name);
     const crc = crc32(data);
     const local = new Uint8Array(30 + nameBytes.length + data.length);
