@@ -3,7 +3,7 @@
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -95,11 +95,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -282,7 +282,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -321,8 +321,7 @@ function outputCounts(funds: number, holdings: number, history: number): string 
 import { appendFile, mkdir, readFile, writeFile, rm, rename, readdir } from 'node:fs/promises';
 import { inflateRawSync } from 'node:zlib';
 import { existsSync } from 'node:fs';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import * as path from 'node:path';
 
 // ---------------------------------------------------------------------------
 // VanEck fund universe seed (inlined from the former scripts/vaneck-funds.ts)
@@ -929,7 +928,7 @@ export function normalizeFinderFrequency(raw: unknown): string {
   return text;
 }
 
-const REPO_ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+const REPO_ROOT = path.join(__dirname, '..');
 const API_ROOT = path.join(REPO_ROOT, 'api', 'vaneck');
 
 export const VANECK_SITE = 'https://www.vaneck.com';
@@ -1367,7 +1366,7 @@ export const CONTROL_NAMES = [
   ...['PERFORMANCE', 'TOTAL_RETURN'].flatMap((prefix) => ['YTD', '1Y', '3Y', '5Y', '10Y'].map((period) => `${prefix}_${period}`)),
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 const CONTROL_ENV_ALIASES: Record<string, string[]> = { HISTORY_PAGE_SIZE: ['HISTORICAL_PAGE_SIZE'] };
 
 export function resolveControls(
@@ -1813,7 +1812,7 @@ async function fetchNasdaqExchanges(config: UpdaterConfig): Promise<Map<string, 
       fetchText(NASDAQ_LISTED_URL, { 'User-Agent': config.secUa, Accept: 'text/plain' }, config, 'Nasdaq nasdaqlisted.txt'),
       fetchText(NASDAQ_OTHER_LISTED_URL, { 'User-Agent': config.secUa, Accept: 'text/plain' }, config, 'Nasdaq otherlisted.txt'),
     ]);
-    nasdaqExchangeCache = new Map([...parseNasdaqSymdir(otherListed), ...parseNasdaqSymdir(listed)]);
+    nasdaqExchangeCache = new Map([...Array.from(parseNasdaqSymdir(otherListed)), ...Array.from(parseNasdaqSymdir(listed))]);
     // The Nasdaq-listed file wins on collision: a symbol's primary listing is
     // authoritative over the consolidated tape's duplicate row.
     return nasdaqExchangeCache;
@@ -2016,13 +2015,13 @@ export type HtmlTable = string[][];
 export function parseHtmlTables(html: string): HtmlTable[] {
   const tables: HtmlTable[] = [];
   const tableRe = /<table[^>]*>([\s\S]*?)<\/table>/gi;
-  for (const tableMatch of html.matchAll(tableRe)) {
+  for (const tableMatch of Array.from(html.matchAll(tableRe))) {
     const rows: HtmlTable = [];
     const rowRe = /<tr[^>]*>([\s\S]*?)<\/tr>/gi;
-    for (const rowMatch of tableMatch[1].matchAll(rowRe)) {
+    for (const rowMatch of Array.from(tableMatch[1].matchAll(rowRe))) {
       const cells: string[] = [];
       const cellRe = /<(t[dh])[^>]*>([\s\S]*?)<\/\1>/gi;
-      for (const cellMatch of rowMatch[1].matchAll(cellRe)) cells.push(stripTags(cellMatch[2]));
+      for (const cellMatch of Array.from(rowMatch[1].matchAll(cellRe))) cells.push(stripTags(cellMatch[2]));
       if (cells.length) rows.push(cells);
     }
     if (rows.length) tables.push(rows);
@@ -2136,7 +2135,7 @@ function columnIndex(reference: string): number {
 /** Parses the first worksheet of an XLSX file into rows of raw cell strings. */
 export function parseXlsxSheet(bytes: Uint8Array, sharedStrings: string[]): HtmlTable {
   const entries = readZipEntries(bytes);
-  const names = [...entries.keys()];
+  const names = Array.from(entries.keys());
   const sheetName =
     names.find((name) => /^xl\/worksheets\/sheet1\.xml$/.test(name)) ||
     names.find((name) => /^xl\/worksheets\/sheet\d+\.xml$/.test(name)) ||
@@ -3652,7 +3651,7 @@ export async function main(argv: string[] = process.argv.slice(2), env: Record<s
   for (const seed of VAN_ECK_SEED) {
     if (!previous[seed.ticker]) previous[seed.ticker] = seedCatalogEntry(seed);
   }
-  for (const [ticker, entry] of byTicker) previous[ticker] = entry;
+  for (const [ticker, entry] of Array.from(byTicker)) previous[ticker] = entry;
 
   // the 52-week range of every row from its published history pages (shared range-52w block); the swing metrics from
   // the Yahoo daily closes of the funds this run updated, the others keep their published ones (shared swing block); the
@@ -3739,7 +3738,7 @@ export async function main(argv: string[] = process.argv.slice(2), env: Record<s
   }
 }
 
-if (import.meta.main) {
+if (require.main === module) {
   main().catch((error) => {
     console.error(errorMessage(error));
     process.exit(1);
