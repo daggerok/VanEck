@@ -7,7 +7,7 @@ import { tmpdir } from "node:os";
 import * as path from "node:path";
 
 import {
-  CLOSED_FUNDS, CONTROL_NAMES, HOLDINGS_HEADERS, SEC_UA_DEFAULT, VANECK_ETF_TRUST_CIK, VANECK_FINDER, VAN_ECK_SEED,
+  CLOSED_FUNDS, REMOVED_FUNDS, CONTROL_NAMES, HOLDINGS_HEADERS, SEC_UA_DEFAULT, VANECK_ETF_TRUST_CIK, VANECK_FINDER, VAN_ECK_SEED,
   annualizedFromCumulative, applyFundPageSnapshot, nportIsFresh, assertKnownTickers, knownTickers, holdingsWeightCount, nportHoldingRows, nportTickers, parseNportFiling, parseSecCompanyNames, chunkRows, closedFund, compareDisplayDates, cumulativeFromAnnualized, decodeHtmlEntities,
   fetchWithRetry, filterScope, finderForTicker, finderYtdUsable, publishedHasTenors, holdingsGuard, formatAumDisplay, formatMoneyText, formatPercentText, formatVanEckDate,
   dividendYieldBasisOf, frequencyCode, fundPassesDataFilters, historyWindowStartEpoch, indicatedDividendYield, indicatedYieldAllowed,
@@ -666,11 +666,11 @@ function sandbox() {
 }
 
 describe("pipeline", () => {
-  test("a first run publishes the 91-fund catalog; every row has the same metrics keys and null (never 0) for unknown horizons", async () => {
+  test("a first run publishes the 89 funds that are not on REMOVED_FUNDS; every row has the same metrics keys and null (never 0) for unknown horizons", async () => {
     const box = sandbox();
     expect(await box.run()).toBeNull();
     const funds = box.json("index.json").funds;
-    expect(funds).toHaveLength(91);
+    expect(funds).toHaveLength(89);
     const keys = Object.keys(funds[0].metrics).sort();
     for (const fund of funds) {
       expect(Object.keys(fund.metrics).sort()).toEqual(keys);
@@ -724,7 +724,7 @@ describe("pipeline", () => {
     expect(funds).toHaveLength(2);
     for (const line of funds) expect(line).not.toMatch(/(?:div|sec)=-?\d+\.\d{3,}|(?:div|sec)=[^ ]*%/);
     expect(lines.at(-2)).toMatch(/^\[ done {6}\] 2 funds: 2 updated, 0 unchanged, 0 kept, 0 skipped, 0 failed in \d+\.\ds$/);
-    expect(lines.at(-1)).toMatch(/^\[ done {6}\] counts: 91 funds \/ \d[\d,]* holdings rows \/ \d[\d,]* history rows$/);
+    expect(lines.at(-1)).toMatch(/^\[ done {6}\] counts: 89 funds \/ \d[\d,]* holdings rows \/ \d[\d,]* history rows$/);
   });
 
   test("a young fund keeps null horizons; the page's cumulative since-inception of a days-old fund is no siAnn", async () => {
@@ -750,7 +750,7 @@ describe("pipeline", () => {
     const before = Object.fromEntries(FUNDS.filter((t) => t !== "EINC").map((t) => [t, box.readFile(`funds/${t}/meta.json`)]));
     const rows = FUNDS.map((t) => box.row(t));
     expect(await box.run({ TICKERS: "EINC" })).toBeNull();
-    expect(box.json("index.json").funds).toHaveLength(91);
+    expect(box.json("index.json").funds).toHaveLength(89);
     for (const t of Object.keys(before)) expect(box.readFile(`funds/${t}/meta.json`)).toBe(before[t]);
     expect(FUNDS.filter((t) => t !== "EINC").map((t) => box.row(t))).toEqual(rows.filter((r) => r.ticker !== "EINC"));
   });
@@ -900,6 +900,18 @@ describe("pipeline 3", () => {
       expect(await box.run({ TICKERS: "GDX" })).toBeNull();
       expect(box.touched()).toEqual([]);
       expect(calls.filter((url) => /gdx/i.test(url))).toEqual([]);
+      // on the REMOVED_FUNDS list: a run with TICKERS keeps it, a full run drops its row and files, and the next one does not bring it back
+      const removed = [REMOVED_FUNDS, (await box.load()).REMOVED_FUNDS];
+      for (const list of removed) list.push("GDX");
+      expect(await box.run({ TICKERS: "SMH" })).toBeNull();
+      expect(box.json("index.json").funds).toHaveLength(rows.length);
+      const left = rows.map((row: any) => row.ticker).filter((ticker: string) => !REMOVED_FUNDS.includes(ticker));
+      for (let i = 0; i < 2; i++) {
+        expect(await box.run({ TICKERS: "", MAX_FETCHES: "1" })).toBeNull();
+        expect(box.json("index.json").funds.map((row: any) => row.ticker)).toEqual(left);
+        expect(box.files().filter((f) => f.includes("GDX/"))).toEqual([]);
+      }
+      for (const list of removed) list.splice(list.indexOf("GDX"), 1);
     } finally {
       for (const list of lists) list.splice(list.indexOf(entry), 1);
     }
@@ -1018,7 +1030,7 @@ describe("pipeline 4", () => {
     expect([box.urls, box.touched()]).toEqual([[], []]);
     expect(await box.run({ TICKERS: "GDX" })).toBeNull();
     expect(box.row("NOPE")).toBeUndefined();
-    expect(box.json("index.json").funds).toHaveLength(91);
+    expect(box.json("index.json").funds).toHaveLength(89);
   });
 
   test("a just-launched fund without a NAV history download is published, an older one still fails the source", async () => {
