@@ -15,24 +15,24 @@
  ],
  "rows": [
   {
-   "Name": "Nvidia Corp",
-   "Ticker": "NVDA",
-   "Identifier": "BBG000BBJQV0",
-   "Shares Held": "37,752",
-   "Asset Category": "Stock",
-   "Market Value": "$5,354,366.16",
-   "Notional Value": "",
-   "Weight": "5.18%"
-  },
-  {
    "Name": "Asml Holding Nv",
    "Ticker": "ASML",
    "Identifier": "BBG000K6MRN4",
    "Shares Held": "3,830",
    "Asset Category": "Stock",
-   "Market Value": "$5,149,588.20",
+   "Market Value": "$5,370,081.30",
    "Notional Value": "",
-   "Weight": "4.99%"
+   "Weight": "5.20%"
+  },
+  {
+   "Name": "Nvidia Corp",
+   "Ticker": "NVDA",
+   "Identifier": "BBG000BBJQV0",
+   "Shares Held": "37,752",
+   "Asset Category": "Stock",
+   "Market Value": "$5,355,121.20",
+   "Notional Value": "",
+   "Weight": "5.19%"
   },
   {
    "Name": "Keyence Corp",
@@ -40,7 +40,7 @@
    "Identifier": "BBG000BQF869",
    "Shares Held": "53,000",
    "Asset Category": "Stock",
-   "Market Value": "$5,129,149.14",
+   "Market Value": "$5,128,452.06",
    "Notional Value": "",
    "Weight": "4.97%"
   },
@@ -50,9 +50,9 @@
    "Identifier": "BBG000BHX7N2",
    "Shares Held": "31,055",
    "Asset Category": "Stock",
-   "Market Value": "$5,105,131.45",
+   "Market Value": "$5,116,932.35",
    "Notional Value": "",
-   "Weight": "4.94%"
+   "Weight": "4.96%"
   },
   {
    "Name": "Abb Ltd",
@@ -60,9 +60,9 @@
    "Identifier": "BBG000DM2M32",
    "Shares Held": "61,507",
    "Asset Category": "Stock",
-   "Market Value": "$5,042,423.41",
+   "Market Value": "$5,027,095.81",
    "Notional Value": "",
-   "Weight": "4.88%"
+   "Weight": "4.87%"
   },
   {
    "Name": "Rockwell Automation Inc",
@@ -70,9 +70,9 @@
    "Identifier": "BBG000BBCDZ2",
    "Shares Held": "9,348",
    "Asset Category": "Stock",
-   "Market Value": "$3,779,676.84",
+   "Market Value": "$3,785,379.12",
    "Notional Value": "",
-   "Weight": "3.66%"
+   "Weight": "3.67%"
   },
   {
    "Name": "Fanuc Corp",
@@ -80,9 +80,9 @@
    "Identifier": "BBG000BM3TW6",
    "Shares Held": "89,800",
    "Asset Category": "Stock",
-   "Market Value": "$3,457,789.10",
+   "Market Value": "$3,441,384.89",
    "Notional Value": "",
-   "Weight": "3.35%"
+   "Weight": "3.33%"
   },
   {
    "Name": "Autodesk Inc",
@@ -90,9 +90,9 @@
    "Identifier": "BBG000BM7HL0",
    "Shares Held": "15,191",
    "Asset Category": "Stock",
-   "Market Value": "$3,321,815.97",
+   "Market Value": "$3,294,775.99",
    "Notional Value": "",
-   "Weight": "3.22%"
+   "Weight": "3.19%"
   },
   {
    "Name": "Technipfmc Plc",
@@ -100,9 +100,9 @@
    "Identifier": "BBG00DL8NMV2",
    "Shares Held": "39,563",
    "Asset Category": "Stock",
-   "Market Value": "$2,469,522.46",
+   "Market Value": "$2,459,236.08",
    "Notional Value": "",
-   "Weight": "2.39%"
+   "Weight": "2.38%"
   },
   {
    "Name": "Teledyne Technologies Inc",
@@ -110,7 +110,7 @@
    "Identifier": "BBG000BMT9T6",
    "Shares Held": "3,352",
    "Asset Category": "Stock",
-   "Market Value": "$2,236,622.00",
+   "Market Value": "$2,234,778.40",
    "Notional Value": "",
    "Weight": "2.17%"
   },
@@ -120,29 +120,9 @@
    "Identifier": "BBG000BB72K8",
    "Shares Held": "7,842",
    "Asset Category": "Stock",
-   "Market Value": "$2,073,581.64",
+   "Market Value": "$2,077,032.12",
    "Notional Value": "",
    "Weight": "2.01%"
-  },
-  {
-   "Name": "Daifuku Co Ltd",
-   "Ticker": "6383 JP",
-   "Identifier": "BBG000BLQSJ0",
-   "Shares Held": "66,100",
-   "Asset Category": "Stock",
-   "Market Value": "$1,957,968.29",
-   "Notional Value": "",
-   "Weight": "1.90%"
-  },
-  {
-   "Name": "Yaskawa Electric Corp",
-   "Ticker": "6506 JP",
-   "Identifier": "BBG000BDCF47",
-   "Shares Held": "68,000",
-   "Asset Category": "Stock",
-   "Market Value": "$1,912,529.88",
-   "Notional Value": "",
-   "Weight": "1.85%"
   },
   {
    "Name": "Dassault Systemes Se",
@@ -150,9 +130,29 @@
    "Identifier": "BBG000GVXC37",
    "Shares Held": "75,911",
    "Asset Category": "Stock",
-   "Market Value": "$1,911,049.44",
+   "Market Value": "$1,918,829.45",
    "Notional Value": "",
-   "Weight": "1.85%"
+   "Weight": "1.86%"
+  },
+  {
+   "Name": "Daifuku Co Ltd",
+   "Ticker": "6383 JP",
+   "Identifier": "BBG000BLQSJ0",
+   "Shares Held": "66,100",
+   "Asset Category": "Stock",
+   "Market Value": "$1,915,974.62",
+   "Notional Value": "",
+   "Weight": "1.86%"
+  },
+  {
+   "Name": "Yaskawa Electric Corp",
+   "Ticker": "6506 JP",
+   "Identifier": "BBG000BDCF47",
+   "Shares Held": "68,000",
+   "Asset Category": "Stock",
+   "Market Value": "$1,873,466.00",
+   "Notional Value": "",
+   "Weight": "1.82%"
   },
   {
    "Name": "Imi Plc",
@@ -160,19 +160,9 @@
    "Identifier": "BBG000BDNBG1",
    "Shares Held": "45,964",
    "Asset Category": "Stock",
-   "Market Value": "$1,841,197.81",
+   "Market Value": "$1,842,516.93",
    "Notional Value": "",
-   "Weight": "1.78%"
-  },
-  {
-   "Name": "Hexagon Ab",
-   "Ticker": "HEXAB SS",
-   "Identifier": "BBG000BF1LW0",
-   "Shares Held": "172,589",
-   "Asset Category": "Stock",
-   "Market Value": "$1,807,707.17",
-   "Notional Value": "",
-   "Weight": "1.75%"
+   "Weight": "1.79%"
   },
   {
    "Name": "Konecranes Oyj",
@@ -180,39 +170,19 @@
    "Identifier": "BBG000GFPW64",
    "Shares Held": "53,337",
    "Asset Category": "Stock",
-   "Market Value": "$1,799,417.58",
-   "Notional Value": "",
-   "Weight": "1.74%"
-  },
-  {
-   "Name": "Ubtech Robotics Corp Ltd",
-   "Ticker": "9880 HK",
-   "Identifier": "BBG01KPDM897",
-   "Shares Held": "176,350",
-   "Asset Category": "Stock",
-   "Market Value": "$1,789,421.77",
+   "Market Value": "$1,790,353.94",
    "Notional Value": "",
    "Weight": "1.73%"
   },
   {
-   "Name": "Yokogawa Electric Corp",
-   "Ticker": "6841 JP",
-   "Identifier": "BBG000BDCQP0",
-   "Shares Held": "59,200",
+   "Name": "Hexagon Ab",
+   "Ticker": "HEXAB SS",
+   "Identifier": "BBG000BF1LW0",
+   "Shares Held": "172,589",
    "Asset Category": "Stock",
-   "Market Value": "$1,686,408.59",
+   "Market Value": "$1,782,371.10",
    "Notional Value": "",
-   "Weight": "1.63%"
-  },
-  {
-   "Name": "Andritz Ag",
-   "Ticker": "ANDR AV",
-   "Identifier": "BBG000DN0V14",
-   "Shares Held": "18,135",
-   "Asset Category": "Stock",
-   "Market Value": "$1,686,195.31",
-   "Notional Value": "",
-   "Weight": "1.63%"
+   "Weight": "1.73%"
   },
   {
    "Name": "Novanta Inc",
@@ -220,19 +190,39 @@
    "Identifier": "BBG000JB24Q5",
    "Shares Held": "11,697",
    "Asset Category": "Stock",
-   "Market Value": "$1,663,196.43",
+   "Market Value": "$1,704,369.87",
    "Notional Value": "",
-   "Weight": "1.61%"
+   "Weight": "1.65%"
   },
   {
-   "Name": "Amada Co Ltd",
-   "Ticker": "6113 JP",
-   "Identifier": "BBG000BLGN39",
-   "Shares Held": "101,500",
+   "Name": "Andritz Ag",
+   "Ticker": "ANDR AV",
+   "Identifier": "BBG000DN0V14",
+   "Shares Held": "18,135",
    "Asset Category": "Stock",
-   "Market Value": "$1,600,612.86",
+   "Market Value": "$1,679,691.19",
    "Notional Value": "",
-   "Weight": "1.55%"
+   "Weight": "1.63%"
+  },
+  {
+   "Name": "Yokogawa Electric Corp",
+   "Ticker": "6841 JP",
+   "Identifier": "BBG000BDCQP0",
+   "Shares Held": "59,200",
+   "Asset Category": "Stock",
+   "Market Value": "$1,676,894.86",
+   "Notional Value": "",
+   "Weight": "1.62%"
+  },
+  {
+   "Name": "Ubtech Robotics Corp Ltd",
+   "Ticker": "9880 HK",
+   "Identifier": "BBG01KPDM897",
+   "Shares Held": "176,350",
+   "Asset Category": "Stock",
+   "Market Value": "$1,640,434.07",
+   "Notional Value": "",
+   "Weight": "1.59%"
   },
   {
    "Name": "Omron Corp",
@@ -240,19 +230,19 @@
    "Identifier": "BBG000BGJC59",
    "Shares Held": "51,300",
    "Asset Category": "Stock",
-   "Market Value": "$1,596,384.88",
+   "Market Value": "$1,584,079.97",
    "Notional Value": "",
-   "Weight": "1.55%"
+   "Weight": "1.53%"
   },
   {
-   "Name": "Renishaw Plc",
-   "Ticker": "RSW LN",
-   "Identifier": "BBG000BDZV65",
-   "Shares Held": "21,919",
+   "Name": "Amada Co Ltd",
+   "Ticker": "6113 JP",
+   "Identifier": "BBG000BLGN39",
+   "Shares Held": "101,500",
    "Asset Category": "Stock",
-   "Market Value": "$1,539,629.80",
+   "Market Value": "$1,570,996.23",
    "Notional Value": "",
-   "Weight": "1.49%"
+   "Weight": "1.52%"
   },
   {
    "Name": "Azbil Corp",
@@ -260,7 +250,17 @@
    "Identifier": "BBG000BDD272",
    "Shares Held": "147,000",
    "Asset Category": "Stock",
-   "Market Value": "$1,536,352.81",
+   "Market Value": "$1,537,550.33",
+   "Notional Value": "",
+   "Weight": "1.49%"
+  },
+  {
+   "Name": "Renishaw Plc",
+   "Ticker": "RSW LN",
+   "Identifier": "BBG000BDZV65",
+   "Shares Held": "21,919",
+   "Asset Category": "Stock",
+   "Market Value": "$1,537,524.92",
    "Notional Value": "",
    "Weight": "1.49%"
   },
@@ -270,9 +270,9 @@
    "Identifier": "BBG000BVV7G1",
    "Shares Held": "5,196",
    "Asset Category": "Stock",
-   "Market Value": "$1,526,013.24",
+   "Market Value": "$1,533,807.24",
    "Notional Value": "",
-   "Weight": "1.48%"
+   "Weight": "1.49%"
   },
   {
    "Name": "Autostore Holdings Ltd",
@@ -280,9 +280,9 @@
    "Identifier": "BBG0130YK040",
    "Shares Held": "841,070",
    "Asset Category": "Stock",
-   "Market Value": "$1,515,603.50",
+   "Market Value": "$1,505,594.56",
    "Notional Value": "",
-   "Weight": "1.47%"
+   "Weight": "1.46%"
   },
   {
    "Name": "Fuji Corp/Aichi",
@@ -290,9 +290,9 @@
    "Identifier": "BBG000BCMC18",
    "Shares Held": "44,000",
    "Asset Category": "Stock",
-   "Market Value": "$1,472,680.05",
+   "Market Value": "$1,462,559.08",
    "Notional Value": "",
-   "Weight": "1.43%"
+   "Weight": "1.42%"
   },
   {
    "Name": "Dmg Mori Co Ltd",
@@ -300,17 +300,17 @@
    "Identifier": "BBG000BLJ688",
    "Shares Held": "85,500",
    "Asset Category": "Stock",
-   "Market Value": "$1,467,882.04",
+   "Market Value": "$1,428,736.76",
    "Notional Value": "",
-   "Weight": "1.42%"
+   "Weight": "1.38%"
   },
   {
-   "Name": "Makino Milling Machine Co Ltd",
-   "Ticker": "6135 JP",
-   "Identifier": "BBG000BLH4Q5",
-   "Shares Held": "79,200",
+   "Name": "Applied Materials Inc",
+   "Ticker": "AMAT",
+   "Identifier": "BBG000BBPFB9",
+   "Shares Held": "4,519",
    "Asset Category": "Stock",
-   "Market Value": "$1,371,062.41",
+   "Market Value": "$1,373,730.81",
    "Notional Value": "",
    "Weight": "1.33%"
   },
@@ -320,9 +320,9 @@
    "Identifier": "BBG000BZ6164",
    "Shares Held": "74,633",
    "Asset Category": "Stock",
-   "Market Value": "$1,370,261.88",
+   "Market Value": "$1,359,066.93",
    "Notional Value": "",
-   "Weight": "1.33%"
+   "Weight": "1.32%"
   },
   {
    "Name": "Ptc Inc",
@@ -330,19 +330,19 @@
    "Identifier": "BBG000C2VBB0",
    "Shares Held": "6,876",
    "Asset Category": "Stock",
-   "Market Value": "$1,354,159.44",
+   "Market Value": "$1,354,228.20",
    "Notional Value": "",
    "Weight": "1.31%"
   },
   {
-   "Name": "Applied Materials Inc",
-   "Ticker": "AMAT",
-   "Identifier": "BBG000BBPFB9",
-   "Shares Held": "4,519",
+   "Name": "Makino Milling Machine Co Ltd",
+   "Ticker": "6135 JP",
+   "Identifier": "BBG000BLH4Q5",
+   "Shares Held": "79,200",
    "Asset Category": "Stock",
-   "Market Value": "$1,344,492.88",
+   "Market Value": "$1,353,128.32",
    "Notional Value": "",
-   "Weight": "1.30%"
+   "Weight": "1.31%"
   },
   {
    "Name": "Krones Ag",
@@ -350,9 +350,19 @@
    "Identifier": "BBG000BMJGN7",
    "Shares Held": "11,582",
    "Asset Category": "Stock",
-   "Market Value": "$1,341,584.93",
+   "Market Value": "$1,334,522.27",
    "Notional Value": "",
-   "Weight": "1.30%"
+   "Weight": "1.29%"
+  },
+  {
+   "Name": "Lam Research Corp",
+   "Ticker": "LRCX",
+   "Identifier": "BBG000BNFLM9",
+   "Shares Held": "7,154",
+   "Asset Category": "Stock",
+   "Market Value": "$1,330,143.22",
+   "Notional Value": "",
+   "Weight": "1.29%"
   },
   {
    "Name": "Kardex Holding Ag",
@@ -360,7 +370,7 @@
    "Identifier": "BBG000BC43V5",
    "Shares Held": "5,061",
    "Asset Category": "Stock",
-   "Market Value": "$1,325,898.78",
+   "Market Value": "$1,321,799.26",
    "Notional Value": "",
    "Weight": "1.28%"
   },
@@ -370,17 +380,7 @@
    "Identifier": "BBG000BF8LY1",
    "Shares Held": "84,203",
    "Asset Category": "Stock",
-   "Market Value": "$1,309,723.58",
-   "Notional Value": "",
-   "Weight": "1.27%"
-  },
-  {
-   "Name": "Symbotic Inc",
-   "Ticker": "SYM",
-   "Identifier": "BBG00Z72HCV1",
-   "Shares Held": "38,243",
-   "Asset Category": "Stock",
-   "Market Value": "$1,302,939.01",
+   "Market Value": "$1,296,017.72",
    "Notional Value": "",
    "Weight": "1.26%"
   },
@@ -390,7 +390,7 @@
    "Identifier": "BBG000BKRSZ3",
    "Shares Held": "4,707",
    "Asset Category": "Stock",
-   "Market Value": "$1,296,449.01",
+   "Market Value": "$1,295,319.33",
    "Notional Value": "",
    "Weight": "1.26%"
   },
@@ -400,19 +400,19 @@
    "Identifier": "BBG000BW8SN1",
    "Shares Held": "656",
    "Asset Category": "Stock",
-   "Market Value": "$1,293,980.80",
-   "Notional Value": "",
-   "Weight": "1.25%"
-  },
-  {
-   "Name": "Lam Research Corp",
-   "Ticker": "LRCX",
-   "Identifier": "BBG000BNFLM9",
-   "Shares Held": "7,154",
-   "Asset Category": "Stock",
-   "Market Value": "$1,280,923.70",
+   "Market Value": "$1,284,247.24",
    "Notional Value": "",
    "Weight": "1.24%"
+  },
+  {
+   "Name": "Symbotic Inc",
+   "Ticker": "SYM",
+   "Identifier": "BBG00Z72HCV1",
+   "Shares Held": "38,243",
+   "Asset Category": "Stock",
+   "Market Value": "$1,270,814.89",
+   "Notional Value": "",
+   "Weight": "1.23%"
   },
   {
    "Name": "Analog Devices Inc",
@@ -420,19 +420,9 @@
    "Identifier": "BBG000BB6G37",
    "Shares Held": "3,166",
    "Asset Category": "Stock",
-   "Market Value": "$1,137,607.12",
+   "Market Value": "$1,147,453.38",
    "Notional Value": "",
-   "Weight": "1.10%"
-  },
-  {
-   "Name": "Intuitive Surgical Inc",
-   "Ticker": "ISRG",
-   "Identifier": "BBG000BJPDZ1",
-   "Shares Held": "2,475",
-   "Asset Category": "Stock",
-   "Market Value": "$1,084,743.00",
-   "Notional Value": "",
-   "Weight": "1.05%"
+   "Weight": "1.11%"
   },
   {
    "Name": "Kla Corp",
@@ -440,9 +430,19 @@
    "Identifier": "BBG000BMTFR4",
    "Shares Held": "7,730",
    "Asset Category": "Stock",
-   "Market Value": "$1,071,378.00",
+   "Market Value": "$1,095,804.80",
    "Notional Value": "",
-   "Weight": "1.04%"
+   "Weight": "1.06%"
+  },
+  {
+   "Name": "Intuitive Surgical Inc",
+   "Ticker": "ISRG",
+   "Identifier": "BBG000BJPDZ1",
+   "Shares Held": "2,475",
+   "Asset Category": "Stock",
+   "Market Value": "$1,080,090.00",
+   "Notional Value": "",
+   "Weight": "1.05%"
   },
   {
    "Name": "Tokyo Electron Ltd",
@@ -450,9 +450,9 @@
    "Identifier": "BBG000BB59S7",
    "Shares Held": "18,200",
    "Asset Category": "Stock",
-   "Market Value": "$911,633.24",
+   "Market Value": "$919,476.26",
    "Notional Value": "",
-   "Weight": "0.88%"
+   "Weight": "0.89%"
   },
   {
    "Name": "Cognex Corp",
@@ -460,9 +460,9 @@
    "Identifier": "BBG000BPBVW5",
    "Shares Held": "17,535",
    "Asset Category": "Stock",
-   "Market Value": "$855,357.30",
+   "Market Value": "$862,371.30",
    "Notional Value": "",
-   "Weight": "0.83%"
+   "Weight": "0.84%"
   },
   {
    "Name": "Advantest Corp",
@@ -470,9 +470,9 @@
    "Identifier": "BBG000BGN014",
    "Shares Held": "4,800",
    "Asset Category": "Stock",
-   "Market Value": "$803,679.38",
+   "Market Value": "$796,550.38",
    "Notional Value": "",
-   "Weight": "0.78%"
+   "Weight": "0.77%"
   },
   {
    "Name": "Bentley Systems Inc",
@@ -480,7 +480,7 @@
    "Identifier": "BBG000BMSRR9",
    "Shares Held": "19,082",
    "Asset Category": "Stock",
-   "Market Value": "$706,224.82",
+   "Market Value": "$699,164.48",
    "Notional Value": "",
    "Weight": "0.68%"
   },
@@ -490,9 +490,9 @@
    "Identifier": "BBG000C2D1C1",
    "Shares Held": "3,534",
    "Asset Category": "Stock",
-   "Market Value": "$655,203.60",
+   "Market Value": "$636,508.74",
    "Notional Value": "",
-   "Weight": "0.63%"
+   "Weight": "0.62%"
   },
   {
    "Name": "Microchip Technology Inc",
@@ -500,9 +500,9 @@
    "Identifier": "BBG000BHCP19",
    "Shares Held": "9,086",
    "Asset Category": "Stock",
-   "Market Value": "$611,487.80",
+   "Market Value": "$618,211.44",
    "Notional Value": "",
-   "Weight": "0.59%"
+   "Weight": "0.60%"
   },
   {
    "Name": "Stmicroelectronics Nv",
@@ -510,19 +510,9 @@
    "Identifier": "BBG000BD4GX2",
    "Shares Held": "13,581",
    "Asset Category": "Stock",
-   "Market Value": "$608,836.23",
+   "Market Value": "$616,305.78",
    "Notional Value": "",
-   "Weight": "0.59%"
-  },
-  {
-   "Name": "Asm International Nv",
-   "Ticker": "ASM NA",
-   "Identifier": "BBG000F5L454",
-   "Shares Held": "845",
-   "Asset Category": "Stock",
-   "Market Value": "$561,805.66",
-   "Notional Value": "",
-   "Weight": "0.54%"
+   "Weight": "0.60%"
   },
   {
    "Name": "Disco Corp",
@@ -530,19 +520,19 @@
    "Identifier": "BBG000BKFJQ6",
    "Shares Held": "2,000",
    "Asset Category": "Stock",
-   "Market Value": "$560,184.36",
+   "Market Value": "$576,967.78",
    "Notional Value": "",
-   "Weight": "0.54%"
+   "Weight": "0.56%"
   },
   {
-   "Name": "On Semiconductor Corp",
-   "Ticker": "ON",
-   "Identifier": "BBG000DV7MX4",
-   "Shares Held": "7,998",
+   "Name": "Asm International Nv",
+   "Ticker": "ASM NA",
+   "Identifier": "BBG000F5L454",
+   "Shares Held": "845",
    "Asset Category": "Stock",
-   "Market Value": "$551,782.02",
+   "Market Value": "$569,609.96",
    "Notional Value": "",
-   "Weight": "0.53%"
+   "Weight": "0.55%"
   },
   {
    "Name": "Teradyne Inc",
@@ -550,9 +540,19 @@
    "Identifier": "BBG000BV4DR6",
    "Shares Held": "2,478",
    "Asset Category": "Stock",
-   "Market Value": "$546,027.30",
+   "Market Value": "$565,132.68",
    "Notional Value": "",
-   "Weight": "0.53%"
+   "Weight": "0.55%"
+  },
+  {
+   "Name": "On Semiconductor Corp",
+   "Ticker": "ON",
+   "Identifier": "BBG000DV7MX4",
+   "Shares Held": "7,998",
+   "Asset Category": "Stock",
+   "Market Value": "$553,381.62",
+   "Notional Value": "",
+   "Weight": "0.54%"
   },
   {
    "Name": "Lasertec Corp",
@@ -560,7 +560,7 @@
    "Identifier": "BBG000BMRC48",
    "Shares Held": "2,200",
    "Asset Category": "Stock",
-   "Market Value": "$512,917.06",
+   "Market Value": "$515,983.84",
    "Notional Value": "",
    "Weight": "0.50%"
   },
@@ -570,7 +570,7 @@
    "Identifier": "BBG000MHQMB8",
    "Shares Held": "32,500",
    "Asset Category": "Stock",
-   "Market Value": "$508,834.24",
+   "Market Value": "$502,906.71",
    "Notional Value": "",
    "Weight": "0.49%"
   },
@@ -580,9 +580,9 @@
    "Identifier": "BBG000BPRN29",
    "Shares Held": "2,575",
    "Asset Category": "Stock",
-   "Market Value": "$434,454.00",
+   "Market Value": "$450,625.00",
    "Notional Value": "",
-   "Weight": "0.42%"
+   "Weight": "0.44%"
   },
   {
    "Name": "Nova Ltd",
@@ -590,9 +590,9 @@
    "Identifier": "BBG000BSY1Y8",
    "Shares Held": "1,478",
    "Asset Category": "Stock",
-   "Market Value": "$427,629.74",
+   "Market Value": "$431,103.04",
    "Notional Value": "",
-   "Weight": "0.41%"
+   "Weight": "0.42%"
   },
   {
    "Name": "Ouster Inc",
@@ -600,7 +600,7 @@
    "Identifier": "BBG00XRTSTR1",
    "Shares Held": "14,710",
    "Asset Category": "Stock",
-   "Market Value": "$425,266.10",
+   "Market Value": "$422,471.20",
    "Notional Value": "",
    "Weight": "0.41%"
   },
@@ -610,7 +610,7 @@
    "Identifier": "BBG000BBT7H7",
    "Shares Held": "7,969",
    "Asset Category": "Stock",
-   "Market Value": "$408,297.43",
+   "Market Value": "$415,324.34",
    "Notional Value": "",
    "Weight": "0.40%"
   },
@@ -620,7 +620,7 @@
    "Identifier": "BBG001QZCPJ2",
    "Shares Held": "11,052",
    "Asset Category": "Stock",
-   "Market Value": "$365,047.56",
+   "Market Value": "$356,427.00",
    "Notional Value": "",
    "Weight": "0.35%"
   },
@@ -630,7 +630,7 @@
    "Identifier": "BBG000BNLSC8",
    "Shares Held": "17,800",
    "Asset Category": "Stock",
-   "Market Value": "$354,157.30",
+   "Market Value": "$346,766.32",
    "Notional Value": "",
    "Weight": "0.34%"
   },
@@ -640,7 +640,7 @@
    "Identifier": "BBG000CCP9G5",
    "Shares Held": "38,500",
    "Asset Category": "Stock",
-   "Market Value": "$320,399.40",
+   "Market Value": "$320,358.49",
    "Notional Value": "",
    "Weight": "0.31%"
   },
@@ -650,9 +650,9 @@
    "Identifier": "BBG000BR3LP0",
    "Shares Held": "12,092",
    "Asset Category": "Stock",
-   "Market Value": "$304,575.84",
+   "Market Value": "$311,968.63",
    "Notional Value": "",
-   "Weight": "0.29%"
+   "Weight": "0.30%"
   },
   {
    "Name": "Shandong Extreme Vision Technology Co L",
@@ -660,17 +660,17 @@
    "Identifier": "BBG0214H2FP0",
    "Shares Held": "34,050",
    "Asset Category": "Stock",
-   "Market Value": "$250,215.64",
+   "Market Value": "$222,028.68",
    "Notional Value": "",
-   "Weight": "0.24%"
+   "Weight": "0.22%"
   },
   {
    "Name": "",
    "Ticker": "-USD CASH-",
    "Identifier": "",
-   "Shares Held": "272,601",
+   "Shares Held": "272,719",
    "Asset Category": "Cash Bal",
-   "Market Value": "$272,601.26",
+   "Market Value": "$272,719.10",
    "Notional Value": "",
    "Weight": "0.26%"
   },
@@ -680,7 +680,7 @@
    "Identifier": "",
    "Shares Held": "49",
    "Asset Category": "Cash Bal",
-   "Market Value": "$52.81",
+   "Market Value": "$52.67",
    "Notional Value": "",
    "Weight": "0.00%"
   },
@@ -690,7 +690,7 @@
    "Identifier": "",
    "Shares Held": "187",
    "Asset Category": "Cash Bal",
-   "Market Value": "$18.80",
+   "Market Value": "$18.77",
    "Notional Value": "",
    "Weight": "0.00%"
   },
@@ -710,9 +710,9 @@
    "Identifier": "",
    "Shares Held": "",
    "Asset Category": "Cash",
-   "Market Value": "$-3,687.24",
+   "Market Value": "$52,967.00",
    "Notional Value": "",
-   "Weight": "-0.00%"
+   "Weight": "0.05%"
   }
  ]
 }
