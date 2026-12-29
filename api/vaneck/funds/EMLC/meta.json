@@ -9,28 +9,28 @@
  "ter": "0.30%",
  "terValue": 0.3,
  "nav": {
-  "display": "$23.97",
-  "value": 23.97,
-  "asOfDate": "Dec 24 2026"
+  "display": "$23.91",
+  "value": 23.91,
+  "asOfDate": "Dec 28 2026"
  },
- "navValue": 23.97,
+ "navValue": 23.91,
  "aum": {
-  "display": "$4.55B",
-  "value": 4546042545.43,
-  "asOfDate": "Dec 24 2026",
+  "display": "$4.53B",
+  "value": 4532963572.32,
+  "asOfDate": "Dec 28 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 4546042545.43,
- "asOfDate": "Dec 24 2026",
+ "aumValue": 4532963572.32,
+ "asOfDate": "Dec 28 2026",
  "inceptionDate": "Jul 22 2010",
  "exchange": "NYSE Arca",
- "closePrice": "$24.00",
- "closePriceValue": 24,
+ "closePrice": "$23.86",
+ "closePriceValue": 23.86,
  "premiumDiscount": {
-  "display": "0.03%",
-  "value": 0.03
+  "display": "-0.05%",
+  "value": -0.05
  },
- "premiumDiscountValue": 0.03,
+ "premiumDiscountValue": -0.05,
  "distributions": {
   "frequency": "Monthly",
   "paymentsPerYear": 12,
@@ -40,6 +40,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 29 2026",
+    "Payable Date": "Dec 31 2026",
+    "Dividend": "$0.1409"
+   },
    {
     "Ex-Date": "Dec 01 2026",
     "Payable Date": "Dec 04 2026",
@@ -1022,8 +1027,8 @@
   "distributionYieldText": "6.21%",
   "yield12M": 6.27,
   "yield12MText": "6.27%",
-  "secYield": 6.56,
-  "secYieldText": "6.56%",
+  "secYield": 6.55,
+  "secYieldText": "6.55%",
   "dividendYieldBasis": "official-distribution-rate",
   "ytdAsOf": "2026-08-31",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row + Investment Finder month-end YTD (NAV)",
@@ -1033,7 +1038,7 @@
  "providerCategory": "International Bond",
  "terGross": "0.31%",
  "terGrossValue": 0.31,
- "netAssetsAsOf": "Dec 24 2026",
+ "netAssetsAsOf": "Dec 28 2026",
  "holdings": {
   "totalRows": 520,
   "pageSize": 250,
@@ -1047,9 +1052,9 @@
   ]
  },
  "history": {
-  "totalRows": 4512,
+  "totalRows": 4516,
   "pageSize": 1000,
-  "asOfDate": "Dec 24 2026",
+  "asOfDate": "Dec 28 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/jp-morgan-em-local-currency-bond-etf-emlc/downloads/fundhistoprices/)",
   "pageCount": 5,
   "pages": [
@@ -1060,10 +1065,10 @@
    "history/005.json"
   ]
  },
- "totalNetAssets": 4550000000,
- "secYield": 6.56,
- "secYieldValue": 6.56,
- "secYieldText": "6.56%",
+ "totalNetAssets": 4530000000,
+ "secYield": 6.55,
+ "secYieldValue": 6.55,
+ "secYieldText": "6.55%",
  "indexTicker": "GBIEMCOR",
  "indexName": "J.P. Morgan GBI-EM Global Core Index",
  "categoryPath": "Income > International Bond",
@@ -1102,23 +1107,23 @@
   "grossValue": 0.31
  },
  "marketPrice": {
-  "display": "$24.00",
-  "value": 24,
-  "asOfDate": "Dec 24 2026"
+  "display": "$23.86",
+  "value": 23.86,
+  "asOfDate": "Dec 28 2026"
  },
  "yields": {
   "dividendYield": 6.21,
   "dividendYieldText": "6.21%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 6.74,
-  "indicatedYieldText": "6.74%",
+  "indicatedYield": 6.78,
+  "indicatedYieldText": "6.78%",
   "distributionYield": 6.21,
   "distributionYieldText": "6.21%",
   "yield12M": 6.27,
   "yield12MText": "6.27%",
   "distributionRate": null,
-  "secYield": 6.56,
-  "secYieldText": "6.56%",
+  "secYield": 6.55,
+  "secYieldText": "6.55%",
   "secYieldKind": "official VanEck fund page, server-rendered for this fund"
  }
 }

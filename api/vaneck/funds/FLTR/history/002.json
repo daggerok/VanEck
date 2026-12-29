@@ -2,7 +2,7 @@
  "ticker": "FLTR",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 4321,
+ "totalRows": 4325,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,42 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Apr 02 2024",
+   "NAV": "25.3653",
+   "Close": "25.39",
+   "Volume": "453,665",
+   "Premium/Discount": "0.02",
+   "Total Net Assets": "1,406,508,191.58",
+   "Index Level": "1,362.31"
+  },
+  {
+   "Date": "Apr 01 2024",
+   "NAV": "25.3631",
+   "Close": "25.38",
+   "Volume": "515,484",
+   "Premium/Discount": "0.02",
+   "Total Net Assets": "1,397,504,938.95",
+   "Index Level": "1,362.33"
+  },
+  {
+   "Date": "Mar 31 2024",
+   "NAV": "25.4847",
+   "Close": "25.51",
+   "Volume": "",
+   "Premium/Discount": "0.03",
+   "Total Net Assets": "1,404,205,145.74",
+   "Index Level": "1,361.00"
+  },
+  {
+   "Date": "Mar 30 2024",
+   "NAV": "25.4847",
+   "Close": "25.51",
+   "Volume": "",
+   "Premium/Discount": "0.03",
+   "Total Net Assets": "1,404,205,145.74",
+   "Index Level": "1,361.00"
+  },
   {
    "Date": "Mar 29 2024",
    "NAV": "25.4847",
@@ -8976,42 +9012,6 @@
    "Premium/Discount": "-0.02",
    "Total Net Assets": "470,837,992.10",
    "Index Level": "1,208.03"
-  },
-  {
-   "Date": "Jul 20 2020",
-   "NAV": "25.0969",
-   "Close": "25.10",
-   "Volume": "78,962",
-   "Premium/Discount": "0.00",
-   "Total Net Assets": "470,566,511.03",
-   "Index Level": "1,207.35"
-  },
-  {
-   "Date": "Jul 17 2020",
-   "NAV": "25.0969",
-   "Close": "25.11",
-   "Volume": "42,050",
-   "Premium/Discount": "0.01",
-   "Total Net Assets": "470,567,713.93",
-   "Index Level": "1,207.33"
-  },
-  {
-   "Date": "Jul 16 2020",
-   "NAV": "25.0933",
-   "Close": "25.06",
-   "Volume": "145,021",
-   "Premium/Discount": "-0.03",
-   "Total Net Assets": "470,499,890.16",
-   "Index Level": "1,207.13"
-  },
-  {
-   "Date": "Jul 15 2020",
-   "NAV": "25.0908",
-   "Close": "25.09",
-   "Volume": "40,526",
-   "Premium/Discount": "0.00",
-   "Total Net Assets": "470,453,220.28",
-   "Index Level": "1,206.67"
   }
  ]
 }

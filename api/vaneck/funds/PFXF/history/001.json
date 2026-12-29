@@ -2,7 +2,7 @@
  "ticker": "PFXF",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 4012,
+ "totalRows": 4016,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,42 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 28 2026",
+   "NAV": "16.3881",
+   "Close": "16.38",
+   "Volume": "1,327,449",
+   "Premium/Discount": "-0.01",
+   "Total Net Assets": "1,945,272,123.84",
+   "Index Level": "105.66"
+  },
+  {
+   "Date": "Dec 27 2026",
+   "NAV": "16.4696",
+   "Close": "16.45",
+   "Volume": "",
+   "Premium/Discount": "-0.02",
+   "Total Net Assets": "1,954,941,041.62",
+   "Index Level": "106.18"
+  },
+  {
+   "Date": "Dec 26 2026",
+   "NAV": "16.4696",
+   "Close": "16.45",
+   "Volume": "",
+   "Premium/Discount": "-0.02",
+   "Total Net Assets": "1,954,941,041.62",
+   "Index Level": "106.18"
+  },
+  {
+   "Date": "Dec 25 2026",
+   "NAV": "16.4696",
+   "Close": "16.45",
+   "Volume": "315,247",
+   "Premium/Discount": "-0.02",
+   "Total Net Assets": "1,954,941,041.62",
+   "Index Level": "106.18"
+  },
   {
    "Date": "Dec 24 2026",
    "NAV": "16.4696",
@@ -8976,42 +9012,6 @@
    "Premium/Discount": "0.00",
    "Total Net Assets": "1,607,898,350.23",
    "Index Level": "93.41"
-  },
-  {
-   "Date": "Apr 02 2024",
-   "NAV": "17.4413",
-   "Close": "17.47",
-   "Volume": "498,371",
-   "Premium/Discount": "0.03",
-   "Total Net Assets": "1,598,495,749.44",
-   "Index Level": "93.09"
-  },
-  {
-   "Date": "Apr 01 2024",
-   "NAV": "17.5746",
-   "Close": "17.59",
-   "Volume": "567,940",
-   "Premium/Discount": "0.02",
-   "Total Net Assets": "1,607,200,502.89",
-   "Index Level": "93.78"
-  },
-  {
-   "Date": "Mar 31 2024",
-   "NAV": "17.5764",
-   "Close": "17.69",
-   "Volume": "",
-   "Premium/Discount": "0.11",
-   "Total Net Assets": "1,602,968,356.22",
-   "Index Level": "93.29"
-  },
-  {
-   "Date": "Mar 30 2024",
-   "NAV": "17.5764",
-   "Close": "17.69",
-   "Volume": "",
-   "Premium/Discount": "0.11",
-   "Total Net Assets": "1,602,968,356.22",
-   "Index Level": "93.29"
   }
  ]
 }

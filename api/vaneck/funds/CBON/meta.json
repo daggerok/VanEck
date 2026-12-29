@@ -9,28 +9,28 @@
  "ter": "0.50%",
  "terValue": 0.5,
  "nav": {
-  "display": "$24.17",
-  "value": 24.17,
-  "asOfDate": "Dec 24 2026"
+  "display": "$24.18",
+  "value": 24.18,
+  "asOfDate": "Dec 28 2026"
  },
- "navValue": 24.17,
+ "navValue": 24.18,
  "aum": {
   "display": "$29.01M",
-  "value": 29006671.08,
-  "asOfDate": "Dec 24 2026",
+  "value": 29010916.97,
+  "asOfDate": "Dec 28 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 29006671.08,
- "asOfDate": "Dec 24 2026",
+ "aumValue": 29010916.97,
+ "asOfDate": "Dec 28 2026",
  "inceptionDate": "Nov 10 2014",
  "exchange": "NYSE Arca",
- "closePrice": "$24.05",
- "closePriceValue": 24.05,
+ "closePrice": "$24.00",
+ "closePriceValue": 24,
  "premiumDiscount": {
-  "display": "-0.12%",
-  "value": -0.12
+  "display": "-0.18%",
+  "value": -0.18
  },
- "premiumDiscountValue": -0.12,
+ "premiumDiscountValue": -0.18,
  "distributions": {
   "frequency": "Monthly",
   "paymentsPerYear": 12,
@@ -40,6 +40,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 29 2026",
+    "Payable Date": "Dec 31 2026",
+    "Dividend": "$0.5274"
+   },
    {
     "Ex-Date": "Dec 01 2026",
     "Payable Date": "Dec 04 2026",
@@ -208,7 +213,7 @@
  "providerCategory": "International Bond",
  "terGross": "0.91%",
  "terGrossValue": 0.91,
- "netAssetsAsOf": "Dec 24 2026",
+ "netAssetsAsOf": "Dec 28 2026",
  "holdings": {
   "totalRows": 43,
   "pageSize": 250,
@@ -220,9 +225,9 @@
   ]
  },
  "history": {
-  "totalRows": 3428,
+  "totalRows": 3432,
   "pageSize": 1000,
-  "asOfDate": "Dec 24 2026",
+  "asOfDate": "Dec 28 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/chinaamc-china-bond-etf-cbon/downloads/fundhistoprices/)",
   "pageCount": 4,
   "pages": [
@@ -274,9 +279,9 @@
   "grossValue": 0.91
  },
  "marketPrice": {
-  "display": "$24.05",
-  "value": 24.05,
-  "asOfDate": "Dec 24 2026"
+  "display": "$24.00",
+  "value": 24,
+  "asOfDate": "Dec 28 2026"
  },
  "yields": {
   "dividendYield": 1.33,

@@ -2,7 +2,7 @@
  "ticker": "SMB",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 5120,
+ "totalRows": 5124,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,42 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 20 2020",
+   "NAV": "18.0431",
+   "Close": "18.01",
+   "Volume": "53,879",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "209,300,274.92",
+   "Index Level": "122.11"
+  },
+  {
+   "Date": "Jul 17 2020",
+   "NAV": "18.0311",
+   "Close": "18.02",
+   "Volume": "48,315",
+   "Premium/Discount": "-0.01",
+   "Total Net Assets": "209,161,270.68",
+   "Index Level": "122.02"
+  },
+  {
+   "Date": "Jul 16 2020",
+   "NAV": "18.0259",
+   "Close": "17.99",
+   "Volume": "21,587",
+   "Premium/Discount": "-0.04",
+   "Total Net Assets": "209,100,837.85",
+   "Index Level": "121.95"
+  },
+  {
+   "Date": "Jul 15 2020",
+   "NAV": "18.0163",
+   "Close": "17.99",
+   "Volume": "94,142",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "208,989,468.76",
+   "Index Level": "121.82"
+  },
   {
    "Date": "Jul 14 2020",
    "NAV": "18.0111",
@@ -8976,42 +9012,6 @@
    "Premium/Discount": "0.03",
    "Total Net Assets": "269,789,061.93",
    "Index Level": "112.08"
-  },
-  {
-   "Date": "Jul 28 2016",
-   "NAV": "17.7449",
-   "Close": "17.78",
-   "Volume": "63,761",
-   "Premium/Discount": "0.04",
-   "Total Net Assets": "269,722,815.24",
-   "Index Level": "112.06"
-  },
-  {
-   "Date": "Jul 27 2016",
-   "NAV": "17.7385",
-   "Close": "17.76",
-   "Volume": "69,372",
-   "Premium/Discount": "0.02",
-   "Total Net Assets": "268,738,398.67",
-   "Index Level": "112.01"
-  },
-  {
-   "Date": "Jul 26 2016",
-   "NAV": "17.7308",
-   "Close": "17.74",
-   "Volume": "157,982",
-   "Premium/Discount": "0.01",
-   "Total Net Assets": "268,621,912.86",
-   "Index Level": "111.95"
-  },
-  {
-   "Date": "Jul 25 2016",
-   "NAV": "17.7209",
-   "Close": "17.77",
-   "Volume": "109,263",
-   "Premium/Discount": "0.05",
-   "Total Net Assets": "268,470,974.77",
-   "Index Level": "111.89"
   }
  ]
 }

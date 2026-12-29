@@ -2,7 +2,7 @@
  "ticker": "MORT",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4242,
+ "totalRows": 4246,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,42 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 20 2020",
+   "NAV": "13.3003",
+   "Close": "13.31",
+   "Volume": "56,944",
+   "Premium/Discount": "0.01",
+   "Total Net Assets": "168,913,417.29",
+   "Index Level": "1,318.18"
+  },
+  {
+   "Date": "Jul 17 2020",
+   "NAV": "13.3770",
+   "Close": "13.36",
+   "Volume": "94,280",
+   "Premium/Discount": "-0.02",
+   "Total Net Assets": "169,888,212.39",
+   "Index Level": "1,325.74"
+  },
+  {
+   "Date": "Jul 16 2020",
+   "NAV": "13.4043",
+   "Close": "13.40",
+   "Volume": "65,044",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "170,234,845.12",
+   "Index Level": "1,328.36"
+  },
+  {
+   "Date": "Jul 15 2020",
+   "NAV": "13.4446",
+   "Close": "13.44",
+   "Volume": "123,381",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "172,090,503.82",
+   "Index Level": "1,332.27"
+  },
   {
    "Date": "Jul 14 2020",
    "NAV": "12.8006",
@@ -8976,42 +9012,6 @@
    "Premium/Discount": "0.01",
    "Total Net Assets": "106,840,677.98",
    "Index Level": "1,546.08"
-  },
-  {
-   "Date": "Jul 28 2016",
-   "NAV": "21.9682",
-   "Close": "21.99",
-   "Volume": "5,192",
-   "Premium/Discount": "0.02",
-   "Total Net Assets": "106,545,904.11",
-   "Index Level": "1,541.76"
-  },
-  {
-   "Date": "Jul 27 2016",
-   "NAV": "21.8546",
-   "Close": "21.90",
-   "Volume": "16,249",
-   "Premium/Discount": "0.05",
-   "Total Net Assets": "105,994,620.48",
-   "Index Level": "1,533.75"
-  },
-  {
-   "Date": "Jul 26 2016",
-   "NAV": "21.8696",
-   "Close": "21.90",
-   "Volume": "18,035",
-   "Premium/Discount": "0.03",
-   "Total Net Assets": "106,067,337.92",
-   "Index Level": "1,534.79"
-  },
-  {
-   "Date": "Jul 25 2016",
-   "NAV": "21.8049",
-   "Close": "21.84",
-   "Volume": "14,221",
-   "Premium/Discount": "0.04",
-   "Total Net Assets": "105,753,824.85",
-   "Index Level": "1,530.23"
   }
  ]
 }

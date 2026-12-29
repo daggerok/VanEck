@@ -9,28 +9,28 @@
  "ter": "0.76%",
  "terValue": 0.76,
  "nav": {
-  "display": "$23.55",
-  "value": 23.55,
-  "asOfDate": "Dec 24 2026"
+  "display": "$23.42",
+  "value": 23.42,
+  "asOfDate": "Dec 28 2026"
  },
- "navValue": 23.55,
+ "navValue": 23.42,
  "aum": {
-  "display": "$84.79M",
-  "value": 84791405.39,
-  "asOfDate": "Dec 24 2026",
+  "display": "$84.32M",
+  "value": 84321631.52,
+  "asOfDate": "Dec 28 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 84791405.39,
- "asOfDate": "Dec 24 2026",
+ "aumValue": 84321631.52,
+ "asOfDate": "Dec 28 2026",
  "inceptionDate": "Jul 10 2008",
  "exchange": "NYSE Arca",
- "closePrice": "$23.59",
- "closePriceValue": 23.59,
+ "closePrice": "$23.30",
+ "closePriceValue": 23.3,
  "premiumDiscount": {
-  "display": "0.04%",
-  "value": 0.04
+  "display": "-0.12%",
+  "value": -0.12
  },
- "premiumDiscountValue": 0.04,
+ "premiumDiscountValue": -0.12,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -136,9 +136,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 24 2026",
-   "ytd": -6.29,
-   "ytdText": "-6.29%",
+   "asOfDate": "Dec 28 2026",
+   "ytd": -6.81,
+   "ytdText": "-6.81%",
    "yr1": 0.43,
    "yr3": 20.97,
    "yr5": 6.35,
@@ -156,7 +156,7 @@
   }
  },
  "metrics": {
-  "ytd": -6.29,
+  "ytd": -6.81,
   "tr1y": 0.43,
   "tr3y": 77,
   "tr5y": 36.05,
@@ -174,7 +174,7 @@
   "secYield": 1.68,
   "secYieldText": "1.68%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-24",
+  "ytdAsOf": "2026-12-28",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -182,7 +182,7 @@
  "providerCategory": "Country/Regional",
  "terGross": "0.76%",
  "terGrossValue": 0.76,
- "netAssetsAsOf": "Dec 24 2026",
+ "netAssetsAsOf": "Dec 28 2026",
  "holdings": {
   "totalRows": 84,
   "pageSize": 250,
@@ -194,9 +194,9 @@
   ]
  },
  "history": {
-  "totalRows": 5024,
+  "totalRows": 5028,
   "pageSize": 1000,
-  "asOfDate": "Dec 24 2026",
+  "asOfDate": "Dec 28 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/africa-index-etf-afk/downloads/fundhistoprices/)",
   "pageCount": 6,
   "pages": [
@@ -208,7 +208,7 @@
    "history/006.json"
   ]
  },
- "totalNetAssets": 84790000,
+ "totalNetAssets": 84320000,
  "indexTicker": "MVAFKTR",
  "indexName": "GDP Africa Index",
  "categoryPath": "Equity > Country/Regional",
@@ -247,16 +247,16 @@
   "grossValue": 0.76
  },
  "marketPrice": {
-  "display": "$23.59",
-  "value": 23.59,
-  "asOfDate": "Dec 24 2026"
+  "display": "$23.30",
+  "value": 23.3,
+  "asOfDate": "Dec 28 2026"
  },
  "yields": {
   "dividendYield": 0.95,
   "dividendYieldText": "0.95%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 4.06,
-  "indicatedYieldText": "4.06%",
+  "indicatedYield": 4.11,
+  "indicatedYieldText": "4.11%",
   "distributionYield": 0.95,
   "distributionYieldText": "0.95%",
   "yield12M": 1.27,

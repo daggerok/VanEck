@@ -2,7 +2,7 @@
  "ticker": "XMPT",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 3922,
+ "totalRows": 3924,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,24 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Mar 05 2019",
+   "NAV": "25.5653",
+   "Close": "25.54",
+   "Volume": "208,055",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "126,548,434.02",
+   "Index Level": "2,376.88"
+  },
+  {
+   "Date": "Mar 04 2019",
+   "NAV": "25.5274",
+   "Close": "25.48",
+   "Volume": "56,426",
+   "Premium/Discount": "-0.05",
+   "Total Net Assets": "125,084,066.89",
+   "Index Level": "2,373.33"
+  },
   {
    "Date": "Mar 01 2019",
    "NAV": "25.4782",
@@ -8994,24 +9012,6 @@
    "Premium/Discount": "0.01",
    "Total Net Assets": "44,704,178.13",
    "Index Level": "1,980.97"
-  },
-  {
-   "Date": "Mar 13 2015",
-   "NAV": "26.3533",
-   "Close": "26.39",
-   "Volume": "16,576",
-   "Premium/Discount": "0.04",
-   "Total Net Assets": "44,800,528.15",
-   "Index Level": "1,985.18"
-  },
-  {
-   "Date": "Mar 12 2015",
-   "NAV": "26.3931",
-   "Close": "26.38",
-   "Volume": "13,310",
-   "Premium/Discount": "-0.02",
-   "Total Net Assets": "44,868,325.92",
-   "Index Level": "1,988.17"
   }
  ]
 }

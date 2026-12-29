@@ -2,7 +2,7 @@
  "ticker": "FLTR",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4321,
+ "totalRows": 4325,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,42 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 20 2020",
+   "NAV": "25.0969",
+   "Close": "25.10",
+   "Volume": "78,962",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "470,566,511.03",
+   "Index Level": "1,207.35"
+  },
+  {
+   "Date": "Jul 17 2020",
+   "NAV": "25.0969",
+   "Close": "25.11",
+   "Volume": "42,050",
+   "Premium/Discount": "0.01",
+   "Total Net Assets": "470,567,713.93",
+   "Index Level": "1,207.33"
+  },
+  {
+   "Date": "Jul 16 2020",
+   "NAV": "25.0933",
+   "Close": "25.06",
+   "Volume": "145,021",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "470,499,890.16",
+   "Index Level": "1,207.13"
+  },
+  {
+   "Date": "Jul 15 2020",
+   "NAV": "25.0908",
+   "Close": "25.09",
+   "Volume": "40,526",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "470,453,220.28",
+   "Index Level": "1,206.67"
+  },
   {
    "Date": "Jul 14 2020",
    "NAV": "25.0735",
@@ -8976,42 +9012,6 @@
    "Premium/Discount": "-0.04",
    "Total Net Assets": "77,119,419.72",
    "Index Level": "1,079.45"
-  },
-  {
-   "Date": "Jul 28 2016",
-   "NAV": "24.8731",
-   "Close": "24.83",
-   "Volume": "6,237",
-   "Premium/Discount": "-0.04",
-   "Total Net Assets": "77,106,621.71",
-   "Index Level": "1,079.31"
-  },
-  {
-   "Date": "Jul 27 2016",
-   "NAV": "24.8702",
-   "Close": "24.83",
-   "Volume": "3,365",
-   "Premium/Discount": "-0.04",
-   "Total Net Assets": "77,097,647.24",
-   "Index Level": "1,079.13"
-  },
-  {
-   "Date": "Jul 26 2016",
-   "NAV": "24.8639",
-   "Close": "24.81",
-   "Volume": "3,317",
-   "Premium/Discount": "-0.05",
-   "Total Net Assets": "77,078,038.09",
-   "Index Level": "1,078.93"
-  },
-  {
-   "Date": "Jul 25 2016",
-   "NAV": "24.8588",
-   "Close": "24.82",
-   "Volume": "5,805",
-   "Premium/Discount": "-0.04",
-   "Total Net Assets": "77,062,389.44",
-   "Index Level": "1,078.81"
   }
  ]
 }

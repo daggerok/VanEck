@@ -2,7 +2,7 @@
  "ticker": "MORT",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4242,
+ "totalRows": 4246,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,42 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 28 2016",
+   "NAV": "21.9682",
+   "Close": "21.99",
+   "Volume": "5,192",
+   "Premium/Discount": "0.02",
+   "Total Net Assets": "106,545,904.11",
+   "Index Level": "1,541.76"
+  },
+  {
+   "Date": "Jul 27 2016",
+   "NAV": "21.8546",
+   "Close": "21.90",
+   "Volume": "16,249",
+   "Premium/Discount": "0.05",
+   "Total Net Assets": "105,994,620.48",
+   "Index Level": "1,533.75"
+  },
+  {
+   "Date": "Jul 26 2016",
+   "NAV": "21.8696",
+   "Close": "21.90",
+   "Volume": "18,035",
+   "Premium/Discount": "0.03",
+   "Total Net Assets": "106,067,337.92",
+   "Index Level": "1,534.79"
+  },
+  {
+   "Date": "Jul 25 2016",
+   "NAV": "21.8049",
+   "Close": "21.84",
+   "Volume": "14,221",
+   "Premium/Discount": "0.04",
+   "Total Net Assets": "105,753,824.85",
+   "Index Level": "1,530.23"
+  },
   {
    "Date": "Jul 22 2016",
    "NAV": "21.8641",
@@ -8976,42 +9012,6 @@
    "Premium/Discount": "-0.03",
    "Total Net Assets": "58,487,763.53",
    "Index Level": "1,176.50"
-  },
-  {
-   "Date": "Aug 06 2012",
-   "NAV": "26.1545",
-   "Close": "26.20",
-   "Volume": "54,808",
-   "Premium/Discount": "0.05",
-   "Total Net Assets": "58,847,648.52",
-   "Index Level": "1,183.73"
-  },
-  {
-   "Date": "Aug 03 2012",
-   "NAV": "26.4756",
-   "Close": "26.52",
-   "Volume": "56,549",
-   "Premium/Discount": "0.04",
-   "Total Net Assets": "59,570,007.60",
-   "Index Level": "1,198.23"
-  },
-  {
-   "Date": "Aug 02 2012",
-   "NAV": "26.4279",
-   "Close": "26.47",
-   "Volume": "149,407",
-   "Premium/Discount": "0.04",
-   "Total Net Assets": "54,177,139.04",
-   "Index Level": "1,196.08"
-  },
-  {
-   "Date": "Aug 01 2012",
-   "NAV": "26.4836",
-   "Close": "26.56",
-   "Volume": "165,367",
-   "Premium/Discount": "0.08",
-   "Total Net Assets": "54,291,474.51",
-   "Index Level": "1,198.60"
   }
  ]
 }

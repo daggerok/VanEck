@@ -11,26 +11,26 @@
  "nav": {
   "display": "$20.36",
   "value": 20.36,
-  "asOfDate": "Dec 24 2026"
+  "asOfDate": "Dec 28 2026"
  },
  "navValue": 20.36,
  "aum": {
-  "display": "$23.41M",
-  "value": 23409001.85,
-  "asOfDate": "Dec 24 2026",
+  "display": "$23.42M",
+  "value": 23417957.2,
+  "asOfDate": "Dec 28 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 23409001.85,
- "asOfDate": "Dec 24 2026",
+ "aumValue": 23417957.2,
+ "asOfDate": "Dec 28 2026",
  "inceptionDate": "Dec 01 2020",
  "exchange": "Cboe BZX",
- "closePrice": "$20.39",
- "closePriceValue": 20.39,
+ "closePrice": "$20.37",
+ "closePriceValue": 20.37,
  "premiumDiscount": {
-  "display": "0.03%",
-  "value": 0.03
+  "display": "0.00%",
+  "value": 0
  },
- "premiumDiscountValue": 0.03,
+ "premiumDiscountValue": 0,
  "distributions": {
   "frequency": "Monthly",
   "paymentsPerYear": 12,
@@ -40,6 +40,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 29 2026",
+    "Payable Date": "Dec 31 2026",
+    "Dividend": "$0.0919"
+   },
    {
     "Ex-Date": "Dec 01 2026",
     "Payable Date": "Dec 04 2026",
@@ -406,9 +411,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 24 2026",
-   "ytd": -1.54,
-   "ytdText": "-1.54%",
+   "asOfDate": "Dec 28 2026",
+   "ytd": -1.5,
+   "ytdText": "-1.50%",
    "yr1": -1.32,
    "yr3": 4.42,
    "yr5": 0.39,
@@ -426,7 +431,7 @@
   }
  },
  "metrics": {
-  "ytd": -1.54,
+  "ytd": -1.5,
   "tr1y": -1.32,
   "tr3y": 13.85,
   "tr5y": 1.97,
@@ -444,7 +449,7 @@
   "secYield": 5.89,
   "secYieldText": "5.89%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-24",
+  "ytdAsOf": "2026-12-28",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -452,7 +457,7 @@
  "providerCategory": "Corporate Bond",
  "terGross": "0.20%",
  "terGrossValue": 0.2,
- "netAssetsAsOf": "Dec 24 2026",
+ "netAssetsAsOf": "Dec 28 2026",
  "holdings": {
   "totalRows": 378,
   "pageSize": 250,
@@ -465,9 +470,9 @@
   ]
  },
  "history": {
-  "totalRows": 1903,
+  "totalRows": 1907,
   "pageSize": 1000,
-  "asOfDate": "Dec 24 2026",
+  "asOfDate": "Dec 28 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/moodys-analytics-ig-corporate-bond-etf-mig/downloads/fundhistoprices/)",
   "pageCount": 2,
   "pages": [
@@ -475,7 +480,7 @@
    "history/002.json"
   ]
  },
- "totalNetAssets": 23410000,
+ "totalNetAssets": 23420000,
  "secYield": 5.89,
  "secYieldValue": 5.89,
  "secYieldText": "5.89%",
@@ -515,9 +520,9 @@
   "grossValue": 0.2
  },
  "marketPrice": {
-  "display": "$20.39",
-  "value": 20.39,
-  "asOfDate": "Dec 24 2026"
+  "display": "$20.37",
+  "value": 20.37,
+  "asOfDate": "Dec 28 2026"
  },
  "yields": {
   "dividendYield": 4.71,

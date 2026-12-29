@@ -2,7 +2,7 @@
  "ticker": "IDX",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4893,
+ "totalRows": 4897,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,42 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 28 2016",
+   "NAV": "23.0171",
+   "Close": "22.96",
+   "Volume": "14,866",
+   "Premium/Discount": "-0.06",
+   "Total Net Assets": "113,934,790.35",
+   "Index Level": "10,625.78"
+  },
+  {
+   "Date": "Jul 27 2016",
+   "NAV": "22.8975",
+   "Close": "22.96",
+   "Volume": "8,613",
+   "Premium/Discount": "0.06",
+   "Total Net Assets": "113,342,405.94",
+   "Index Level": "10,581.88"
+  },
+  {
+   "Date": "Jul 26 2016",
+   "NAV": "22.5965",
+   "Close": "22.61",
+   "Volume": "28,313",
+   "Premium/Discount": "0.01",
+   "Total Net Assets": "111,852,511.25",
+   "Index Level": "10,433.09"
+  },
+  {
+   "Date": "Jul 25 2016",
+   "NAV": "22.5476",
+   "Close": "22.45",
+   "Volume": "23,034",
+   "Premium/Discount": "-0.10",
+   "Total Net Assets": "111,610,736.28",
+   "Index Level": "10,427.09"
+  },
   {
    "Date": "Jul 22 2016",
    "NAV": "22.5956",
@@ -8976,42 +9012,6 @@
    "Premium/Discount": "0.11",
    "Total Net Assets": "370,375,707.09",
    "Index Level": "11,562.05"
-  },
-  {
-   "Date": "Aug 06 2012",
-   "NAV": "28.3420",
-   "Close": "28.58",
-   "Volume": "97,152",
-   "Premium/Discount": "0.24",
-   "Total Net Assets": "371,280,679.72",
-   "Index Level": "11,610.50"
-  },
-  {
-   "Date": "Aug 03 2012",
-   "NAV": "28.4830",
-   "Close": "28.63",
-   "Volume": "161,852",
-   "Premium/Discount": "0.15",
-   "Total Net Assets": "373,127,636.00",
-   "Index Level": "11,573.87"
-  },
-  {
-   "Date": "Aug 02 2012",
-   "NAV": "28.0243",
-   "Close": "27.97",
-   "Volume": "89,602",
-   "Premium/Discount": "-0.05",
-   "Total Net Assets": "367,118,946.57",
-   "Index Level": "11,554.45"
-  },
-  {
-   "Date": "Aug 01 2012",
-   "NAV": "28.4464",
-   "Close": "28.49",
-   "Volume": "140,283",
-   "Premium/Discount": "0.04",
-   "Total Net Assets": "372,647,328.30",
-   "Index Level": "11,682.63"
   }
  ]
 }

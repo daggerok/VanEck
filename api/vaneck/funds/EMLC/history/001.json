@@ -2,7 +2,7 @@
  "ticker": "EMLC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 4512,
+ "totalRows": 4516,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,42 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 28 2026",
+   "NAV": "23.9052",
+   "Close": "23.86",
+   "Volume": "2,836,464",
+   "Premium/Discount": "-0.05",
+   "Total Net Assets": "4,532,963,572.32",
+   "Index Level": "157.01"
+  },
+  {
+   "Date": "Dec 27 2026",
+   "NAV": "23.9742",
+   "Close": "24.00",
+   "Volume": "",
+   "Premium/Discount": "0.03",
+   "Total Net Assets": "4,546,042,545.43",
+   "Index Level": "157.57"
+  },
+  {
+   "Date": "Dec 26 2026",
+   "NAV": "23.9742",
+   "Close": "24.00",
+   "Volume": "",
+   "Premium/Discount": "0.03",
+   "Total Net Assets": "4,546,042,545.43",
+   "Index Level": "157.57"
+  },
+  {
+   "Date": "Dec 25 2026",
+   "NAV": "23.9742",
+   "Close": "24.00",
+   "Volume": "1,142,224",
+   "Premium/Discount": "0.03",
+   "Total Net Assets": "4,546,042,545.43",
+   "Index Level": "157.59"
+  },
   {
    "Date": "Dec 24 2026",
    "NAV": "23.9742",
@@ -8976,42 +9012,6 @@
    "Premium/Discount": "0.01",
    "Total Net Assets": "3,004,569,013.24",
    "Index Level": "134.09"
-  },
-  {
-   "Date": "Apr 02 2024",
-   "NAV": "24.3763",
-   "Close": "24.36",
-   "Volume": "574,137",
-   "Premium/Discount": "-0.02",
-   "Total Net Assets": "2,996,399,481.90",
-   "Index Level": "133.60"
-  },
-  {
-   "Date": "Apr 01 2024",
-   "NAV": "24.3813",
-   "Close": "24.26",
-   "Volume": "1,043,383",
-   "Premium/Discount": "-0.12",
-   "Total Net Assets": "2,997,010,655.94",
-   "Index Level": "133.58"
-  },
-  {
-   "Date": "Mar 31 2024",
-   "NAV": "24.5733",
-   "Close": "24.51",
-   "Volume": "",
-   "Premium/Discount": "-0.06",
-   "Total Net Assets": "3,020,613,767.70",
-   "Index Level": "134.11"
-  },
-  {
-   "Date": "Mar 30 2024",
-   "NAV": "24.5733",
-   "Close": "24.51",
-   "Volume": "",
-   "Premium/Discount": "-0.06",
-   "Total Net Assets": "3,020,613,767.70",
-   "Index Level": "134.11"
   }
  ]
 }
