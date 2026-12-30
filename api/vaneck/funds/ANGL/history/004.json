@@ -2,7 +2,7 @@
  "ticker": "ANGL",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4083,
+ "totalRows": 4084,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 29 2016",
+   "NAV": "28.1192",
+   "Close": "28.16",
+   "Volume": "134,936",
+   "Premium/Discount": "0.04",
+   "Total Net Assets": "275,567,831.31",
+   "Index Level": "660.89"
+  },
   {
    "Date": "Jul 28 2016",
    "NAV": "28.1787",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.33",
    "Total Net Assets": "10,305,492.31",
    "Index Level": "452.88"
-  },
-  {
-   "Date": "Aug 07 2012",
-   "NAV": "25.7683",
-   "Close": "26.10",
-   "Volume": "1,305",
-   "Premium/Discount": "0.33",
-   "Total Net Assets": "10,307,328.09",
-   "Index Level": "452.48"
   }
  ]
 }

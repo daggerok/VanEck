@@ -2,7 +2,7 @@
  "ticker": "SMOT",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1444,
+ "totalRows": 1445,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 29 2026",
+   "NAV": "39.5736",
+   "Close": "39.56",
+   "Volume": "18,611",
+   "Premium/Discount": "-0.01",
+   "Total Net Assets": "277,014,905.39",
+   "Index Level": "n.a."
+  },
   {
    "Date": "Dec 28 2026",
    "NAV": "39.7373",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.01",
    "Total Net Assets": "331,001,880.04",
    "Index Level": "6,180.97"
-  },
-  {
-   "Date": "Apr 03 2024",
-   "NAV": "33.5315",
-   "Close": "33.55",
-   "Volume": "75,601",
-   "Premium/Discount": "0.02",
-   "Total Net Assets": "330,285,454.77",
-   "Index Level": "6,277.21"
   }
  ]
 }

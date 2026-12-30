@@ -2,7 +2,7 @@
  "ticker": "BIZD",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 3873,
+ "totalRows": 3874,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 21 2020",
+   "NAV": "11.6456",
+   "Close": "11.68",
+   "Volume": "38,524",
+   "Premium/Discount": "0.03",
+   "Total Net Assets": "196,810,513.37",
+   "Index Level": "1,283.59"
+  },
   {
    "Date": "Jul 20 2020",
    "NAV": "11.5198",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.02",
    "Total Net Assets": "95,379,724.70",
    "Index Level": "1,299.06"
-  },
-  {
-   "Date": "Jul 29 2016",
-   "NAV": "17.2233",
-   "Close": "17.15",
-   "Volume": "14,109",
-   "Premium/Discount": "-0.07",
-   "Total Net Assets": "95,589,229.38",
-   "Index Level": "1,301.93"
   }
  ]
 }
