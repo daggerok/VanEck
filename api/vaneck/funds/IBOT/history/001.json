@@ -2,7 +2,7 @@
  "ticker": "IBOT",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1319,
+ "totalRows": 1320,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "56.3948",
+   "Close": "56.52",
+   "Volume": "18,486",
+   "Premium/Discount": "0.12",
+   "Total Net Assets": "101,510,687.23",
+   "Index Level": "932.44"
+  },
   {
    "Date": "Dec 29 2026",
    "NAV": "57.1610",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.05",
    "Total Net Assets": "9,701,227.78",
    "Index Level": "668.91"
-  },
-  {
-   "Date": "Apr 04 2024",
-   "NAV": "42.7355",
-   "Close": "42.92",
-   "Volume": "8,027",
-   "Premium/Discount": "0.18",
-   "Total Net Assets": "9,615,493.38",
-   "Index Level": "669.06"
   }
  ]
 }

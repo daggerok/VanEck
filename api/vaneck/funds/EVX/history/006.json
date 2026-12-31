@@ -2,7 +2,7 @@
  "ticker": "EVX",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 7386,
+ "totalRows": 7387,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Apr 22 2013",
+   "NAV": "10.6988",
+   "Close": "10.67",
+   "Volume": "4,500",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "18,722,845.85",
+   "Index Level": "416.10"
+  },
   {
    "Date": "Apr 21 2013",
    "NAV": "10.7045",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.02",
    "Total Net Assets": "26,670,837.33",
    "Index Level": "327.49"
-  },
-  {
-   "Date": "Jul 27 2010",
-   "NAV": "8.9925",
-   "Close": "9.01",
-   "Volume": "3,800",
-   "Premium/Discount": "0.02",
-   "Total Net Assets": "26,977,642.36",
-   "Index Level": "331.26"
   }
  ]
 }

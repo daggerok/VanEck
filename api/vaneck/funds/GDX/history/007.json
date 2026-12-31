@@ -2,7 +2,7 @@
  "ticker": "GDX",
  "page": 7,
  "pageSize": 1000,
- "totalRows": 7533,
+ "totalRows": 7534,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 27 2010",
+   "NAV": "47.1468",
+   "Close": "47.09",
+   "Volume": "17,307,658",
+   "Premium/Discount": "-0.06",
+   "Total Net Assets": "6,463,945,718.51",
+   "Index Level": "1,365.87"
+  },
   {
    "Date": "Jul 26 2010",
    "NAV": "48.7411",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.05",
    "Total Net Assets": "1,116,815,237.03",
    "Index Level": "1,373.42"
-  },
-  {
-   "Date": "Oct 31 2007",
-   "NAV": "50.4131",
-   "Close": "50.60",
-   "Volume": "4,775,027",
-   "Premium/Discount": "0.19",
-   "Total Net Assets": "1,139,462,148.42",
-   "Index Level": "1,417.11"
   }
  ]
 }

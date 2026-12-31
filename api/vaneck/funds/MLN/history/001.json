@@ -2,7 +2,7 @@
  "ticker": "MLN",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 5160,
+ "totalRows": 5161,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "16.3590",
+   "Close": "16.44",
+   "Volume": "1,757,410",
+   "Premium/Discount": "0.08",
+   "Total Net Assets": "797,503,351.13",
+   "Index Level": "177.76"
+  },
   {
    "Date": "Dec 29 2026",
    "NAV": "16.3067",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.06",
    "Total Net Assets": "447,424,817.75",
    "Index Level": "172.88"
-  },
-  {
-   "Date": "Apr 04 2024",
-   "NAV": "17.7322",
-   "Close": "17.79",
-   "Volume": "195,256",
-   "Premium/Discount": "0.06",
-   "Total Net Assets": "445,965,474.37",
-   "Index Level": "173.02"
   }
  ]
 }
