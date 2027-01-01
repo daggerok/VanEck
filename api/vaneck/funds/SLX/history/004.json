@@ -2,7 +2,7 @@
  "ticker": "SLX",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 5469,
+ "totalRows": 5470,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Aug 02 2016",
+   "NAV": "31.0527",
+   "Close": "31.02",
+   "Volume": "54,180",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "118,000,125.90",
+   "Index Level": "439.70"
+  },
   {
    "Date": "Aug 01 2016",
    "NAV": "31.6280",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.02",
    "Total Net Assets": "124,853,217.94",
    "Index Level": "575.69"
-  },
-  {
-   "Date": "Aug 09 2012",
-   "NAV": "46.0747",
-   "Close": "46.06",
-   "Volume": "67,824",
-   "Premium/Discount": "-0.01",
-   "Total Net Assets": "124,401,781.48",
-   "Index Level": "573.61"
   }
  ]
 }

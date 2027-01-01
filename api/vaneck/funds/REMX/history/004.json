@@ -2,7 +2,7 @@
  "ticker": "REMX",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4450,
+ "totalRows": 4451,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Aug 02 2016",
+   "NAV": "50.5407",
+   "Close": "50.97",
+   "Volume": "9,185",
+   "Premium/Discount": "0.43",
+   "Total Net Assets": "39,168,405.12",
+   "Index Level": "310.76"
+  },
   {
    "Date": "Aug 01 2016",
    "NAV": "50.8379",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.96",
    "Total Net Assets": "162,593,247.97",
    "Index Level": "904.48"
-  },
-  {
-   "Date": "Aug 09 2012",
-   "NAV": "156.2844",
-   "Close": "155.88",
-   "Volume": "3,147",
-   "Premium/Discount": "-0.40",
-   "Total Net Assets": "162,145,020.40",
-   "Index Level": "905.90"
   }
  ]
 }

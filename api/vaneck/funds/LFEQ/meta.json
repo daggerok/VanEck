@@ -9,28 +9,28 @@
  "ter": "0.58%",
  "terValue": 0.58,
  "nav": {
-  "display": "$58.77",
-  "value": 58.77,
-  "asOfDate": "Dec 30 2026"
+  "display": "$58.26",
+  "value": 58.26,
+  "asOfDate": "Dec 31 2026"
  },
- "navValue": 58.77,
+ "navValue": 58.26,
  "aum": {
-  "display": "$24.98M",
-  "value": 24978755.65,
-  "asOfDate": "Dec 30 2026",
+  "display": "$24.76M",
+  "value": 24760425.86,
+  "asOfDate": "Dec 31 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 24978755.65,
- "asOfDate": "Dec 30 2026",
+ "aumValue": 24760425.86,
+ "asOfDate": "Dec 31 2026",
  "inceptionDate": "Oct 04 2017",
  "exchange": "NYSE Arca",
- "closePrice": "$58.79",
- "closePriceValue": 58.79,
+ "closePrice": "$58.20",
+ "closePriceValue": 58.2,
  "premiumDiscount": {
-  "display": "0.01%",
-  "value": 0.01
+  "display": "-0.06%",
+  "value": -0.06
  },
- "premiumDiscountValue": 0.01,
+ "premiumDiscountValue": -0.06,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -96,9 +96,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 30 2026",
-   "ytd": 8.55,
-   "ytdText": "8.55%",
+   "asOfDate": "Dec 31 2026",
+   "ytd": 8.73,
+   "ytdText": "8.73%",
    "yr1": 7.67,
    "yr3": 15.57,
    "yr5": 7.57,
@@ -116,7 +116,7 @@
   }
  },
  "metrics": {
-  "ytd": 8.55,
+  "ytd": 8.73,
   "tr1y": 7.67,
   "tr3y": 54.37,
   "tr5y": 44.04,
@@ -134,7 +134,7 @@
   "secYield": 0.5,
   "secYieldText": "0.50%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-30",
+  "ytdAsOf": "2026-12-31",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -142,7 +142,7 @@
  "providerCategory": "U.S. Equity",
  "terGross": "0.83%",
  "terGrossValue": 0.83,
- "netAssetsAsOf": "Dec 30 2026",
+ "netAssetsAsOf": "Dec 31 2026",
  "holdings": {
   "totalRows": 3,
   "pageSize": 250,
@@ -154,9 +154,9 @@
   ]
  },
  "history": {
-  "totalRows": 2704,
+  "totalRows": 2705,
   "pageSize": 1000,
-  "asOfDate": "Dec 30 2026",
+  "asOfDate": "Dec 31 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/long-flat-trend-etf-lfeq/downloads/fundhistoprices/)",
   "pageCount": 3,
   "pages": [
@@ -165,7 +165,7 @@
    "history/003.json"
   ]
  },
- "totalNetAssets": 24980000,
+ "totalNetAssets": 24760000,
  "indexTicker": "NDRCMGLF",
  "indexName": "Flat Index",
  "categoryPath": "Equity > U.S. Equity",
@@ -204,16 +204,16 @@
   "grossValue": 0.83
  },
  "marketPrice": {
-  "display": "$58.79",
-  "value": 58.79,
-  "asOfDate": "Dec 30 2026"
+  "display": "$58.20",
+  "value": 58.2,
+  "asOfDate": "Dec 31 2026"
  },
  "yields": {
   "dividendYield": 0.81,
   "dividendYieldText": "0.81%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 1.04,
-  "indicatedYieldText": "1.04%",
+  "indicatedYield": 1.05,
+  "indicatedYieldText": "1.05%",
   "distributionYield": 0.81,
   "distributionYieldText": "0.81%",
   "yield12M": 1.04,

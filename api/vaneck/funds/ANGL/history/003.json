@@ -2,7 +2,7 @@
  "ticker": "ANGL",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 4085,
+ "totalRows": 4086,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Jul 23 2020",
+   "NAV": "29.7441",
+   "Close": "29.98",
+   "Volume": "1,528,493",
+   "Premium/Discount": "0.24",
+   "Total Net Assets": "2,416,708,245.83",
+   "Index Level": "888.43"
+  },
   {
    "Date": "Jul 22 2020",
    "NAV": "29.6773",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.01",
    "Total Net Assets": "274,003,521.26",
    "Index Level": "659.70"
-  },
-  {
-   "Date": "Aug 02 2016",
-   "NAV": "27.9256",
-   "Close": "27.91",
-   "Volume": "91,753",
-   "Premium/Discount": "-0.02",
-   "Total Net Assets": "273,671,314.12",
-   "Index Level": "658.80"
   }
  ]
 }

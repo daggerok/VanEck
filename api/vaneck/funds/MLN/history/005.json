@@ -2,7 +2,7 @@
  "ticker": "MLN",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 5161,
+ "totalRows": 5162,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Aug 09 2012",
+   "NAV": "20.0436",
+   "Close": "20.05",
+   "Volume": "56,311",
+   "Premium/Discount": "0.01",
+   "Total Net Assets": "101,220,036.16",
+   "Index Level": "122.59"
+  },
   {
    "Date": "Aug 08 2012",
    "NAV": "20.0534",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "0.03",
    "Total Net Assets": "23,592,302.17",
    "Index Level": "89.98"
-  },
-  {
-   "Date": "Aug 21 2008",
-   "NAV": "18.9128",
-   "Close": "18.92",
-   "Volume": "2,500",
-   "Premium/Discount": "0.01",
-   "Total Net Assets": "23,640,962.65",
-   "Index Level": "90.15"
   }
  ]
 }

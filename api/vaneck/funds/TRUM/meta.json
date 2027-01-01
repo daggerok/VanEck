@@ -9,23 +9,23 @@
  "ter": "0.15%",
  "terValue": 0.15,
  "nav": {
-  "display": "$24.32",
-  "value": 24.32,
-  "asOfDate": "Dec 30 2026"
+  "display": "$24.30",
+  "value": 24.3,
+  "asOfDate": "Dec 31 2026"
  },
- "navValue": 24.32,
+ "navValue": 24.3,
  "aum": {
-  "display": "$243216.11",
-  "value": 243216.11,
-  "asOfDate": "Dec 30 2026",
+  "display": "$242998.68",
+  "value": 242998.68,
+  "asOfDate": "Dec 31 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 243216.11,
- "asOfDate": "Dec 30 2026",
+ "aumValue": 242998.68,
+ "asOfDate": "Dec 31 2026",
  "inceptionDate": "Jul 07 2026",
  "exchange": "NASDAQ",
- "closePrice": "$24.32",
- "closePriceValue": 24.32,
+ "closePrice": "$24.30",
+ "closePriceValue": 24.3,
  "premiumDiscount": {
   "display": "0.00%",
   "value": 0
@@ -56,12 +56,14 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
-   "sinceInception": null,
+   "asOfDate": "Dec 31 2026",
+   "ytd": -3.04,
+   "ytdText": "-3.04%",
    "yr1": null,
    "yr3": null,
    "yr5": null,
    "yr10": null,
+   "sinceInception": null,
    "tenorsAsOf": "Nov 30 2026"
   },
   "quarterEnd": {
@@ -74,7 +76,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -3.04,
   "tr1y": null,
   "tr3y": null,
   "tr5y": null,
@@ -92,7 +94,7 @@
   "secYield": 1.51,
   "secYieldText": "1.51%",
   "dividendYieldBasis": "indicated",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-31",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "performanceAsOf": "2026-11-30"
  },
@@ -100,7 +102,7 @@
  "providerCategory": "TruSectors",
  "terGross": "0.15%",
  "terGrossValue": 0.15,
- "netAssetsAsOf": "Dec 30 2026",
+ "netAssetsAsOf": "Dec 31 2026",
  "holdings": {
   "totalRows": 26,
   "pageSize": 250,
@@ -112,16 +114,16 @@
   ]
  },
  "history": {
-  "totalRows": 177,
+  "totalRows": 178,
   "pageSize": 1000,
-  "asOfDate": "Dec 30 2026",
+  "asOfDate": "Dec 31 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/materials-trusector-etf-trum/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 243220,
+ "totalNetAssets": 243000,
  "categoryPath": "Equity > TruSectors",
  "source": {
   "provider": "Van Eck Associates Corporation (VanEck US ETFs)",
@@ -158,9 +160,9 @@
   "grossValue": 0.15
  },
  "marketPrice": {
-  "display": "$24.32",
-  "value": 24.32,
-  "asOfDate": "Dec 30 2026"
+  "display": "$24.30",
+  "value": 24.3,
+  "asOfDate": "Dec 31 2026"
  },
  "yields": {
   "dividendYield": 0.97,

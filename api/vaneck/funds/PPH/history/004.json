@@ -2,7 +2,7 @@
  "ticker": "PPH",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 4160,
+ "totalRows": 4161,
  "headers": [
   "Date",
   "NAV",
@@ -13,6 +13,15 @@
   "Index Level"
  ],
  "rows": [
+  {
+   "Date": "Aug 02 2016",
+   "NAV": "61.8779",
+   "Close": "61.90",
+   "Volume": "95,049",
+   "Premium/Discount": "0.02",
+   "Total Net Assets": "265,340,904.82",
+   "Index Level": "2,658.99"
+  },
   {
    "Date": "Aug 01 2016",
    "NAV": "61.8776",
@@ -9003,15 +9012,6 @@
    "Premium/Discount": "-0.03",
    "Total Net Assets": "168,777,958.43",
    "Index Level": "1,539.52"
-  },
-  {
-   "Date": "Aug 09 2012",
-   "NAV": "39.6498",
-   "Close": "39.79",
-   "Volume": "",
-   "Premium/Discount": "0.14",
-   "Total Net Assets": "168,041,534.03",
-   "Index Level": "1,532.79"
   }
  ]
 }
