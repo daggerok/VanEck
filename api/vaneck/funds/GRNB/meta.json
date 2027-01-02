@@ -9,28 +9,28 @@
  "ter": "0.20%",
  "terValue": 0.2,
  "nav": {
-  "display": "$23.29",
-  "value": 23.29,
-  "asOfDate": "Dec 24 2026"
+  "display": "$23.10",
+  "value": 23.1,
+  "asOfDate": "Dec 31 2026"
  },
- "navValue": 23.29,
+ "navValue": 23.1,
  "aum": {
-  "display": "$197.97M",
-  "value": 197966402.98,
-  "asOfDate": "Dec 24 2026",
+  "display": "$202.12M",
+  "value": 202119658.27,
+  "asOfDate": "Dec 31 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 197966402.98,
- "asOfDate": "Dec 24 2026",
+ "aumValue": 202119658.27,
+ "asOfDate": "Dec 31 2026",
  "inceptionDate": "Mar 03 2017",
  "exchange": "NYSE Arca",
- "closePrice": "$23.33",
- "closePriceValue": 23.33,
+ "closePrice": "$23.08",
+ "closePriceValue": 23.08,
  "premiumDiscount": {
-  "display": "0.04%",
-  "value": 0.04
+  "display": "-0.02%",
+  "value": -0.02
  },
- "premiumDiscountValue": 0.04,
+ "premiumDiscountValue": -0.02,
  "distributions": {
   "frequency": "Monthly",
   "paymentsPerYear": 12,
@@ -40,6 +40,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 29 2026",
+    "Payable Date": "Dec 31 2026",
+    "Dividend": "$0.0927"
+   },
    {
     "Ex-Date": "Dec 01 2026",
     "Payable Date": "Dec 04 2026",
@@ -631,9 +636,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 24 2026",
-   "ytd": -0.11,
-   "ytdText": "-0.11%",
+   "asOfDate": "Dec 31 2026",
+   "ytd": -0.53,
+   "ytdText": "-0.53%",
    "yr1": 0.31,
    "yr3": 4.54,
    "yr5": 0.83,
@@ -651,7 +656,7 @@
   }
  },
  "metrics": {
-  "ytd": -0.11,
+  "ytd": -0.53,
   "tr1y": 0.31,
   "tr3y": 14.24,
   "tr5y": 4.23,
@@ -666,65 +671,22 @@
   "distributionYieldText": "4.63%",
   "yield12M": 4.3,
   "yield12MText": "4.30%",
-  "secYield": 5.68,
-  "secYieldText": "5.68%",
+  "secYield": 5.71,
+  "secYieldText": "5.71%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-24",
+  "ytdAsOf": "2026-12-31",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-11-30",
-  "week52Low": 23.16,
-  "week52High": 24.49,
-  "range52w": 12.78,
-  "range52wClose": 23.33,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": null,
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": -4.74,
-  "athPrice": 28.08,
-  "athDate": "2020-08-06",
-  "athBasis": "daily closes since 2017-03-07",
-  "pctFromAth": -16.92,
-  "volatility1y": 3.52,
-  "sigmaFromMean60d": 0.19,
-  "high60d": 23.46,
-  "low60d": 23.16,
-  "perf1y": -4.52,
-  "perf3y": -2.1,
-  "perf5y": -13.03,
-  "maxDrawdown1y": -5.43,
-  "maxDrawdown3y": -5.85,
-  "maxDrawdown5y": -17.82,
-  "vsSpy1y": -12.93,
-  "vsSpy3y": -18.13,
-  "vsSpy5y": -13.7,
-  "beta1ySpy": 0.07,
-  "corr1ySpy": 0.3,
-  "upCapture3ySpy": 12.11,
-  "downCapture3ySpy": 33.42,
-  "relStrength3mSpy": 3.85,
-  "stressReturnSpy": 0.43,
-  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-  "vsQqq1y": -14.2,
-  "vsQqq3y": -19.94,
-  "vsQqq5y": -14.83,
-  "beta1yQqq": 0.04,
-  "corr1yQqq": 0.25,
-  "upCapture3yQqq": 5.18,
-  "downCapture3yQqq": 10.17,
-  "relStrength3mQqq": 8.37,
-  "stressReturnQqq": 0.21,
-  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "01 - Monthly",
  "providerCategory": "International Bond",
  "terGross": "0.20%",
  "terGrossValue": 0.2,
- "netAssetsAsOf": "Dec 24 2026",
+ "netAssetsAsOf": "Dec 31 2026",
  "holdings": {
   "totalRows": 478,
   "pageSize": 250,
-  "asOfDate": "Dec 23 2026",
+  "asOfDate": "Dec 30 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/green-bond-etf-grnb/downloads/holdings/)",
   "pageCount": 2,
   "pages": [
@@ -733,9 +695,9 @@
   ]
  },
  "history": {
-  "totalRows": 2847,
+  "totalRows": 2854,
   "pageSize": 1000,
-  "asOfDate": "Dec 24 2026",
+  "asOfDate": "Dec 31 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/green-bond-etf-grnb/downloads/fundhistoprices/)",
   "pageCount": 3,
   "pages": [
@@ -744,10 +706,10 @@
    "history/003.json"
   ]
  },
- "totalNetAssets": 197970000,
- "secYield": 5.68,
- "secYieldValue": 5.68,
- "secYieldText": "5.68%",
+ "totalNetAssets": 202120000,
+ "secYield": 5.71,
+ "secYieldValue": 5.71,
+ "secYieldText": "5.71%",
  "indexTicker": "SPGRUSST",
  "indexName": "S&P Green Bond U.S. Dollar Select Index",
  "categoryPath": "Income > International Bond",
@@ -786,23 +748,23 @@
   "grossValue": 0.2
  },
  "marketPrice": {
-  "display": "$23.33",
-  "value": 23.33,
-  "asOfDate": "Dec 24 2026"
+  "display": "$23.08",
+  "value": 23.08,
+  "asOfDate": "Dec 31 2026"
  },
  "yields": {
   "dividendYield": 4.63,
   "dividendYieldText": "4.63%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 4.62,
-  "indicatedYieldText": "4.62%",
+  "indicatedYield": 4.68,
+  "indicatedYieldText": "4.68%",
   "distributionYield": 4.63,
   "distributionYieldText": "4.63%",
   "yield12M": 4.3,
   "yield12MText": "4.30%",
   "distributionRate": null,
-  "secYield": 5.68,
-  "secYieldText": "5.68%",
+  "secYield": 5.71,
+  "secYieldText": "5.71%",
   "secYieldKind": "official VanEck fund page, server-rendered for this fund"
  }
 }

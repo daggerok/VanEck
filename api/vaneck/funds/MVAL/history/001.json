@@ -2,7 +2,7 @@
  "ticker": "MVAL",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1004,
+ "totalRows": 1011,
  "headers": [
   "Date",
   "NAV",
@@ -14,13 +14,76 @@
  ],
  "rows": [
   {
+   "Date": "Dec 31 2026",
+   "NAV": "38.6519",
+   "Close": "38.61",
+   "Volume": "213",
+   "Premium/Discount": "-0.04",
+   "Total Net Assets": "2,898,893.30",
+   "Index Level": "9,517.01"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "38.9347",
+   "Close": "38.92",
+   "Volume": "373",
+   "Premium/Discount": "-0.01",
+   "Total Net Assets": "2,920,098.74",
+   "Index Level": "9,586.41"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "NAV": "39.4815",
+   "Close": "39.48",
+   "Volume": "46",
+   "Premium/Discount": "0.00",
+   "Total Net Assets": "2,961,110.00",
+   "Index Level": "9,720.75"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "NAV": "39.5995",
+   "Close": "39.59",
+   "Volume": "1,426",
+   "Premium/Discount": "-0.01",
+   "Total Net Assets": "2,969,960.13",
+   "Index Level": "9,749.69"
+  },
+  {
+   "Date": "Dec 27 2026",
+   "NAV": "39.6173",
+   "Close": "39.59",
+   "Volume": "",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "2,971,297.16",
+   "Index Level": "9,753.57"
+  },
+  {
+   "Date": "Dec 26 2026",
+   "NAV": "39.6173",
+   "Close": "39.59",
+   "Volume": "",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "2,971,297.16",
+   "Index Level": "9,753.57"
+  },
+  {
+   "Date": "Dec 25 2026",
+   "NAV": "39.6173",
+   "Close": "39.59",
+   "Volume": "120",
+   "Premium/Discount": "-0.03",
+   "Total Net Assets": "2,971,297.16",
+   "Index Level": "9,753.57"
+  },
+  {
    "Date": "Dec 24 2026",
    "NAV": "39.6173",
    "Close": "39.59",
    "Volume": "120",
    "Premium/Discount": "-0.03",
    "Total Net Assets": "2,971,297.16",
-   "Index Level": "n.a."
+   "Index Level": "9,753.57"
   },
   {
    "Date": "Dec 23 2026",
@@ -8949,69 +9012,6 @@
    "Premium/Discount": "0.04",
    "Total Net Assets": "746,749.30",
    "Index Level": "6,911.92"
-  },
-  {
-   "Date": "Apr 05 2024",
-   "NAV": "29.8700",
-   "Close": "29.91",
-   "Volume": "483",
-   "Premium/Discount": "0.04",
-   "Total Net Assets": "746,749.30",
-   "Index Level": "6,911.92"
-  },
-  {
-   "Date": "Apr 04 2024",
-   "NAV": "29.7816",
-   "Close": "29.82",
-   "Volume": "1,351",
-   "Premium/Discount": "0.04",
-   "Total Net Assets": "744,539.90",
-   "Index Level": "6,891.36"
-  },
-  {
-   "Date": "Apr 03 2024",
-   "NAV": "30.0300",
-   "Close": "30.07",
-   "Volume": "1,084",
-   "Premium/Discount": "0.04",
-   "Total Net Assets": "750,750.40",
-   "Index Level": "6,948.83"
-  },
-  {
-   "Date": "Apr 02 2024",
-   "NAV": "30.1696",
-   "Close": "30.20",
-   "Volume": "7,766",
-   "Premium/Discount": "0.03",
-   "Total Net Assets": "754,240.61",
-   "Index Level": "6,981.12"
-  },
-  {
-   "Date": "Apr 01 2024",
-   "NAV": "30.4394",
-   "Close": "30.48",
-   "Volume": "",
-   "Premium/Discount": "0.04",
-   "Total Net Assets": "760,983.78",
-   "Index Level": "7,043.50"
-  },
-  {
-   "Date": "Mar 31 2024",
-   "NAV": "30.6802",
-   "Close": "30.74",
-   "Volume": "",
-   "Premium/Discount": "0.06",
-   "Total Net Assets": "767,004.62",
-   "Index Level": "7,099.15"
-  },
-  {
-   "Date": "Mar 30 2024",
-   "NAV": "30.6802",
-   "Close": "30.68",
-   "Volume": "",
-   "Premium/Discount": "0.00",
-   "Total Net Assets": "767,004.62",
-   "Index Level": "7,099.15"
   }
  ]
 }

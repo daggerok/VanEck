@@ -9,28 +9,28 @@
  "ter": "0.50%",
  "terValue": 0.5,
  "nav": {
-  "display": "$40.65",
-  "value": 40.65,
-  "asOfDate": "Dec 24 2026"
+  "display": "$38.98",
+  "value": 38.98,
+  "asOfDate": "Dec 31 2026"
  },
- "navValue": 40.65,
+ "navValue": 38.98,
  "aum": {
-  "display": "$54.47M",
-  "value": 54467496.94,
-  "asOfDate": "Dec 24 2026",
+  "display": "$52.23M",
+  "value": 52232938.02,
+  "asOfDate": "Dec 31 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 54467496.94,
- "asOfDate": "Dec 24 2026",
+ "aumValue": 52232938.02,
+ "asOfDate": "Dec 31 2026",
  "inceptionDate": "Jun 01 2026",
  "exchange": "Cboe BZX",
- "closePrice": "$40.69",
- "closePriceValue": 40.69,
+ "closePrice": "$38.96",
+ "closePriceValue": 38.96,
  "premiumDiscount": {
-  "display": "0.04%",
-  "value": 0.04
+  "display": "-0.02%",
+  "value": -0.02
  },
- "premiumDiscountValue": 0.04,
+ "premiumDiscountValue": -0.02,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -40,6 +40,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 29 2026",
+    "Payable Date": "Dec 31 2026",
+    "Dividend": "$0.0112"
+   },
    {
     "Ex-Date": "Dec 21 2026",
     "Payable Date": "Dec 23 2026",
@@ -51,12 +56,14 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
-   "sinceInception": null,
+   "asOfDate": "Dec 31 2026",
+   "ytd": -23.73,
+   "ytdText": "-23.73%",
    "yr1": null,
    "yr3": null,
    "yr5": null,
    "yr10": null,
+   "sinceInception": null,
    "tenorsAsOf": "Nov 30 2026"
   },
   "quarterEnd": {
@@ -69,7 +76,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": -23.73,
   "tr1y": null,
   "tr3y": null,
   "tr5y": null,
@@ -78,8 +85,8 @@
   "cagr5y": null,
   "cagr10y": null,
   "siAnn": null,
-  "dividendYield": 0.11,
-  "dividendYieldText": "0.11%",
+  "dividendYield": 0.12,
+  "dividendYieldText": "0.12%",
   "distributionYield": null,
   "distributionYieldText": "—",
   "yield12M": null,
@@ -87,41 +94,19 @@
   "secYield": 0.13,
   "secYieldText": "0.13%",
   "dividendYieldBasis": "indicated",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-31",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-11-30",
-  "week52Low": 34.38,
-  "week52High": 54.58,
-  "range52w": 31.24,
-  "range52wClose": 40.69,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": "2026-06-02",
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": -25.45,
-  "athPrice": 54.58,
-  "athDate": "2026-06-22",
-  "athBasis": "daily closes since 2026-06-02",
-  "pctFromAth": -25.45,
-  "sigmaFromMean60d": -0.23,
-  "high60d": 51.43,
-  "low60d": 34.38,
-  "relStrength3mSpy": -13.98,
-  "stressReturnSpy": -28.87,
-  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-  "relStrength3mQqq": -9.46,
-  "stressReturnQqq": -33.15,
-  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "12 - Annually",
  "providerCategory": "Equity Thematic",
  "terGross": "0.50%",
  "terGrossValue": 0.5,
- "netAssetsAsOf": "Dec 24 2026",
+ "netAssetsAsOf": "Dec 31 2026",
  "holdings": {
   "totalRows": 52,
   "pageSize": 250,
-  "asOfDate": "Dec 23 2026",
+  "asOfDate": "Dec 30 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/data-center-supply-chain-etf-rack/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -129,16 +114,16 @@
   ]
  },
  "history": {
-  "totalRows": 207,
+  "totalRows": 214,
   "pageSize": 1000,
-  "asOfDate": "Dec 24 2026",
+  "asOfDate": "Dec 31 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/data-center-supply-chain-etf-rack/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 54470000,
+ "totalNetAssets": 52230000,
  "indexTicker": "MVRACKTR",
  "indexName": "Data Center Supply Chain Index",
  "categoryPath": "Equity > Equity Thematic",
@@ -177,16 +162,16 @@
   "grossValue": 0.5
  },
  "marketPrice": {
-  "display": "$40.69",
-  "value": 40.69,
-  "asOfDate": "Dec 24 2026"
+  "display": "$38.96",
+  "value": 38.96,
+  "asOfDate": "Dec 31 2026"
  },
  "yields": {
-  "dividendYield": 0.11,
-  "dividendYieldText": "0.11%",
+  "dividendYield": 0.12,
+  "dividendYieldText": "0.12%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
-  "indicatedYield": 0.11,
-  "indicatedYieldText": "0.11%",
+  "indicatedYield": 0.12,
+  "indicatedYieldText": "0.12%",
   "distributionYield": null,
   "distributionYieldText": "—",
   "yield12M": null,

@@ -9,28 +9,28 @@
  "ter": "0.51%",
  "terValue": 0.51,
  "nav": {
-  "display": "$38.46",
-  "value": 38.46,
-  "asOfDate": "Dec 24 2026"
+  "display": "$37.27",
+  "value": 37.27,
+  "asOfDate": "Dec 31 2026"
  },
- "navValue": 38.46,
+ "navValue": 37.27,
  "aum": {
-  "display": "$16.34M",
-  "value": 16344100.16,
-  "asOfDate": "Dec 24 2026",
+  "display": "$15.84M",
+  "value": 15841274.14,
+  "asOfDate": "Dec 31 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 16344100.16,
- "asOfDate": "Dec 24 2026",
+ "aumValue": 15841274.14,
+ "asOfDate": "Dec 31 2026",
  "inceptionDate": "Jan 22 2008",
  "exchange": "NASDAQ",
- "closePrice": "$38.40",
- "closePriceValue": 38.4,
+ "closePrice": "$37.15",
+ "closePriceValue": 37.15,
  "premiumDiscount": {
-  "display": "-0.06%",
-  "value": -0.06
+  "display": "-0.12%",
+  "value": -0.12
  },
- "premiumDiscountValue": -0.06,
+ "premiumDiscountValue": -0.12,
  "distributions": {
   "frequency": "Annually",
   "paymentsPerYear": 1,
@@ -141,9 +141,9 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Dec 24 2026",
-   "ytd": -5.56,
-   "ytdText": "-5.56%",
+   "asOfDate": "Dec 31 2026",
+   "ytd": -8.47,
+   "ytdText": "-8.47%",
    "yr1": -11.95,
    "yr3": -0.87,
    "yr5": -1.32,
@@ -161,7 +161,7 @@
   }
  },
  "metrics": {
-  "ytd": -5.56,
+  "ytd": -8.47,
   "tr1y": -11.95,
   "tr3y": -2.59,
   "tr5y": -6.44,
@@ -179,66 +179,19 @@
   "secYield": null,
   "secYieldText": "—",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": "2026-12-24",
+  "ytdAsOf": "2026-12-31",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-11-30",
-  "week52Low": 33.2148,
-  "week52High": 41.125,
-  "range52w": 65.49,
-  "range52wClose": 38.3953,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": null,
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": -6.64,
-  "athPrice": 57,
-  "athDate": "2021-03-15",
-  "athBasis": "daily closes since 2008-01-24",
-  "pctFromAth": -32.64,
-  "volatility1y": 24.45,
-  "sigmaFromMean60d": 1.28,
-  "high60d": 38.7527,
-  "low60d": 33.2148,
-  "perf1y": -6.58,
-  "perf3y": -9.02,
-  "perf5y": -13.47,
-  "perf10y": 13.65,
-  "maxDrawdown1y": -19.23,
-  "maxDrawdown3y": -29.58,
-  "maxDrawdown5y": -29.58,
-  "maxDrawdown10y": -59.08,
-  "vsSpy1y": -14.99,
-  "vsSpy3y": -20.53,
-  "vsSpy5y": -13.8,
-  "vsSpy10y": -13.08,
-  "beta1ySpy": 0.88,
-  "corr1ySpy": 0.57,
-  "upCapture3ySpy": 47.75,
-  "downCapture3ySpy": 175.63,
-  "relStrength3mSpy": 7.61,
-  "stressReturnSpy": -2.44,
-  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-  "vsQqq1y": -16.26,
-  "vsQqq3y": -22.34,
-  "vsQqq5y": -14.93,
-  "vsQqq10y": -18.46,
-  "beta1yQqq": 0.45,
-  "corr1yQqq": 0.45,
-  "upCapture3yQqq": 15.82,
-  "downCapture3yQqq": 56.89,
-  "relStrength3mQqq": 12.13,
-  "stressReturnQqq": -11.08,
-  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "12 - Annually",
  "providerCategory": "Equity Thematic",
  "terGross": "0.51%",
  "terGrossValue": 0.51,
- "netAssetsAsOf": "Dec 24 2026",
+ "netAssetsAsOf": "Dec 31 2026",
  "holdings": {
   "totalRows": 43,
   "pageSize": 250,
-  "asOfDate": "Dec 23 2026",
+  "asOfDate": "Dec 30 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/digital-native-economy-etf-genz/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -246,9 +199,9 @@
   ]
  },
  "history": {
-  "totalRows": 6912,
+  "totalRows": 6919,
   "pageSize": 1000,
-  "asOfDate": "Dec 24 2026",
+  "asOfDate": "Dec 31 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/digital-native-economy-etf-genz/downloads/fundhistoprices/)",
   "pageCount": 7,
   "pages": [
@@ -261,7 +214,7 @@
    "history/007.json"
   ]
  },
- "totalNetAssets": 16340000,
+ "totalNetAssets": 15840000,
  "indexTicker": "MVGENZTR",
  "indexName": "Digital Native Economy Index",
  "categoryPath": "Equity > Equity Thematic",
@@ -300,9 +253,9 @@
   "grossValue": 0.51
  },
  "marketPrice": {
-  "display": "$38.40",
-  "value": 38.3953,
-  "asOfDate": "Dec 24 2026"
+  "display": "$37.15",
+  "value": 37.15,
+  "asOfDate": "Dec 31 2026"
  },
  "yields": {
   "dividendYield": 3.63,

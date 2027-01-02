@@ -9,28 +9,28 @@
  "ter": "0.30%",
  "terValue": 0.3,
  "nav": {
-  "display": "$73.29",
-  "value": 73.29,
-  "asOfDate": "Dec 24 2026"
+  "display": "$72.71",
+  "value": 72.71,
+  "asOfDate": "Dec 31 2026"
  },
- "navValue": 73.29,
+ "navValue": 72.71,
  "aum": {
-  "display": "$3.66M",
-  "value": 3664695.97,
-  "asOfDate": "Dec 24 2026",
+  "display": "$3.64M",
+  "value": 3635286.48,
+  "asOfDate": "Dec 31 2026",
   "source": "https://www.vaneck.com/us/en/vaneck-etfs-fees.pdf"
  },
- "aumValue": 3664695.97,
- "asOfDate": "Dec 24 2026",
+ "aumValue": 3635286.48,
+ "asOfDate": "Dec 31 2026",
  "inceptionDate": "Apr 01 2026",
  "exchange": "NASDAQ",
- "closePrice": "$73.93",
- "closePriceValue": 73.93,
+ "closePrice": "$72.92",
+ "closePriceValue": 72.92,
  "premiumDiscount": {
-  "display": "0.63%",
-  "value": 0.63
+  "display": "0.21%",
+  "value": 0.21
  },
- "premiumDiscountValue": 0.63,
+ "premiumDiscountValue": 0.21,
  "distributions": {
   "frequency": "Semiannually",
   "paymentsPerYear": 2,
@@ -56,12 +56,14 @@
  "returns": {
   "derivedFrom": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
   "monthEnd": {
-   "asOfDate": "Nov 30 2026",
-   "sinceInception": null,
+   "asOfDate": "Dec 31 2026",
+   "ytd": 6.86,
+   "ytdText": "6.86%",
    "yr1": null,
    "yr3": null,
    "yr5": null,
    "yr10": null,
+   "sinceInception": null,
    "tenorsAsOf": "Nov 30 2026"
   },
   "quarterEnd": {
@@ -74,7 +76,7 @@
   }
  },
  "metrics": {
-  "ytd": null,
+  "ytd": 6.86,
   "tr1y": null,
   "tr3y": null,
   "tr5y": null,
@@ -92,41 +94,19 @@
   "secYield": 1.81,
   "secYieldText": "1.81%",
   "dividendYieldBasis": "official-distribution-rate",
-  "ytdAsOf": null,
+  "ytdAsOf": "2026-12-31",
   "returnsBasis": "official VanEck Average Annual Total Returns (NAV) + quarter-end NAV row",
-  "performanceAsOf": "2026-11-30",
-  "week52Low": 72.2846,
-  "week52High": 85.1857,
-  "range52w": 12.74,
-  "range52wClose": 73.9278,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": "2026-04-06",
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": -13.22,
-  "athPrice": 85.1857,
-  "athDate": "2026-08-25",
-  "athBasis": "daily closes since 2026-04-06",
-  "pctFromAth": -13.22,
-  "sigmaFromMean60d": -1.91,
-  "high60d": 82.3579,
-  "low60d": 72.756,
-  "relStrength3mSpy": -6.82,
-  "stressReturnSpy": -9.28,
-  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-  "relStrength3mQqq": -2.3,
-  "stressReturnQqq": -9.54,
-  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": "2026-11-30"
  },
  "distributionFrequency": "06 - Semi-annually",
  "providerCategory": "Country/Regional",
  "terGross": "0.30%",
  "terGrossValue": 0.3,
- "netAssetsAsOf": "Dec 24 2026",
+ "netAssetsAsOf": "Dec 31 2026",
  "holdings": {
   "totalRows": 111,
   "pageSize": 250,
-  "asOfDate": "Dec 23 2026",
+  "asOfDate": "Dec 30 2026",
   "source": "VanEck daily holdings download (https://www.vaneck.com/us/en/investments/msci-eafe-analyst-sentiment-etf-vefa/downloads/holdings/)",
   "pageCount": 1,
   "pages": [
@@ -134,16 +114,16 @@
   ]
  },
  "history": {
-  "totalRows": 268,
+  "totalRows": 275,
   "pageSize": 1000,
-  "asOfDate": "Dec 24 2026",
+  "asOfDate": "Dec 31 2026",
   "source": "VanEck NAV & premium/discount history download (https://www.vaneck.com/us/en/investments/msci-eafe-analyst-sentiment-etf-vefa/downloads/fundhistoprices/)",
   "pageCount": 1,
   "pages": [
    "history/001.json"
   ]
  },
- "totalNetAssets": 3660000,
+ "totalNetAssets": 3640000,
  "indexTicker": "NU763972",
  "indexName": "MSCI EAFE Analyst Sentiment Select Index",
  "categoryPath": "Equity > Country/Regional",
@@ -182,16 +162,16 @@
   "grossValue": 0.3
  },
  "marketPrice": {
-  "display": "$73.93",
-  "value": 73.9278,
-  "asOfDate": "Dec 24 2026"
+  "display": "$72.92",
+  "value": 72.92,
+  "asOfDate": "Dec 31 2026"
  },
  "yields": {
   "dividendYield": 0.76,
   "dividendYieldText": "0.76%",
   "dividendYieldKind": "official VanEck Investment Finder Distribution Yield (as of Sep 18 2026)",
-  "indicatedYield": 6.72,
-  "indicatedYieldText": "6.72%",
+  "indicatedYield": 6.81,
+  "indicatedYieldText": "6.81%",
   "distributionYield": 0.76,
   "distributionYieldText": "0.76%",
   "yield12M": null,
